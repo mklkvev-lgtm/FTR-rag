@@ -1,0 +1,40 @@
+{
+  "dataset": "RetrievalQA (popqa+triviaqa, n=2468)",
+  "model": "Qwen2.5-7B-Instruct (nf4)",
+  "baselines": {
+    "no_retrieval": {
+      "acc": 0.45705024311183146,
+      "rho": 0.0
+    },
+    "always_retrieval": {
+      "acc": 0.6215559157212318,
+      "rho": 1.0
+    },
+    "TAARE": {
+      "acc": 0.5648298217179902,
+      "rho": 0.40478119935170176,
+      "rescued": 315,
+      "hurt": 49
+    },
+    "DRAGIN-RIND": {
+      "acc": 0.6179092382495948,
+      "rho": 0.8508914100486223,
+      "auroc": 0.813,
+      "rescued": 495,
+      "hurt": 98
+    },
+    "Adaptive-RAG": {
+      "acc": 0.6215559157212318,
+      "rho": 0.9696110210696921,
+      "auroc": 0.829
+    },
+    "FTR_ours": {
+      "acc": 0.626418152350081,
+      "rho": 0.7398703403565641,
+      "auroc": 0.909
+    },
+    "Oracle": {
+      "acc": 0.669773095623987
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "method": "TAARE (Time-Aware Adaptive Retrieval)",
+  "source": "Zhang et al., RetrievalQA, ACL Findings 2024",
+  "n": 2255,
+  "rho": 0.3951219512195122,
+  "acc": 0.38625277161862526,
+  "delta_always": -0.13924611973392464,
+  "noret_acc": 0.2771618625277162,
+  "always_acc": 0.5254988913525499,
+  "oracle_acc": 0.5964523281596452,
+  "rescued": 302,
+  "hurt": 56
+}

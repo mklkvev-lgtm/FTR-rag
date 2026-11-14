@@ -1,0 +1,67 @@
+{
+ "DRAGIN-RIND": {
+  "auroc": 0.8125,
+  "free_acc": 0.6203,
+  "free_rho": 0.9947,
+  "free_delta_pp": -0.12,
+  "alloc": 0.7496,
+  "acc_rho": 0.5985,
+  "tr_wrong": 0.7694,
+  "tr_right": 0.2739,
+  "missed": 118,
+  "hurt": 58,
+  "rescued": 407
+ },
+ "Adaptive-RAG": {
+  "auroc": 0.8393,
+  "free_acc": 0.6216,
+  "free_rho": 0.9947,
+  "free_delta_pp": 0.0,
+  "alloc": 0.7561,
+  "acc_rho": 0.5904,
+  "tr_wrong": 0.7754,
+  "tr_right": 0.2668,
+  "missed": 132,
+  "hurt": 64,
+  "rescued": 393
+ },
+ "Max Entropy": {
+  "auroc": 0.6567,
+  "free_acc": 0.622,
+  "free_rho": 0.9947,
+  "free_delta_pp": 0.04,
+  "alloc": 0.5859,
+  "acc_rho": 0.5616,
+  "tr_wrong": 0.6187,
+  "tr_right": 0.453,
+  "missed": 212,
+  "hurt": 55,
+  "rescued": 313
+ },
+ "Mean Entropy": {
+  "auroc": 0.6968,
+  "free_acc": 0.6232,
+  "free_rho": 0.9348,
+  "free_delta_pp": 0.16,
+  "alloc": 0.6459,
+  "acc_rho": 0.579,
+  "tr_wrong": 0.6739,
+  "tr_right": 0.3874,
+  "missed": 165,
+  "hurt": 59,
+  "rescued": 360
+ },
+ "FTR（本文）": {
+  "auroc": 0.8837,
+  "free_acc": 0.6256,
+  "free_rho": 0.8699,
+  "free_delta_pp": 0.41,
+  "alloc": 0.812,
+  "acc_rho": 0.6082,
+  "tr_wrong": 0.8269,
+  "tr_right": 0.2057,
+  "missed": 96,
+  "hurt": 56,
+  "rescued": 429
+ }
+}

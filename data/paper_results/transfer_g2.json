@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "seed": 20240613,
+    "tap": 18,
+    "tau": 0.7,
+    "note": "G2 实现与 band_gate_design.py 一致（zb 为 base 概率训练折标准化）"
+  },
+  "source": {
+    "n": 2468,
+    "wrong_rate": 0.5429,
+    "retrained": {
+      "g2": 0.8972,
+      "nogate": 0.905,
+      "stage1_only": 0.9074
+    }
+  },
+  "nq": {
+    "n": 2255,
+    "wrong_rate": 0.7228,
+    "zero_shot": {
+      "g2": 0.6787,
+      "nogate": 0.6471,
+      "hidden_only": 0.6538
+    },
+    "retrained": {
+      "g2": 0.7035,
+      "nogate": 0.6832,
+      "stage1_only": 0.6844
+    }
+  },
+  "squad": {
+    "n": 1300,
+    "wrong_rate": 0.8015,
+    "zero_shot": {
+      "g2": 0.6514,
+      "nogate": 0.6088,
+      "hidden_only": 0.6143
+    },
+    "retrained": {
+      "g2": 0.6916,
+      "nogate": 0.6456,
+      "stage1_only": 0.645
+    }
+  },
+  "hotpot": {
+    "n": 1300,
+    "wrong_rate": 0.7231,
+    "zero_shot": {
+      "g2": 0.735,
+      "nogate": 0.5887,
+      "hidden_only": 0.6051
+    },
+    "retrained": {
+      "g2": 0.8334,
+      "nogate": 0.8144,
+      "stage1_only": 0.8152
+    }
+  },
+  "nq_bootstrap_g2": {
+    "delta_mean": 0.025,
+    "ci95": [
+      0.0037,
+      0.0469
+    ],
+    "p_le0": 0.008
+  },
+  "nq_fewshot": {
+    "100": {
+      "g2": 0.6822,
+      "nogate": 0.6526
+    },
+    "200": {
+      "g2": 0.6862,
+      "nogate": 0.6749
+    },
+    "400": {
+      "g2": 0.6956,
+      "nogate": 0.6948
+    },
+    "800": {
+      "g2": 0.6994,
+      "nogate": 0.6977
+    }
+  }
+}

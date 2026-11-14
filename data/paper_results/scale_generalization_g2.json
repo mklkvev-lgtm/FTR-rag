@@ -1,0 +1,86 @@
+{
+  "caliber": "与 main_table_g2.py 同折同协议（seed=20260101, τ=0.7）；各模型标签与 always 答案均为其自身生成",
+  "models": {
+    "Qwen2.5-1.5B": {
+      "params_B": 1.5,
+      "n": 2468,
+      "noret_acc": 0.5057,
+      "always_acc": 0.6102,
+      "wrong_rate": 0.4943,
+      "FTR_linear": {
+        "auroc": 0.8163,
+        "acc_at_rho": 0.6009,
+        "cost_pp": 0.93,
+        "alloc_acc": 0.7609,
+        "miss_rescue": 132,
+        "false_hurt": 63,
+        "best_acc": 0.6143,
+        "best_rho": 0.9198,
+        "best_delta_pp": 0.41
+      },
+      "FTR_G2": {
+        "auroc": 0.7628,
+        "acc_at_rho": 0.5859,
+        "cost_pp": 2.43,
+        "alloc_acc": 0.7139,
+        "miss_rescue": 161,
+        "false_hurt": 71,
+        "best_acc": 0.6122,
+        "best_rho": 0.9396,
+        "best_delta_pp": 0.2
+      }
+    },
+    "Qwen3-4B": {
+      "params_B": 4.0,
+      "n": 2468,
+      "noret_acc": 0.4571,
+      "always_acc": 0.6386,
+      "wrong_rate": 0.5429,
+      "FTR_linear": {
+        "auroc": 0.8516,
+        "acc_at_rho": 0.6094,
+        "cost_pp": 2.92,
+        "alloc_acc": 0.7755,
+        "miss_rescue": 128,
+        "false_hurt": 53,
+        "best_acc": 0.6386,
+        "best_rho": 0.9899,
+        "best_delta_pp": 0.0
+      },
+      "FTR_G2": {
+        "auroc": 0.8412,
+        "acc_at_rho": 0.6029,
+        "cost_pp": 3.57,
+        "alloc_acc": 0.7634,
+        "miss_rescue": 141,
+        "false_hurt": 56,
+        "best_acc": 0.6386,
+        "best_rho": 0.9899,
+        "best_delta_pp": 0.0
+      }
+    },
+    "Qwen2.5-7B": {
+      "params_B": 7.0,
+      "n": 2468,
+      "wrong_rate": 0.5429,
+      "always_acc": 0.6216,
+      "FTR_linear": {
+        "auroc": null,
+        "note": "7B 线性 OOF=0.891 见 feature_gate_ablation_g2.json"
+      },
+      "FTR_G2": {
+        "auroc": 0.8837,
+        "acc_at_rho": 0.6082,
+        "cost_pp": 1.34,
+        "alloc_acc": 0.812,
+        "miss_rescue": 96,
+        "false_hurt": 56,
+        "rate_cannot": 0.8269,
+        "rate_can": 0.2057,
+        "best_acc": 0.6256,
+        "best_rho": 0.8699,
+        "best_delta_pp": 0.41
+      }
+    }
+  }
+}

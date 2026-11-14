@@ -1,0 +1,163 @@
+{
+  "in_domain": {
+    "source": {
+      "spearman_hid_ent": 0.6026,
+      "pair_ent_unique": {
+        "n_pairs": 1511520,
+        "both_right": 1148525,
+        "only_a_right": 80293,
+        "only_b_right": 222968,
+        "both_wrong": 59734,
+        "only_a_rate": 0.0531,
+        "only_b_rate": 0.1475,
+        "net_rate": -0.0944
+      }
+    },
+    "nq": {
+      "spearman_hid_ent": 0.2715,
+      "pair_ent_unique": {
+        "n_pairs": 1018750,
+        "both_right": 473066,
+        "only_a_right": 179547,
+        "only_b_right": 224192,
+        "both_wrong": 141945,
+        "only_a_rate": 0.1762,
+        "only_b_rate": 0.2201,
+        "net_rate": -0.0438
+      }
+    },
+    "squad": {
+      "spearman_hid_ent": 0.0957,
+      "pair_ent_unique": {
+        "n_pairs": 268836,
+        "both_right": 113672,
+        "only_a_right": 58398,
+        "only_b_right": 59740,
+        "both_wrong": 37026,
+        "only_a_rate": 0.2172,
+        "only_b_rate": 0.2222,
+        "net_rate": -0.005
+      }
+    },
+    "hotpot": {
+      "spearman_hid_ent": 0.4572,
+      "pair_ent_unique": {
+        "n_pairs": 338400,
+        "both_right": 226677,
+        "only_a_right": 36341,
+        "only_b_right": 49170,
+        "both_wrong": 26212,
+        "only_a_rate": 0.1074,
+        "only_b_rate": 0.1453,
+        "net_rate": -0.0379
+      }
+    }
+  },
+  "zero_shot": {
+    "nq": {
+      "spearman_hid_ent": 0.297,
+      "pair_ent_unique": {
+        "n_pairs": 1018750,
+        "both_right": 463601,
+        "only_a_right": 190865,
+        "only_b_right": 202473,
+        "both_wrong": 161811,
+        "only_a_rate": 0.1874,
+        "only_b_rate": 0.1987,
+        "net_rate": -0.0114
+      },
+      "auroc_hidden": 0.6538,
+      "auroc_ent": 0.6424,
+      "auroc_combined": 0.6471
+    },
+    "squad": {
+      "spearman_hid_ent": 0.2651,
+      "pair_ent_unique": {
+        "n_pairs": 268836,
+        "both_right": 116188,
+        "only_a_right": 56423,
+        "only_b_right": 48971,
+        "both_wrong": 47254,
+        "only_a_rate": 0.2099,
+        "only_b_rate": 0.1822,
+        "net_rate": 0.0277
+      },
+      "auroc_hidden": 0.6143,
+      "auroc_ent": 0.6421,
+      "auroc_combined": 0.6088
+    },
+    "hotpot": {
+      "spearman_hid_ent": 0.3088,
+      "pair_ent_unique": {
+        "n_pairs": 338400,
+        "both_right": 167510,
+        "only_a_right": 97565,
+        "only_b_right": 37258,
+        "both_wrong": 36067,
+        "only_a_rate": 0.2883,
+        "only_b_rate": 0.1101,
+        "net_rate": 0.1782
+      },
+      "auroc_hidden": 0.6051,
+      "auroc_ent": 0.7833,
+      "auroc_combined": 0.5887
+    }
+  },
+  "band_in_domain": {
+    "source": {
+      "band_n": 986,
+      "band_wrong_rate": 0.5913,
+      "hidden_auroc_in_band": 0.7202,
+      "ent_auroc_in_band": 0.6944,
+      "combined_auroc_in_band": 0.7114,
+      "delta_comb_minus_hidden_in_band": -0.0089
+    },
+    "nq": {
+      "band_n": 901,
+      "band_wrong_rate": 0.7647,
+      "hidden_auroc_in_band": 0.549,
+      "ent_auroc_in_band": 0.5789,
+      "combined_auroc_in_band": 0.5452,
+      "delta_comb_minus_hidden_in_band": -0.0038
+    },
+    "squad": {
+      "band_n": 520,
+      "band_wrong_rate": 0.8212,
+      "hidden_auroc_in_band": 0.5193,
+      "ent_auroc_in_band": 0.601,
+      "combined_auroc_in_band": 0.5216,
+      "delta_comb_minus_hidden_in_band": 0.0023
+    },
+    "hotpot": {
+      "band_n": 520,
+      "band_wrong_rate": 0.8231,
+      "hidden_auroc_in_band": 0.6201,
+      "ent_auroc_in_band": 0.6681,
+      "combined_auroc_in_band": 0.616,
+      "delta_comb_minus_hidden_in_band": -0.0041
+    }
+  },
+  "band_zero_shot": {
+    "nq": {
+      "band_n": 901,
+      "band_wrong_rate": 0.7292,
+      "hidden_auroc_in_band": 0.537,
+      "ent_auroc_in_band": 0.6195,
+      "combined_auroc_in_band": 0.5136
+    },
+    "squad": {
+      "band_n": 520,
+      "band_wrong_rate": 0.825,
+      "hidden_auroc_in_band": 0.5238,
+      "ent_auroc_in_band": 0.5608,
+      "combined_auroc_in_band": 0.5091
+    },
+    "hotpot": {
+      "band_n": 520,
+      "band_wrong_rate": 0.6981,
+      "hidden_auroc_in_band": 0.5147,
+      "ent_auroc_in_band": 0.7515,
+      "combined_auroc_in_band": 0.4617
+    }
+  }
+}

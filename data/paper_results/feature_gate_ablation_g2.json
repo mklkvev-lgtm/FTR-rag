@@ -1,0 +1,30 @@
+{
+ "RetrievalQA": {
+  "n": 2468,
+  "hidden_only": 0.8911,
+  "entropy_only": 0.8128,
+  "linear_combined": 0.8914,
+  "g2_final": 0.8837
+ },
+ "NQ": {
+  "n": 2255,
+  "hidden_only": 0.6606,
+  "entropy_only": 0.6414,
+  "linear_combined": 0.663,
+  "g2_final": 0.6874
+ },
+ "HotpotQA": {
+  "n": 1300,
+  "hidden_only": 0.8268,
+  "entropy_only": 0.7762,
+  "linear_combined": 0.8283,
+  "g2_final": 0.8386
+ },
+ "SQuAD": {
+  "n": 1300,
+  "hidden_only": 0.6453,
+  "entropy_only": 0.6398,
+  "linear_combined": 0.6506,
+  "g2_final": 0.6791
+ }
+}

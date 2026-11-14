@@ -1,0 +1,130 @@
+{
+  "RetrievalQA": {
+    "n": 2468,
+    "wrong_rate": 0.5429,
+    "always_acc": 0.6216,
+    "FTR": {
+      "auroc": 0.8913,
+      "acc_at_rho": 0.6114,
+      "cost_pp": 1.01,
+      "alloc_acc": 0.8225,
+      "miss_rescue": 100,
+      "false_hurt": 44,
+      "best_acc": 0.6256,
+      "best_rho": 0.8797,
+      "best_delta_pp": 0.41
+    },
+    "FTR_G2": {
+      "auroc": 0.8836,
+      "acc_at_rho": 0.6082,
+      "cost_pp": 1.34,
+      "alloc_acc": 0.812,
+      "miss_rescue": 96,
+      "false_hurt": 56,
+      "best_acc": 0.6256,
+      "best_rho": 0.8699,
+      "best_delta_pp": 0.41
+    }
+  },
+  "NQ": {
+    "n": 2255,
+    "wrong_rate": 0.7228,
+    "always_acc": 0.5255,
+    "FTR": {
+      "auroc": 0.6628,
+      "acc_at_rho": 0.4887,
+      "cost_pp": 3.68,
+      "alloc_acc": 0.6874,
+      "miss_rescue": 144,
+      "false_hurt": 99,
+      "best_acc": 0.5282,
+      "best_rho": 0.9499,
+      "best_delta_pp": 0.27
+    },
+    "FTR_G2": {
+      "auroc": 0.6873,
+      "acc_at_rho": 0.4918,
+      "cost_pp": 3.37,
+      "alloc_acc": 0.6856,
+      "miss_rescue": 134,
+      "false_hurt": 102,
+      "best_acc": 0.5277,
+      "best_rho": 0.9499,
+      "best_delta_pp": 0.22
+    }
+  },
+  "HotpotQA": {
+    "n": 1300,
+    "wrong_rate": 0.7231,
+    "always_acc": 0.6592,
+    "FTR": {
+      "auroc": 0.8284,
+      "acc_at_rho": 0.6277,
+      "cost_pp": 3.15,
+      "alloc_acc": 0.7954,
+      "miss_rescue": 62,
+      "false_hurt": 24,
+      "best_acc": 0.6631,
+      "best_rho": 0.92,
+      "best_delta_pp": 0.38
+    },
+    "FTR_G2": {
+      "auroc": 0.8386,
+      "acc_at_rho": 0.6231,
+      "cost_pp": 3.62,
+      "alloc_acc": 0.7985,
+      "miss_rescue": 65,
+      "false_hurt": 27,
+      "best_acc": 0.6623,
+      "best_rho": 0.94,
+      "best_delta_pp": 0.31
+    }
+  },
+  "SQuAD": {
+    "n": 1300,
+    "wrong_rate": 0.8015,
+    "always_acc": 0.9085,
+    "FTR": {
+      "auroc": 0.6508,
+      "acc_at_rho": 0.79,
+      "cost_pp": 11.85,
+      "alloc_acc": 0.7385,
+      "miss_rescue": 155,
+      "false_hurt": 3,
+      "best_acc": 0.9054,
+      "best_rho": 0.99,
+      "best_delta_pp": -0.31
+    },
+    "FTR_G2": {
+      "auroc": 0.679,
+      "acc_at_rho": 0.7915,
+      "cost_pp": 11.69,
+      "alloc_acc": 0.7431,
+      "miss_rescue": 153,
+      "false_hurt": 3,
+      "best_acc": 0.9054,
+      "best_rho": 0.99,
+      "best_delta_pp": -0.31
+    }
+  },
+  "mcnemar_source": {
+    "g2_vs_always": {
+      "delta_pp": 0.41,
+      "p": 0.0414
+    },
+    "g2_vs_taare": {
+      "delta_pp": 6.08,
+      "p": 0.0
+    },
+    "g2_vs_dragin": {
+      "delta_pp": 0.77,
+      "p": 0.0183
+    }
+  },
+  "cross_model_hotpot": {
+    "llama8b_entropy_zero_shot_auroc": 0.749,
+    "llama8b_entropy_indomain_auroc": 0.749,
+    "llama8b_hidden_indomain_oof_auroc": 0.7902,
+    "note": "熵零样本迁移几乎无损（zero-shot ≈ in-domain）；隐状态权重不可跨模型直接迁移（3584 维 vs 4096 维），需层位规则迁移（L18->L20）+ 目标域重训"
+  }
+}

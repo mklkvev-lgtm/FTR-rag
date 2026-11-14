@@ -1,0 +1,153 @@
+{
+  "n": 2468,
+  "seed": 20260101,
+  "base_seed": 20240613,
+  "n_boot": 10000,
+  "auroc": {
+    "FTR_G2": 0.8837,
+    "FTR_linear": 0.8914,
+    "DRAGIN_ent_firsttok": 0.8125,
+    "DRAGIN_RIND_full": 0.5935,
+    "AdaptiveRAG_TFIDF": 0.8234,
+    "AdaptiveRAG_LM": 0.8393,
+    "MeanEnt": 0.6968,
+    "MaxEnt": 0.6567,
+    "CtrlA_probe": 0.885
+  },
+  "note": "FTR（线性/G2）折种子 20260101（与表 3/3d 同源）；Adaptive-RAG 基线折种子 20240613（与表 2b unified_baseline_compare 严格同口径）；DRAGIN/UE 熵聚合分数为无训练信号；CtrlA 探针为隐状态线性探针（本文协议简化复现）",
+  "tests": {
+    "FTR_G2_vs_AdaptiveRAG_LM": {
+      "delta_auroc": 0.0444,
+      "delong_z": 5.57,
+      "delong_p": 2.544e-08,
+      "boot_ci95": [
+        0.0288,
+        0.0596
+      ],
+      "boot_p": 0.0001,
+      "holm_p": 5.088e-08
+    },
+    "FTR_G2_vs_AdaptiveRAG_TFIDF": {
+      "delta_auroc": 0.0603,
+      "delong_z": 6.958,
+      "delong_p": 3.455e-12,
+      "boot_ci95": [
+        0.0434,
+        0.077
+      ],
+      "boot_p": 0.0001,
+      "holm_p": 1.036e-11
+    },
+    "FTR_G2_vs_DRAGIN_ent_firsttok": {
+      "delta_auroc": 0.0712,
+      "delong_z": 12.105,
+      "delong_p": 9.944e-34,
+      "boot_ci95": [
+        0.0599,
+        0.0825
+      ],
+      "boot_p": 0.0001,
+      "holm_p": 3.978e-33
+    },
+    "FTR_G2_vs_DRAGIN_RIND_full": {
+      "delta_auroc": 0.2902,
+      "delong_z": 23.746,
+      "delong_p": 1.213e-124,
+      "boot_ci95": [
+        0.2655,
+        0.3148
+      ],
+      "boot_p": 0.0001,
+      "holm_p": 8.493e-124
+    },
+    "FTR_linear_vs_AdaptiveRAG_LM": {
+      "delta_auroc": 0.0521,
+      "delong_z": 6.507,
+      "delong_p": 7.645e-11,
+      "boot_ci95": [
+        0.0364,
+        0.0674
+      ],
+      "boot_p": 0.0001
+    },
+    "FTR_G2_vs_FTR_linear": {
+      "delta_auroc": -0.0077,
+      "delong_z": -1.496,
+      "delong_p": 0.1345,
+      "boot_ci95": [
+        -0.0181,
+        0.0023
+      ],
+      "boot_p": 0.1402
+    },
+    "FTR_G2_vs_CtrlA_probe": {
+      "delta_auroc": -0.0013,
+      "delong_z": -0.231,
+      "delong_p": 0.8172,
+      "boot_ci95": [
+        -0.0123,
+        0.0099
+      ],
+      "boot_p": 0.8206,
+      "holm_p": 0.8172
+    },
+    "FTR_G2_vs_MeanEnt": {
+      "delta_auroc": 0.1869,
+      "delong_z": 17.33,
+      "delong_p": 2.812e-67,
+      "boot_ci95": [
+        0.1659,
+        0.208
+      ],
+      "boot_p": 0.0001,
+      "holm_p": 1.406e-66
+    },
+    "FTR_G2_vs_MaxEnt": {
+      "delta_auroc": 0.227,
+      "delong_z": 19.745,
+      "delong_p": 8.791e-87,
+      "boot_ci95": [
+        0.2043,
+        0.2498
+      ],
+      "boot_p": 0.0001,
+      "holm_p": 5.274e-86
+    },
+    "FTR_linear_vs_CtrlA_probe": {
+      "delta_auroc": 0.0065,
+      "delong_z": 2.611,
+      "delong_p": 0.009016,
+      "boot_ci95": [
+        0.0015,
+        0.0114
+      ],
+      "boot_p": 0.01
+    }
+  },
+  "alloc_fixed_rho": {
+    "MeanEnt": {
+      "acc": 0.5790113452188006,
+      "alloc_acc": 0.6458670988654781,
+      "cannot_trig": 0.6738805970149254,
+      "can_trig": 0.3874113475177305,
+      "miss_rescue": 165,
+      "false_hurt": 59
+    },
+    "MaxEnt": {
+      "acc": 0.5615883306320908,
+      "alloc_acc": 0.5858995137763371,
+      "cannot_trig": 0.6186567164179104,
+      "can_trig": 0.4530141843971631,
+      "miss_rescue": 212,
+      "false_hurt": 55
+    },
+    "CtrlA_probe": {
+      "acc": 0.6134521880064829,
+      "alloc_acc": 0.8192868719611021,
+      "cannot_trig": 0.8335820895522388,
+      "can_trig": 0.1976950354609929,
+      "miss_rescue": 94,
+      "false_hurt": 45
+    }
+  }
+}
