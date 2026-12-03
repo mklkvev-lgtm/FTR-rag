@@ -18,6 +18,7 @@ python src/reproduce_current.py
 python src/reproduce_current.py --refit
 python src/reproduce_transfer.py
 python src/refit_text_baseline.py
+python src/replay_targ.py
 ```
 
 - **Replay** verifies SHA-256 checksums and recomputes AUROC, fixed-budget accuracy, retrospective savings and frozen-mask metrics from per-question scores.
@@ -25,7 +26,7 @@ python src/refit_text_baseline.py
 - **Transfer** refits Qwen hidden-only ablations, Qwen source-domain transfer and all five Llama domain probes; verifies cached reference AUROCs.
 - Cached baseline scores can be replayed; this does **not** reimplement the full published DRAGIN, Adaptive-RAG or CtrlA systems.
 
-**Release scope:** this is feature-level CPU reproduction, not a one-command end-to-end generation rerun. Multi-token TARG (Table S11) and SKR-kNN reproduction scripts and result caches are **not included in this release**. TA-ARE decision caches are included for audit; a dedicated portable Table S10 replay is not supplied. Some supplementary statistics are preserved as reference reports rather than fully rerun by the CPU commands. See [coverage](docs/PROTOCOL.md#coverage-and-limits).
+**Release scope:** this is feature-level CPU reproduction, not a one-command end-to-end generation rerun. Multi-token TARG (Table S11) scripts, per-question score caches and aggregate results are included; SKR-kNN scripts, split IDs and aggregate results are also included. SKR per-question decisions and encoded neighbour-bank features were not saved by the original scripts. See [supplementary artifact details](docs/SUPPLEMENTARY.md). TA-ARE decision caches are included for audit; a dedicated portable Table S10 replay is not supplied. Some supplementary statistics are preserved as reference reports rather than fully rerun by the CPU commands. See [coverage](docs/PROTOCOL.md#coverage-and-limits).
 
 Output is written to `results/current_*.json`. Original reference outputs are under `results/reference/`. Refit runtime depends on CPU/BLAS; small floating-point differences may occur with different numerical libraries.
 

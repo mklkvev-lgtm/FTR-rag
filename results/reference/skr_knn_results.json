@@ -1,0 +1,257 @@
+{
+  "retrievalqa": {
+    "label": "RetrievalQA",
+    "n_train": 1234,
+    "n_test": 617,
+    "prior": [
+      50,
+      248,
+      936
+    ],
+    "no_retrieval": 0.49756888168557534,
+    "always_retrieve": 0.6547811993517018,
+    "oracle": 0.7017828200972447,
+    "rows": [
+      {
+        "k": 5,
+        "accuracy": 0.653160453808752,
+        "retrieval_rate": 0.9546191247974068,
+        "delta_vs_always": -0.0016207455429497752
+      },
+      {
+        "k": 6,
+        "accuracy": 0.6564019448946515,
+        "retrieval_rate": 0.9870340356564019,
+        "delta_vs_always": 0.0016207455429497752
+      },
+      {
+        "k": 7,
+        "accuracy": 0.6564019448946515,
+        "retrieval_rate": 0.9805510534846029,
+        "delta_vs_always": 0.0016207455429497752
+      },
+      {
+        "k": 8,
+        "accuracy": 0.6564019448946515,
+        "retrieval_rate": 0.9983792544570502,
+        "delta_vs_always": 0.0016207455429497752
+      },
+      {
+        "k": 9,
+        "accuracy": 0.6564019448946515,
+        "retrieval_rate": 0.9918962722852512,
+        "delta_vs_always": 0.0016207455429497752
+      },
+      {
+        "k": 10,
+        "accuracy": 0.6564019448946515,
+        "retrieval_rate": 0.9967585089141004,
+        "delta_vs_always": 0.0016207455429497752
+      }
+    ]
+  },
+  "nq": {
+    "label": "NQ",
+    "n_train": 1127,
+    "n_test": 564,
+    "prior": [
+      54,
+      495,
+      578
+    ],
+    "no_retrieval": 0.274822695035461,
+    "always_retrieve": 0.6879432624113475,
+    "oracle": 0.725177304964539,
+    "rows": [
+      {
+        "k": 5,
+        "accuracy": 0.6861702127659575,
+        "retrieval_rate": 0.9893617021276596,
+        "delta_vs_always": -0.0017730496453900457
+      },
+      {
+        "k": 6,
+        "accuracy": 0.6879432624113475,
+        "retrieval_rate": 0.99822695035461,
+        "delta_vs_always": 0.0
+      },
+      {
+        "k": 7,
+        "accuracy": 0.6879432624113475,
+        "retrieval_rate": 1.0,
+        "delta_vs_always": 0.0
+      },
+      {
+        "k": 8,
+        "accuracy": 0.6879432624113475,
+        "retrieval_rate": 1.0,
+        "delta_vs_always": 0.0
+      },
+      {
+        "k": 9,
+        "accuracy": 0.6879432624113475,
+        "retrieval_rate": 1.0,
+        "delta_vs_always": 0.0
+      },
+      {
+        "k": 10,
+        "accuracy": 0.6879432624113475,
+        "retrieval_rate": 1.0,
+        "delta_vs_always": 0.0
+      }
+    ]
+  },
+  "squad": {
+    "label": "SQuAD v2",
+    "n_train": 646,
+    "n_test": 323,
+    "prior": [
+      5,
+      408,
+      233
+    ],
+    "no_retrieval": 0.19814241486068113,
+    "always_retrieve": 0.8173374613003096,
+    "oracle": 0.8297213622291022,
+    "rows": [
+      {
+        "k": 5,
+        "accuracy": 0.8173374613003096,
+        "retrieval_rate": 1.0,
+        "delta_vs_always": 0.0
+      },
+      {
+        "k": 6,
+        "accuracy": 0.8173374613003096,
+        "retrieval_rate": 1.0,
+        "delta_vs_always": 0.0
+      },
+      {
+        "k": 7,
+        "accuracy": 0.8173374613003096,
+        "retrieval_rate": 1.0,
+        "delta_vs_always": 0.0
+      },
+      {
+        "k": 8,
+        "accuracy": 0.8173374613003096,
+        "retrieval_rate": 1.0,
+        "delta_vs_always": 0.0
+      },
+      {
+        "k": 9,
+        "accuracy": 0.8173374613003096,
+        "retrieval_rate": 1.0,
+        "delta_vs_always": 0.0
+      },
+      {
+        "k": 10,
+        "accuracy": 0.8173374613003096,
+        "retrieval_rate": 1.0,
+        "delta_vs_always": 0.0
+      }
+    ]
+  },
+  "hotpot": {
+    "label": "HotpotQA",
+    "n_train": 650,
+    "n_test": 325,
+    "prior": [
+      14,
+      231,
+      405
+    ],
+    "no_retrieval": 0.3076923076923077,
+    "always_retrieve": 0.6215384615384615,
+    "oracle": 0.6523076923076923,
+    "rows": [
+      {
+        "k": 5,
+        "accuracy": 0.6184615384615385,
+        "retrieval_rate": 0.9784615384615385,
+        "delta_vs_always": -0.003076923076922977
+      },
+      {
+        "k": 6,
+        "accuracy": 0.6215384615384615,
+        "retrieval_rate": 0.9938461538461538,
+        "delta_vs_always": 0.0
+      },
+      {
+        "k": 7,
+        "accuracy": 0.6184615384615385,
+        "retrieval_rate": 0.9969230769230769,
+        "delta_vs_always": -0.003076923076922977
+      },
+      {
+        "k": 8,
+        "accuracy": 0.6184615384615385,
+        "retrieval_rate": 0.9969230769230769,
+        "delta_vs_always": -0.003076923076922977
+      },
+      {
+        "k": 9,
+        "accuracy": 0.6215384615384615,
+        "retrieval_rate": 1.0,
+        "delta_vs_always": 0.0
+      },
+      {
+        "k": 10,
+        "accuracy": 0.6215384615384615,
+        "retrieval_rate": 1.0,
+        "delta_vs_always": 0.0
+      }
+    ]
+  },
+  "triviaqa": {
+    "label": "TriviaQA",
+    "n_train": 572,
+    "n_test": 286,
+    "prior": [
+      20,
+      186,
+      366
+    ],
+    "no_retrieval": 0.6398601398601399,
+    "always_retrieve": 0.8986013986013986,
+    "oracle": 0.9300699300699301,
+    "rows": [
+      {
+        "k": 5,
+        "accuracy": 0.8951048951048951,
+        "retrieval_rate": 0.9825174825174825,
+        "delta_vs_always": -0.0034965034965035446
+      },
+      {
+        "k": 6,
+        "accuracy": 0.8986013986013986,
+        "retrieval_rate": 0.9895104895104895,
+        "delta_vs_always": 0.0
+      },
+      {
+        "k": 7,
+        "accuracy": 0.8986013986013986,
+        "retrieval_rate": 1.0,
+        "delta_vs_always": 0.0
+      },
+      {
+        "k": 8,
+        "accuracy": 0.8986013986013986,
+        "retrieval_rate": 0.9965034965034965,
+        "delta_vs_always": 0.0
+      },
+      {
+        "k": 9,
+        "accuracy": 0.8986013986013986,
+        "retrieval_rate": 1.0,
+        "delta_vs_always": 0.0
+      },
+      {
+        "k": 10,
+        "accuracy": 0.8986013986013986,
+        "retrieval_rate": 1.0,
+        "delta_vs_always": 0.0
+      }
+    ]
+  }
+}

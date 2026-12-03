@@ -7,8 +7,8 @@
   "legacy": "Initial cached artifact; not current paper outcomes",
   "manuscript_filename": "IJCS_Huang_FTR.pdf",
   "previous_manuscript": "v28",
-  "excluded_current_supplementary_artifacts": [
-    "multi-token TARG (Table S11) scripts and caches",
-    "SKR-kNN scripts and caches"
+  "supplementary_addendum": "2026-12-03: recovered TARG-k20 scores and SKR aggregate outputs from SKR_local",
+  "remaining_missing_artifacts": [
+    "SKR per-question decisions and neighbour-bank embeddings"
   ]
 }

@@ -178,5 +178,29 @@
   "data/current/scores/triviaqa.npz": {
     "bytes": 78984,
     "sha256": "32d64232dda4abbf2e8b76c6deee1c4cfb1e4232422bd7d20fad3d039c7c35f0"
+  },
+  "data/current/supplementary/skr_splits.json": {
+    "bytes": 307464,
+    "sha256": "11c2a44029739c7beb20f234dc4314af117aa6d09c72573e203c682c185cd129"
+  },
+  "data/current/supplementary/targ_hotpot.npz": {
+    "bytes": 183212,
+    "sha256": "d3ca969bed077d92cedbd032e29a081ca7d8a6c67d77ebc5c786cfed35944f73"
+  },
+  "data/current/supplementary/targ_nq.npz": {
+    "bytes": 172592,
+    "sha256": "4d2c39b89a8a4d178c7fe0bc9cdf4ecd7772e6c63ca76c8cd440921bbf95c72d"
+  },
+  "data/current/supplementary/targ_retrievalqa.npz": {
+    "bytes": 267756,
+    "sha256": "b3ff27025d2dbcbd9f566425e8b3048c10a251301c98cc9b1b73e08472b44ea1"
+  },
+  "data/current/supplementary/targ_squad.npz": {
+    "bytes": 94236,
+    "sha256": "0160229cded937953a541985e61c1a184789542b9edf2e5dd4df29073c3aec35"
+  },
+  "data/current/supplementary/targ_triviaqa.npz": {
+    "bytes": 101884,
+    "sha256": "f7127265ce42ed9cd6431b17f0b08f3fc61dc410aa7c051ab5b88eb216c93ee3"
   }
 }
