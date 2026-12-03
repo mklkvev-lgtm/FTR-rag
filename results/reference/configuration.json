@@ -1,0 +1,14 @@
+{
+  "input_sha256": "f23ca9945eed610d7efd32bf9251e382040fc58f5ad020545eab5041d1445309",
+  "model": "D:\\python_project\\modules\\models\\generation\\transformers\\Qwen2.5-7B-Instruct",
+  "max_input": 4096,
+  "max_new": 64,
+  "inputs_digest": "f23ca9945eed610d7efd32bf9251e382040fc58f5ad020545eab5041d1445309",
+  "batch": 16,
+  "layer": 18,
+  "layer_convention": "input to zero-based block 18, corresponding to hidden_states[18]",
+  "feature_source": "same batched direct generation as prediction",
+  "logits_dtype": "float16",
+  "entropy_dtype": "float32",
+  "eos_first_generated_hidden": "unavailable"
+}

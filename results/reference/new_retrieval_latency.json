@@ -1,0 +1,186 @@
+{
+  "samples_per_domain": 5,
+  "retrievalqa": "Uses published contexts",
+  "domains": {
+    "nq": {
+      "rows": [
+        {
+          "question_id": "nq_test1783",
+          "embedding_ms": 84.30749998660758,
+          "search_ms": 390.48520001233555,
+          "reranking_ms": 1074.9581000127364,
+          "total_ms": 1549.7508000116795
+        },
+        {
+          "question_id": "nq_test1517",
+          "embedding_ms": 77.4016999930609,
+          "search_ms": 386.15910001681186,
+          "reranking_ms": 1023.0920999892987,
+          "total_ms": 1486.6528999991715
+        },
+        {
+          "question_id": "nq_test751",
+          "embedding_ms": 77.60369998868555,
+          "search_ms": 386.8363999936264,
+          "reranking_ms": 1120.6688999955077,
+          "total_ms": 1585.1089999778196
+        },
+        {
+          "question_id": "nq_test170",
+          "embedding_ms": 70.12810002197511,
+          "search_ms": 388.44899999094196,
+          "reranking_ms": 1069.6983999805525,
+          "total_ms": 1528.2754999934696
+        },
+        {
+          "question_id": "nq_test2200",
+          "embedding_ms": 60.86389999836683,
+          "search_ms": 383.8287999969907,
+          "reranking_ms": 1294.5815999992192,
+          "total_ms": 1739.2742999945767
+        }
+      ],
+      "median_ms": {
+        "embedding_ms": 77.4016999930609,
+        "search_ms": 386.8363999936264,
+        "reranking_ms": 1074.9581000127364,
+        "total_ms": 1549.7508000116795
+      }
+    },
+    "squad": {
+      "rows": [
+        {
+          "question_id": "squad_1132",
+          "embedding_ms": 132.85780002479441,
+          "search_ms": 12.791299988748506,
+          "reranking_ms": 1317.0184999762569,
+          "total_ms": 1462.6675999897998
+        },
+        {
+          "question_id": "squad_1284",
+          "embedding_ms": 45.84580002119765,
+          "search_ms": 9.777700004633516,
+          "reranking_ms": 1250.4965999978594,
+          "total_ms": 1306.1201000236906
+        },
+        {
+          "question_id": "squad_1174",
+          "embedding_ms": 22.24319998640567,
+          "search_ms": 14.757099997950718,
+          "reranking_ms": 1161.200300004566,
+          "total_ms": 1198.2005999889225
+        },
+        {
+          "question_id": "squad_952",
+          "embedding_ms": 12.804600002709776,
+          "search_ms": 11.082200013333932,
+          "reranking_ms": 1284.204800002044,
+          "total_ms": 1308.0916000180878
+        },
+        {
+          "question_id": "squad_461",
+          "embedding_ms": 11.14009998855181,
+          "search_ms": 14.17310000397265,
+          "reranking_ms": 1235.6440000003204,
+          "total_ms": 1260.9571999928448
+        }
+      ],
+      "median_ms": {
+        "embedding_ms": 22.24319998640567,
+        "search_ms": 12.791299988748506,
+        "reranking_ms": 1250.4965999978594,
+        "total_ms": 1306.1201000236906
+      }
+    },
+    "hotpot": {
+      "rows": [
+        {
+          "question_id": "hp_5ae446fc5542995ad6573d24",
+          "embedding_ms": 48.055100021883845,
+          "search_ms": 91.21969999978319,
+          "reranking_ms": 1143.8320000015665,
+          "total_ms": 1283.1068000232335
+        },
+        {
+          "question_id": "hp_5a8bb90f5542996e8ac88a02",
+          "embedding_ms": 42.87179998937063,
+          "search_ms": 89.97900001122616,
+          "reranking_ms": 1165.7635000010487,
+          "total_ms": 1298.6143000016455
+        },
+        {
+          "question_id": "hp_5abac35055429901930fa8ae",
+          "embedding_ms": 44.67949998797849,
+          "search_ms": 89.815900020767,
+          "reranking_ms": 1202.3487999977078,
+          "total_ms": 1336.8442000064533
+        },
+        {
+          "question_id": "hp_5a7ab866554299042af8f69e",
+          "embedding_ms": 55.44039999949746,
+          "search_ms": 87.57509998395108,
+          "reranking_ms": 1200.774500000989,
+          "total_ms": 1343.7899999844376
+        },
+        {
+          "question_id": "hp_5a85e3d25542994c784ddbad",
+          "embedding_ms": 73.26550001744181,
+          "search_ms": 87.59989999816753,
+          "reranking_ms": 1083.7664999999106,
+          "total_ms": 1244.63190001552
+        }
+      ],
+      "median_ms": {
+        "embedding_ms": 48.055100021883845,
+        "search_ms": 89.815900020767,
+        "reranking_ms": 1165.7635000010487,
+        "total_ms": 1298.6143000016455
+      }
+    },
+    "triviaqa": {
+      "rows": [
+        {
+          "question_id": "tqa_sfq_2085",
+          "embedding_ms": 73.64640000741929,
+          "search_ms": 175.1661000016611,
+          "reranking_ms": 1234.1919000027701,
+          "total_ms": 1483.0044000118505
+        },
+        {
+          "question_id": "tqa_tc_2544",
+          "embedding_ms": 43.750799988629296,
+          "search_ms": 169.75620001903735,
+          "reranking_ms": 1229.5864999759942,
+          "total_ms": 1443.0934999836609
+        },
+        {
+          "question_id": "tqa_dpql_5912",
+          "embedding_ms": 43.16929998458363,
+          "search_ms": 184.65399998240173,
+          "reranking_ms": 1240.77419997775,
+          "total_ms": 1468.5974999447353
+        },
+        {
+          "question_id": "tqa_odql_10521",
+          "embedding_ms": 50.18320001545362,
+          "search_ms": 169.65019999770448,
+          "reranking_ms": 1153.3211000205483,
+          "total_ms": 1373.1545000337064
+        },
+        {
+          "question_id": "tqa_sfq_22208",
+          "embedding_ms": 43.435500003397465,
+          "search_ms": 174.46159999235533,
+          "reranking_ms": 1109.9955000099726,
+          "total_ms": 1327.8926000057254
+        }
+      ],
+      "median_ms": {
+        "embedding_ms": 43.750799988629296,
+        "search_ms": 174.46159999235533,
+        "reranking_ms": 1229.5864999759942,
+        "total_ms": 1443.0934999836609
+      }
+    }
+  }
+}

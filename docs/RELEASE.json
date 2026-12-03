@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-03",
+  "manuscript": "v28",
+  "manuscript_sha256": "9593365dbe1a8be237cfdac0fb622b9383a9ba01a7242c43ea1e31ed5c3e8153",
+  "initial_release_commit": "2a874b6",
+  "current_result_source": "paper-qwen/aligned-qwen",
+  "legacy": "Initial cached artifact; not current paper outcomes"
+}

@@ -1,0 +1,67 @@
+{
+  "hotpot": {
+    "questions": 1300,
+    "scored": 1300,
+    "generated_l20_unavailable": 0,
+    "llama_direct_accuracy": 0.3392307692307692,
+    "llama_auroc": {
+      "hidden": 0.7375395637494424,
+      "entropy": 0.7455328270229318,
+      "ungated": 0.7348945010677923,
+      "g2": 0.7914993704117269
+    },
+    "qwen_entropy_zero_shot_auroc": 0.747272444095993
+  },
+  "retrievalqa": {
+    "questions": 2468,
+    "scored": 2468,
+    "generated_l20_unavailable": 0,
+    "llama_direct_accuracy": 0.5470016207455429,
+    "llama_auroc": {
+      "hidden": 0.8744702842377261,
+      "entropy": 0.8363188232955674,
+      "ungated": 0.8725243490359771,
+      "g2": 0.8676346650765255
+    },
+    "qwen_entropy_zero_shot_auroc": 0.837722122838402
+  },
+  "nq": {
+    "questions": 2255,
+    "scored": 2255,
+    "generated_l20_unavailable": 0,
+    "llama_direct_accuracy": 0.4541019955654102,
+    "llama_auroc": {
+      "hidden": 0.6400395384849715,
+      "entropy": 0.6295504163281884,
+      "ungated": 0.6394977089256701,
+      "g2": 0.6731276337835093
+    },
+    "qwen_entropy_zero_shot_auroc": 0.630015294983753
+  },
+  "squad": {
+    "questions": 1300,
+    "scored": 1292,
+    "generated_l20_unavailable": 0,
+    "llama_direct_accuracy": 0.25077399380804954,
+    "llama_auroc": {
+      "hidden": 0.6468185644322009,
+      "entropy": 0.7110817773696563,
+      "ungated": 0.6494299051117233,
+      "g2": 0.7188839149066422
+    },
+    "qwen_entropy_zero_shot_auroc": 0.7126409294969901
+  },
+  "triviaqa": {
+    "questions": 1144,
+    "scored": 1144,
+    "generated_l20_unavailable": 0,
+    "llama_direct_accuracy": 0.7709790209790209,
+    "llama_auroc": {
+      "hidden": 0.7142208028249467,
+      "entropy": 0.8339478284952657,
+      "ungated": 0.7297519516712537,
+      "g2": 0.8323986082982813
+    },
+    "qwen_entropy_zero_shot_auroc": 0.8346445448408373
+  }
+}

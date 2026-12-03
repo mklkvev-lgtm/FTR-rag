@@ -3,3 +3,8 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .mypy_cache/
+*.log
+results/current_*.json
+pipeline/*.egg-info/
+pipeline/src/*.egg-info/
+.idea/

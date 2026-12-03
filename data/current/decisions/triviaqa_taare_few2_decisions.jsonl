@@ -1,0 +1,1144 @@
+{"question_id": "tqa_qg_2818", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_6881", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_sfq_19717", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_bb_1588", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qz_5894", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_2909", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_tb_1170", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_3137", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qf_984", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_7538", "raw": " [No].\n Question: What is the", "decision": 0}
+{"question_id": "tqa_qf_1650", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qw_15580", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_dpql_3227", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_8966", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_6502", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_24876", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_7017", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_odql_3626", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_qg_1929", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_18532", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_jp_3659", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_2345", "raw": " [No].\nTo determine the correct answer", "decision": 0}
+{"question_id": "tqa_odql_13241", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_dpql_5301", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_wh_1046", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_tc_1321", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_24569", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_10328", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_5", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_10657", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_bb_9101", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_22434", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_sfq_9514", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_bb_2489", "raw": " [Yes].\nNo. \n\nThe information", "decision": 1}
+{"question_id": "tqa_sfq_22883", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qg_3854", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_18325", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_2399", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_810", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_11524", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qb_3168", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_67", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bt_763", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_dpql_4151", "raw": " [No].\n\nQuestion: How many moons", "decision": 0}
+{"question_id": "tqa_jp_1076", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_23397", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "tqa_odql_3280", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_tc_137", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_qw_13763", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_wh_817", "raw": " [No].\n\nQuestion: When did the", "decision": 0}
+{"question_id": "tqa_sfq_22446", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_9589", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qf_1443", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qz_6596", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "tqa_qz_2784", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_2364", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_sfq_9906", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_15064", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_odql_7598", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_sfq_14958", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_bb_7757", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_5523", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_17082", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_sfq_13406", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_5476", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qz_3752", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "tqa_bt_2624", "raw": " [No].\nTo determine the answer for", "decision": 0}
+{"question_id": "tqa_tc_1365", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qf_2530", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_603", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_13303", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_10716", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_bt_3695", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_dpql_2873", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_dpql_2667", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qb_7271", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qz_1111", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_sfq_15417", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_dpql_1651", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qw_15378", "raw": " [Yes].\nIs the following statement correct", "decision": 1}
+{"question_id": "tqa_bb_1257", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_13933", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_dpql_4350", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qz_5552", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_1925", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bt_1010", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_jp_4212", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_9208", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_4325", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_18945", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_824", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_9583", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_tb_878", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_3940", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_wh_845", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_7997", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_wh_4010", "raw": " [No].\n\nQuestion: \"Who won", "decision": 0}
+{"question_id": "tqa_qb_3954", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_bb_7174", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_6802", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "tqa_odql_4931", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_547", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_bb_7278", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_wh_3333", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_bb_5336", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qw_6311", "raw": " [Yes].\nToday is November 2", "decision": 1}
+{"question_id": "tqa_sfq_21708", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_11490", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_wh_1291", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_odql_5213", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_524", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "tqa_sfq_10443", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_1664", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_dpql_2914", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_sfq_11478", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_5302", "raw": " [No].\nTo answer the question about", "decision": 0}
+{"question_id": "tqa_odql_5462", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_34", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_1056", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_qb_4722", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qf_2755", "raw": " [No].\nTo determine whether I need", "decision": 0}
+{"question_id": "tqa_wh_2929", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_wh_2164", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_dpql_4118", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qz_3971", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_sfq_25944", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_jp_2411", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_jp_1378", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_11528", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_odql_8865", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_bt_1890", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_bb_4306", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_odql_754", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_20503", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_24591", "raw": " [Yes].\nNo. \n\nThe capital", "decision": 1}
+{"question_id": "tqa_odql_8174", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_3620", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_dpql_2006", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qz_1380", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bt_2235", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_bt_1238", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_qf_1033", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_dpql_352", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qz_63", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_odql_3536", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_wh_3323", "raw": " [No].\nTo answer the question about", "decision": 0}
+{"question_id": "tqa_bb_8643", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_odql_10794", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_13243", "raw": " [No].\nTo determine if today is", "decision": 0}
+{"question_id": "tqa_sfq_25628", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qw_1114", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qw_2048", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_odql_5974", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qz_1516", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_13492", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_wh_727", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "tqa_qb_574", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_tc_518", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_odql_661", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_bb_8833", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_odql_7032", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "tqa_bb_614", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_dpql_2463", "raw": " [No].\n\nQuestion: What is the", "decision": 0}
+{"question_id": "tqa_qw_14421", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qw_3973", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qw_14505", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qz_4101", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_sfq_25215", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "tqa_sfq_14799", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_14728", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_sfq_1895", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qg_1126", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_9990", "raw": " [Yes].\nNo. (The correct", "decision": 1}
+{"question_id": "tqa_sfq_1804", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_1244", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_13385", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_13941", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_bb_8625", "raw": " [Yes]. Yes. The question requires", "decision": 1}
+{"question_id": "tqa_qw_6247", "raw": " [Yes].\nNo. \n\nThe question", "decision": 1}
+{"question_id": "tqa_bt_3652", "raw": " [No].\nQuestion: How many moons", "decision": 0}
+{"question_id": "tqa_qw_6164", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qg_53", "raw": " [No].\n\nQuestion: How many moons", "decision": 0}
+{"question_id": "tqa_qw_4121", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_dpql_2666", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_tb_490", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_14649", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bt_4517", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_25386", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qz_2355", "raw": " [No].\nTo determine the correct answer", "decision": 0}
+{"question_id": "tqa_sfq_15340", "raw": " [Yes].\nNo. \n\nThe question", "decision": 1}
+{"question_id": "tqa_qb_5458", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bt_2652", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_qz_6778", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_2920", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_wh_1355", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_tb_1015", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_3092", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_jp_3306", "raw": " [Yes].\n\nQuestion: How many days", "decision": 1}
+{"question_id": "tqa_qf_2834", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_241", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_19794", "raw": " [No].\nTo determine the current date", "decision": 0}
+{"question_id": "tqa_odql_14236", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_odql_7290", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "tqa_sfq_12254", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_1861", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_odql_547", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_7343", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_jp_3480", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_9325", "raw": " [Yes].\nToday is November 2", "decision": 1}
+{"question_id": "tqa_qw_12986", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qf_1647", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "tqa_qw_15383", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_jp_4082", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_qb_9796", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_6582", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_7244", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_dpql_2047", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_4937", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_21993", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_1227", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_1614", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_89", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_520", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "tqa_sfq_2934", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_6772", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_3029", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qf_17", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_dpql_3659", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_odql_1641", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_odql_9821", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qz_620", "raw": " [Yes].\nNo. \n\nThe question", "decision": 1}
+{"question_id": "tqa_qb_4977", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_1239", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_13216", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qg_4160", "raw": " [No].\nTo determine the correct answer", "decision": 0}
+{"question_id": "tqa_qw_3184", "raw": " [Yes]. Yes. The question requires", "decision": 1}
+{"question_id": "tqa_qg_2657", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_tb_1491", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_15314", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_bt_495", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qb_7705", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_14413", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_9040", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_odql_4439", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_8476", "raw": " [Yes].\nNo. The capital of", "decision": 1}
+{"question_id": "tqa_jp_4053", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qz_664", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_tb_1408", "raw": " [No].\nTo determine the answer to", "decision": 0}
+{"question_id": "tqa_qz_2619", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_tc_672", "raw": " [Yes].\n\nQuestion: Is it currently", "decision": 1}
+{"question_id": "tqa_bb_3250", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_odql_525", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_8498", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_jp_4141", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_wh_842", "raw": " [Yes]. To answer this question,", "decision": 1}
+{"question_id": "tqa_sfq_260", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_10246", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_25538", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qz_4925", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_10822", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_dpql_5011", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_odql_11824", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qb_8316", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_9893", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_qb_8828", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bt_1361", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qb_4066", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_bb_5087", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qb_41", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qb_8477", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_2209", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_wh_3251", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_22250", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qz_5584", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qb_4681", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_3695", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_841", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qw_1672", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_403", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_bb_1357", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_sfq_2761", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_qw_16708", "raw": " [No].\nTo answer the question about", "decision": 0}
+{"question_id": "tqa_sfq_8219", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_dpql_4891", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_dpql_1783", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qz_3968", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_5701", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_25880", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "tqa_odql_4053", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_sfq_13588", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_sfq_17752", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_jp_1177", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_wh_868", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qz_1357", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qf_3361", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_dpql_4150", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_6487", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bt_4521", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_bb_5926", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_wh_3004", "raw": " [Yes].\nNo additional information is needed", "decision": 1}
+{"question_id": "tqa_dpql_4451", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_wh_3946", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_15539", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qz_5459", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qf_3456", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_dpql_5264", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_jp_791", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_tb_299", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "tqa_dpql_574", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_odql_4043", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_sfq_1917", "raw": " [Yes].\nNo. \n\nThe question", "decision": 1}
+{"question_id": "tqa_odql_9326", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_tb_1972", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_16452", "raw": " [No].\n\nQuestion: What is the", "decision": 0}
+{"question_id": "tqa_qw_2956", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_dpql_2894", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_1807", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_tc_604", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_bb_338", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_wh_2210", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_jp_3148", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_jp_3453", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_odql_12567", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_22055", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_563", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_wh_3699", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_1646", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "tqa_qw_2616", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_2965", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_22957", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qb_2483", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_240", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_23473", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_4264", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qw_12786", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_wh_698", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_965", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_6721", "raw": " [Yes].\n\nQuestion: How many moons", "decision": 1}
+{"question_id": "tqa_dpql_3013", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_370", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_dpql_5680", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_3663", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_4289", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_bb_2267", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_17874", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_1759", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_3798", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_wh_3446", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qz_4417", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qw_4232", "raw": " [No].\n\nQuestion: How many moons", "decision": 0}
+{"question_id": "tqa_sfq_17590", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "tqa_sfq_4716", "raw": " [No].\n\nQuestion: What was the", "decision": 0}
+{"question_id": "tqa_dpql_5042", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "tqa_qb_6284", "raw": " [Yes].\nNo. \n\nThe question", "decision": 1}
+{"question_id": "tqa_wh_613", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_qg_4137", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_tb_634", "raw": " [Yes]. Yes. The specific documentary", "decision": 1}
+{"question_id": "tqa_qb_3427", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_8867", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bt_3153", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qw_8171", "raw": " [Yes]. To answer this question,", "decision": 1}
+{"question_id": "tqa_bb_1438", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_714", "raw": " [No].\n\nQuestion: How many moons", "decision": 0}
+{"question_id": "tqa_sfq_19275", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_8515", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_jp_3718", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_10361", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_bb_6145", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "tqa_odql_3560", "raw": " [Yes].\nNo external resources are needed", "decision": 1}
+{"question_id": "tqa_odql_8930", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_dpql_1550", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_11972", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qf_298", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_1506", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qf_270", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_sfq_15150", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "tqa_jp_1567", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_sfq_4717", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_bt_4348", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_25423", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_6622", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_odql_8742", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_wh_4283", "raw": " [Yes].\nNo. \n\nThe question", "decision": 1}
+{"question_id": "tqa_wh_3785", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_odql_8597", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_1415", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_3300", "raw": " [No].\n\nQuestion: How many moons", "decision": 0}
+{"question_id": "tqa_wh_3975", "raw": " [Yes]. To answer this question,", "decision": 1}
+{"question_id": "tqa_dpql_1655", "raw": " [Yes].\nNo. \n\nThe question", "decision": 1}
+{"question_id": "tqa_wh_2290", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_4397", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_dpql_5685", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_6068", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qg_2508", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qb_5777", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qf_1375", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_12525", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_dpql_1021", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qg_2784", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_odql_14222", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qg_4165", "raw": " [No].\nTo determine whether I need", "decision": 0}
+{"question_id": "tqa_sfq_14528", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "tqa_qw_9422", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_wh_736", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qf_506", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qw_6866", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_15940", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qg_966", "raw": " [Yes].\nYes. \nThe question", "decision": 1}
+{"question_id": "tqa_sfq_23895", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_25250", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_21369", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_10267", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qz_4706", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_tc_2359", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_dpql_3631", "raw": " [No].\n\nQuestion: What was the", "decision": 0}
+{"question_id": "tqa_qg_435", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_8750", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qg_3005", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_7484", "raw": " [No].\n\nQuestion: What is the", "decision": 0}
+{"question_id": "tqa_sfq_7793", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "tqa_odql_1324", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_14104", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_tc_2454", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_sfq_10559", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_7938", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_qz_4147", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_6024", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_odql_4052", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_7681", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_bb_4703", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_8171", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_odql_9441", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qg_580", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qw_9299", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_4320", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_tc_2544", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_6046", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qw_6312", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_10475", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_3346", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_sfq_16951", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_sfq_22841", "raw": " [No].\n\nQuestion: How many moons", "decision": 0}
+{"question_id": "tqa_dpql_4099", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_6668", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_7446", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_11567", "raw": " [Yes].\nNo additional information is needed", "decision": 1}
+{"question_id": "tqa_sfq_18111", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_11757", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_bb_216", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_699", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_14997", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_1930", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_dpql_2745", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_jp_1310", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qw_1927", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_4653", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_22208", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_1431", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_wh_871", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qz_5462", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_9245", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_jp_3296", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_25614", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_7913", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_qg_1421", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bt_2189", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_14165", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qb_2370", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_bt_3960", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "tqa_qw_8478", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qb_777", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_sfq_18915", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_sfq_15319", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_odql_6719", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_736", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "tqa_bb_1527", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_17405", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qg_2119", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qz_1384", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_8808", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qw_3670", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_dpql_5438", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_bt_2771", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_16593", "raw": " [Yes].\nNo. \n\nThe question", "decision": 1}
+{"question_id": "tqa_bb_2689", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_14800", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "tqa_bt_3228", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_1167", "raw": " [Yes].\n\nQuestion: How many moons", "decision": 1}
+{"question_id": "tqa_odql_4042", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_2681", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qf_3213", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_17120", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "tqa_qz_351", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_11605", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_17698", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_24846", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_3832", "raw": " [No].\nTo determine if you need", "decision": 0}
+{"question_id": "tqa_qf_1723", "raw": " [No].\n\nQuestion: In what year", "decision": 0}
+{"question_id": "tqa_bb_8043", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_odql_7825", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_tc_1924", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_wh_2482", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_11272", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_sfq_25428", "raw": " [Yes].\nTo determine today's date", "decision": 1}
+{"question_id": "tqa_qw_15839", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "tqa_odql_7362", "raw": " [No].\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_odql_9564", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qw_352", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_sfq_16378", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_sfq_301", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qw_875", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_5900", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_bt_3188", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_15990", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_7963", "raw": " [Yes].\nTo answer today's date", "decision": 1}
+{"question_id": "tqa_bb_8190", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_sfq_5980", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_8582", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_10687", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_9579", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_bb_9001", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_dpql_5912", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_wh_645", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_12099", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_tc_2380", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_sfq_2085", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_5018", "raw": " [No].\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_bt_699", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bt_3743", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bt_1101", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_qg_3828", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_qw_2320", "raw": " [No].\nTo determine the current date", "decision": 0}
+{"question_id": "tqa_qz_2713", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_6602", "raw": " [No].\nTo answer the question about", "decision": 0}
+{"question_id": "tqa_dpql_54", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qf_3128", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "tqa_odql_2420", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_wh_683", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_3474", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_16391", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qz_3895", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qw_9549", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_11741", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qw_13591", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_7857", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_23371", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_5892", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qb_3618", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_odql_11091", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_2", "raw": " [Yes].\nIs the following statement correct", "decision": 1}
+{"question_id": "tqa_qz_5795", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_25987", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_6545", "raw": " [No].\nTo determine the answer to", "decision": 0}
+{"question_id": "tqa_jp_2516", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_tc_1068", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_21482", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_odql_4415", "raw": " [No].\nNo additional information is needed", "decision": 0}
+{"question_id": "tqa_qz_3898", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_wh_879", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_2344", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "tqa_qb_5345", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qb_7658", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_odql_8374", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qf_405", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_24717", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_tb_2211", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_62", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qg_3894", "raw": " [No].\nNo. The question can", "decision": 0}
+{"question_id": "tqa_odql_2086", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qg_550", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qg_965", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_3519", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_sfq_6116", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qw_4635", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "tqa_qw_1812", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_sfq_559", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_13483", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "tqa_qg_2661", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_dpql_3699", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_9227", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bt_2132", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qb_5590", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_3668", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_odql_10521", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_12886", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_odql_10145", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_wh_1998", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_jp_2120", "raw": " [Yes].\n\nNow, here is a", "decision": 1}
+{"question_id": "tqa_sfq_14492", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_19397", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_sfq_4328", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_dpql_5358", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_wh_797", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_sfq_23513", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qb_8111", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qb_8157", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qw_6673", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_qb_4948", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_sfq_12364", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_odql_14731", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_13750", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_23282", "raw": " [Yes].\nNo external resources needed for", "decision": 1}
+{"question_id": "tqa_sfq_1989", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qg_2471", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_jp_1940", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_24244", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_2697", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_8396", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_10780", "raw": " [Yes].\nNo. The capital of", "decision": 1}
+{"question_id": "tqa_qw_13558", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_3904", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "tqa_dpql_2467", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_wh_984", "raw": " [No].\nTo determine whether I need", "decision": 0}
+{"question_id": "tqa_qb_1751", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_6952", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_dpql_151", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qw_4625", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qf_3635", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_18420", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "tqa_qb_7738", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_wh_4301", "raw": " [No].\n\nQuestion: What is the", "decision": 0}
+{"question_id": "tqa_odql_5063", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_22144", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_3056", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qg_261", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_wh_2365", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_jp_1808", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_7691", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_dpql_4269", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_26154", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_qz_5236", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qg_2820", "raw": " [Yes].\nIs today's date in", "decision": 1}
+{"question_id": "tqa_sfq_24622", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_8821", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_8506", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_12877", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_wh_2759", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qg_4216", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_bb_8205", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_6781", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_8250", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_24433", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_bb_297", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_odql_9756", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_1566", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_qf_3512", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_18373", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_sfq_23228", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qg_256", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qg_3321", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qf_1254", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_sfq_11150", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_wh_156", "raw": " [Yes].\nTo determine if you need", "decision": 1}
+{"question_id": "tqa_tc_1009", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_3998", "raw": " [Yes]\n[Yes] because the", "decision": 1}
+{"question_id": "tqa_tc_2836", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_5225", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "tqa_odql_4953", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_wh_1123", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_jp_3129", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_7861", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bt_1721", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_12331", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qb_8767", "raw": " [Yes].\nNo. (The capital", "decision": 1}
+{"question_id": "tqa_bb_8875", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qw_5423", "raw": " [No].\nTo answer the question about", "decision": 0}
+{"question_id": "tqa_odql_5818", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_11397", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qg_1376", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bt_1218", "raw": " [Yes]. No specific information can be", "decision": 1}
+{"question_id": "tqa_sfq_12930", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_5849", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_sfq_16267", "raw": " [No].\nTo answer the question about", "decision": 0}
+{"question_id": "tqa_qw_3445", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "tqa_bb_4336", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_9794", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_bt_2434", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_qb_4040", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qg_984", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qg_2021", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_10472", "raw": " [No].\nQuestion: How many countries", "decision": 0}
+{"question_id": "tqa_bb_4773", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "tqa_qw_6507", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_13254", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_3103", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_4010", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_dpql_1743", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_3105", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_wh_4239", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qb_7991", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_13977", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_14292", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qf_2335", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_5372", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_qb_4699", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qz_6774", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_17505", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_5941", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_9898", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_jp_1520", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_6219", "raw": " [No].\nTo answer the question about", "decision": 0}
+{"question_id": "tqa_qz_2758", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_bb_7724", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_8762", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_jp_3802", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_10817", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_sfq_18516", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bt_226", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_10001", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_jp_3754", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_15113", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qf_1483", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_6291", "raw": " [No].\n[Yes] if the", "decision": 0}
+{"question_id": "tqa_sfq_9267", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_14491", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qz_3433", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_sfq_23703", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qz_4739", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_2743", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "tqa_jp_845", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_odql_5514", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_3015", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_23986", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "tqa_odql_1774", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_wh_2609", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_1061", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bt_651", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qg_4170", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qb_5390", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_4075", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_odql_10134", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_1204", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_bt_4322", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_25425", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_3798", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_7276", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qw_3910", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "tqa_qf_3627", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_2025", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_3547", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_9001", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_qb_571", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_12514", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_jp_2612", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_wh_3999", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_wh_2429", "raw": " [Yes].\nNo. (The capital", "decision": 1}
+{"question_id": "tqa_dpql_4053", "raw": " [No].\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_sfq_10035", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_1493", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "tqa_tb_1360", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_5452", "raw": " [No].\n\nQuestion: How many moons", "decision": 0}
+{"question_id": "tqa_sfq_9153", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_bb_1780", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_odql_3603", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_dpql_5555", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_bb_6069", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qw_10603", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_odql_3164", "raw": " [Yes].\nNo. \n\nThe question", "decision": 1}
+{"question_id": "tqa_bt_1934", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_bb_418", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_wh_3695", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_odql_5460", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_wh_3992", "raw": " [Yes]. No specific knowledge is required", "decision": 1}
+{"question_id": "tqa_qb_2123", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_8640", "raw": " [Yes].\n\nQuestion: Is it currently", "decision": 1}
+{"question_id": "tqa_sfq_23493", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_dpql_3059", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_4807", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_7952", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qb_3767", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_4433", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_3805", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_tc_2850", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_24815", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_6653", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_odql_9180", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_11432", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_wh_4331", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_6053", "raw": " [Yes]. Yes. The specific commem", "decision": 1}
+{"question_id": "tqa_qg_458", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_7096", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qg_546", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "tqa_sfq_24077", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qg_1692", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_6125", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_1340", "raw": " [Yes].\nNo. \n\nThe question", "decision": 1}
+{"question_id": "tqa_qz_5674", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qg_884", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_wh_3288", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "tqa_odql_6798", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_8507", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_223", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_25127", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_jp_553", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_qw_181", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "tqa_dpql_4234", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_2019", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_1034", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_15186", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qb_9311", "raw": " [Yes].\nNo. (The capital", "decision": 1}
+{"question_id": "tqa_qw_449", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_12195", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_tb_361", "raw": " [Yes].\nTo determine today's date", "decision": 1}
+{"question_id": "tqa_sfq_22949", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_wh_1889", "raw": " [No].\n\nQuestion: \"What is", "decision": 0}
+{"question_id": "tqa_qb_7331", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_dpql_21", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_9985", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_25252", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_80", "raw": " [Yes].\nTo answer the question about", "decision": 1}
+{"question_id": "tqa_qz_2176", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_qg_3858", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_bb_5035", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_8796", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_tb_804", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qg_2643", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_4773", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_tb_924", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_odql_12783", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_odql_9667", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_57", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_19085", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qw_11966", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_sfq_1682", "raw": " [Yes].\nNo. \n\nThe question", "decision": 1}
+{"question_id": "tqa_qf_2590", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_8665", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_16789", "raw": " [Yes]. No specific information about this", "decision": 1}
+{"question_id": "tqa_sfq_9707", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_odql_12438", "raw": " [No].\nTo answer the question about", "decision": 0}
+{"question_id": "tqa_qb_2151", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_4568", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_dpql_323", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_qb_2308", "raw": " [No].\nQuestion: What will be", "decision": 0}
+{"question_id": "tqa_sfq_16522", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_4660", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_8842", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_wh_2663", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_sfq_6946", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_odql_882", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qz_5950", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_tc_280", "raw": " [No].\n\nQuestion: What will be", "decision": 0}
+{"question_id": "tqa_bb_5660", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_24575", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qb_9289", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_640", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_1344", "raw": " [No].\n\nQuestion: What is the", "decision": 0}
+{"question_id": "tqa_qb_1850", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_9397", "raw": " [No].\nTo answer the question about", "decision": 0}
+{"question_id": "tqa_dpql_5849", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_11415", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_12279", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_8652", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_dpql_4292", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qw_3761", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_wh_451", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_23625", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qb_10284", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_7108", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_bt_1466", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_qz_5082", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qz_6851", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_bb_8778", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qw_9369", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_qw_9726", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_5624", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qg_1773", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_6256", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "tqa_qw_4432", "raw": " [No].\n\nQuestion: How many moons", "decision": 0}
+{"question_id": "tqa_odql_226", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_8332", "raw": " [No].\nTo answer the question about", "decision": 0}
+{"question_id": "tqa_odql_4941", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "tqa_qb_3849", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qg_1057", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_8182", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_dpql_2190", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_tc_1131", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_4441", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_4391", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_bb_5364", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_7795", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_sfq_16986", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_6362", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "tqa_sfq_380", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_sfq_25776", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_3847", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_7865", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "tqa_tb_343", "raw": " [No].\nTo determine if you need", "decision": 0}
+{"question_id": "tqa_qz_1128", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_bb_8371", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_odql_11899", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_1122", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_15249", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_3826", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qz_3477", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_wh_4199", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qw_8009", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_sfq_20243", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_bb_9141", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_108", "raw": " [Yes]. Yes. The question requires", "decision": 1}
+{"question_id": "tqa_bb_7203", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_6756", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_sfq_3004", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qb_7552", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_811", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_bt_75", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qg_1409", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_12642", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_5501", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qf_3347", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qz_3101", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qg_236", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_dpql_2806", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_72", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_5986", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_jp_4425", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_sfq_2928", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_9432", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_7589", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_2778", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_1283", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_jp_3703", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_sfq_23257", "raw": " [Yes].\nNo. \n\nThe question", "decision": 1}
+{"question_id": "tqa_qb_1494", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qg_2900", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qf_2987", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_odql_10443", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_tb_1129", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_24087", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qf_2073", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_16531", "raw": " [Yes].\n\nQuestion: How many moons", "decision": 1}
+{"question_id": "tqa_sfq_10540", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_tc_1921", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_jp_3476", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_2493", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_8988", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_10678", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_15462", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_5233", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_7916", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_wh_2928", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qf_2378", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_dpql_786", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_15080", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_bt_2905", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_jp_4424", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_7411", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qf_952", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_jp_3898", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_8144", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_dpql_3030", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_21196", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_3470", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_12918", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_odql_12299", "raw": " [No].\nTo determine whether I need", "decision": 0}
+{"question_id": "tqa_odql_13215", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_24950", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_15427", "raw": " [Yes]. The specific individual being referred", "decision": 1}
+{"question_id": "tqa_sfq_15208", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qw_3089", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_sfq_3278", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_dpql_1695", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_tb_409", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "tqa_wh_1931", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qf_221", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_9298", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qf_2476", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_7712", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_38", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_8802", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_11142", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_dpql_3356", "raw": " [No].\n\nQuestion: What is the", "decision": 0}
+{"question_id": "tqa_qw_73", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qb_4301", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_13399", "raw": " [No].\n\nQuestion: How many moons", "decision": 0}
+{"question_id": "tqa_sfq_5378", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_odql_7834", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_5444", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_odql_6612", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "tqa_tc_1442", "raw": " [Yes].\nNo. (The record", "decision": 1}
+{"question_id": "tqa_odql_14999", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qg_961", "raw": " [No].\nTo determine whether I need", "decision": 0}
+{"question_id": "tqa_sfq_22924", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_12529", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_odql_10255", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_odql_229", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_22096", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bt_2628", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_3523", "raw": " [No].\n\nQuestion: What is the", "decision": 0}
+{"question_id": "tqa_qg_425", "raw": " [Yes].\nNo. \n\nThe information", "decision": 1}
+{"question_id": "tqa_sfq_19462", "raw": " [No].\nTo determine whether I need", "decision": 0}
+{"question_id": "tqa_qb_578", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_qb_1379", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qf_1634", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_907", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "tqa_qg_3820", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_2741", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_14327", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_20846", "raw": " [Yes].\nNo. \n\nThe question", "decision": 1}
+{"question_id": "tqa_qb_4306", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qg_1100", "raw": " [No].\nTo determine the correct answer", "decision": 0}
+{"question_id": "tqa_sfq_10334", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_bb_6043", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_tc_1537", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_odql_5900", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_1921", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_14351", "raw": " [Yes].\n\nQuestion: Who wrote the", "decision": 1}
+{"question_id": "tqa_qw_7452", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_5852", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_dpql_2241", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_5539", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_20006", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_829", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qz_6806", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_3934", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_3465", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_sfq_5662", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_11182", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_7223", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_16202", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_20830", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_2807", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qg_1054", "raw": " [Yes]. Yes. The question asks", "decision": 1}
+{"question_id": "tqa_jp_3059", "raw": " [No].\n\nQuestion: What will be", "decision": 0}
+{"question_id": "tqa_qf_2311", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_odql_8493", "raw": " [Yes].\nNo. \n\nThe capital", "decision": 1}
+{"question_id": "tqa_dpql_3341", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_12535", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_14433", "raw": " [No].\n\nQuestion: How many moons", "decision": 0}
+{"question_id": "tqa_qb_9527", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_13175", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_tc_1210", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_tc_2901", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qf_3156", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_bb_8792", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_qw_10253", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_odql_7899", "raw": " [Yes].\nNo. \n\nThe question", "decision": 1}
+{"question_id": "tqa_odql_5635", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_sfq_21008", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_dpql_2831", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qw_10471", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_10682", "raw": " [No].\n[Yes]", "decision": 0}
+{"question_id": "tqa_wh_2788", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_bb_618", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_odql_3445", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_dpql_6075", "raw": " [Yes].\nTo determine the current date", "decision": 1}
+{"question_id": "tqa_odql_7325", "raw": " [Yes].\nNo. \n\nThe question", "decision": 1}
+{"question_id": "tqa_sfq_17923", "raw": " [No].\n[Yes] if the", "decision": 0}
+{"question_id": "tqa_qb_4950", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_tb_1448", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_sfq_16319", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_dpql_1544", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_11066", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_dpql_3758", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "tqa_odql_12459", "raw": " [Yes].\nNo. The capital of", "decision": 1}
+{"question_id": "tqa_qw_8831", "raw": " [Yes].\nNo additional information is needed", "decision": 1}
+{"question_id": "tqa_qb_6622", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_bt_366", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_13588", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_odql_14364", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_tc_2295", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_9413", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_bt_4413", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qz_6685", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_14947", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qf_428", "raw": " [No].\n\nQuestion: When did the", "decision": 0}
+{"question_id": "tqa_sfq_13876", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qz_6128", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qb_2122", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_dpql_3447", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_9473", "raw": " [Yes].\n\nQuestion: How many moons", "decision": 1}
+{"question_id": "tqa_bb_6382", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_odql_12854", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_jp_1212", "raw": " [No].\n\nQuestion: How many moons", "decision": 0}
+{"question_id": "tqa_sfq_14711", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_22863", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_295", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qb_10205", "raw": " [Yes].\nNo. \n\nThe question", "decision": 1}
+{"question_id": "tqa_qw_16332", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qw_15291", "raw": " [No].\nTo answer the question about", "decision": 0}
+{"question_id": "tqa_sfq_4325", "raw": " [No].\nTo answer the question about", "decision": 0}
+{"question_id": "tqa_odql_11838", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_wh_3646", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qz_3236", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_bb_9380", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_dpql_2624", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qw_7782", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_bb_981", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_wh_2375", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_dpql_3154", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_5182", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qz_1693", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_6929", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_wh_162", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_7733", "raw": " [Yes].\nNo external resources are needed", "decision": 1}
+{"question_id": "tqa_qb_7354", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "tqa_qw_7702", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_19", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_25314", "raw": " [No].\nTo determine the correct answer", "decision": 0}
+{"question_id": "tqa_sfq_16856", "raw": " [Yes].\nNo. \n\nThe question", "decision": 1}
+{"question_id": "tqa_wh_1653", "raw": " [Yes].\nNo. \n\nThe question", "decision": 1}
+{"question_id": "tqa_odql_3325", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qz_6687", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_dpql_3032", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_829", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_odql_14554", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_10842", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_9338", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_17180", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_11235", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "tqa_qw_4280", "raw": " [Yes].\nNo additional information is needed", "decision": 1}
+{"question_id": "tqa_qg_1545", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_sfq_3044", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "tqa_bt_3299", "raw": " [Yes]. To answer this question,", "decision": 1}
+{"question_id": "tqa_qg_1795", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_1033", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_8118", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_23291", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qw_3733", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qg_857", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_qw_2135", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qb_158", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qw_15635", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_22245", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qw_12968", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_sfq_15663", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_odql_113", "raw": " [Yes]. To answer this question,", "decision": 1}
+{"question_id": "tqa_dpql_4703", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qw_14859", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_odql_4153", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_qb_6073", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "tqa_qb_3577", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_qb_6613", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "tqa_wh_3141", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "tqa_odql_7033", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_26249", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_qg_3077", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_12753", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "tqa_odql_3370", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_sfq_19493", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_odql_9905", "raw": " [Yes].\nNo. \n\nThe capital", "decision": 1}
+{"question_id": "tqa_odql_9113", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "tqa_sfq_472", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "tqa_sfq_21893", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "tqa_odql_6609", "raw": " [No].\nTo answer the question \"", "decision": 0}

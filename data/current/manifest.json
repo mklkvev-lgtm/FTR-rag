@@ -1,0 +1,182 @@
+{
+  "data/current/decisions/hotpot_taare_few2_decisions.jsonl": {
+    "bytes": 127894,
+    "sha256": "a752f48f8408d3ea02e85002b45d4d0c07a5de101079e65ecc99b6f76f3af379"
+  },
+  "data/current/decisions/hotpot_taare_local_decisions.jsonl": {
+    "bytes": 138998,
+    "sha256": "a93026511142146f6ddf4d9b3dcbd159343f485f7c85d39449ddc90ff0fbf569"
+  },
+  "data/current/decisions/hotpot_taare_official_chat_decisions.jsonl": {
+    "bytes": 102681,
+    "sha256": "f33ef5775894f825c0a9058cfc68dfb14a4a08a72a26b765079d251dd1539793"
+  },
+  "data/current/decisions/hotpot_taare_reason_decisions.jsonl": {
+    "bytes": 304035,
+    "sha256": "6498a0c20f85c801ec66381ba26de7c730b455546ad0086ed2eb4c4aee570c1a"
+  },
+  "data/current/decisions/hotpot_taare_zero_decisions.jsonl": {
+    "bytes": 140019,
+    "sha256": "110268668b6433fca3a2d4f726545cd2829ff50255566142392df46081d11851"
+  },
+  "data/current/decisions/nq_taare_few2_decisions.jsonl": {
+    "bytes": 198887,
+    "sha256": "0bfaf55ae1e80a6f1306c1d58f63379cccd3d4400c2ab2d2662be99dc0024f54"
+  },
+  "data/current/decisions/nq_taare_local_decisions.jsonl": {
+    "bytes": 201933,
+    "sha256": "074ae89cdc5a8c8bc0b8b281ec0ae3c3bb29d56890217636df9ee33d4eebd53c"
+  },
+  "data/current/decisions/nq_taare_official_chat_decisions.jsonl": {
+    "bytes": 141266,
+    "sha256": "6ae60a628cd5075c0c91904680b104697fc76a062ca3f0840a5809f1154bdbf4"
+  },
+  "data/current/decisions/nq_taare_reason_decisions.jsonl": {
+    "bytes": 490415,
+    "sha256": "0a8abcd11b2252459e6d0b51f3291d1a084e087f892f0d7d0d2b170005936544"
+  },
+  "data/current/decisions/nq_taare_zero_decisions.jsonl": {
+    "bytes": 204921,
+    "sha256": "7fbb4e12130d023ebc11f2c94e5779a40f02e04d52f34f384838c9ffe58bc3a2"
+  },
+  "data/current/decisions/retrievalqa_taare_few2_decisions.jsonl": {
+    "bytes": 210798,
+    "sha256": "1e5490849a42076ab9a82dc463e5021dd0964d54032250fe0fdffa19743a7e44"
+  },
+  "data/current/decisions/retrievalqa_taare_official_chat_decisions.jsonl": {
+    "bytes": 163620,
+    "sha256": "792c20697d7f645bba15080e0359e3f7b344439a19f4b02c3225a2f5a7aa61b6"
+  },
+  "data/current/decisions/retrievalqa_taare_official_decisions.jsonl": {
+    "bytes": 196807,
+    "sha256": "639bf455918f9183305744ac38ef3daabef5577dc525f11000ed40d3f58846dc"
+  },
+  "data/current/decisions/retrievalqa_taare_reason_decisions.jsonl": {
+    "bytes": 550647,
+    "sha256": "57fc29e99ada0e2710c51e8c576b3958c85aeacdf2b9e325c6a1d9b954fb4fcf"
+  },
+  "data/current/decisions/retrievalqa_taare_zero_decisions.jsonl": {
+    "bytes": 237841,
+    "sha256": "d01cba157ec2ba484e9f7b075f49dffe26c248a3c83fad0cd29a0793e6e7f56d"
+  },
+  "data/current/decisions/squad_taare_few2_decisions.jsonl": {
+    "bytes": 101809,
+    "sha256": "1d0e28f97eea7f5d3dafb3c4f7fdfd40ce86d08257e0f9cece552368dbd5b9ac"
+  },
+  "data/current/decisions/squad_taare_local_decisions.jsonl": {
+    "bytes": 115776,
+    "sha256": "881082d631be2fe88a4a55e2e66a225e9b6639c15d31f25e62a764d72e4d2b8d"
+  },
+  "data/current/decisions/squad_taare_official_chat_decisions.jsonl": {
+    "bytes": 78934,
+    "sha256": "e2601e64031514c9378aaeb9b191c5714b561f6b747b232c2d8e994c67be6495"
+  },
+  "data/current/decisions/squad_taare_reason_decisions.jsonl": {
+    "bytes": 280890,
+    "sha256": "6a0948e03c323d76fc3891d76f63aa6aee1487a6644aeaac91eb182edb261749"
+  },
+  "data/current/decisions/squad_taare_zero_decisions.jsonl": {
+    "bytes": 118215,
+    "sha256": "adc3f2aae03f53b278170a75d2c72c12308aba179d44b8fbb53f4bfb0134ae17"
+  },
+  "data/current/decisions/triviaqa_taare_few2_decisions.jsonl": {
+    "bytes": 97732,
+    "sha256": "d5543fd3e0efb70b72612297c3339028be37ae2470b5264a31be1f4a1fe16a79"
+  },
+  "data/current/decisions/triviaqa_taare_local_decisions.jsonl": {
+    "bytes": 106979,
+    "sha256": "62e1396e72b77ea7c6b6777c82c68028fa79ae25bba0a5d8a357d0364d46aaae"
+  },
+  "data/current/decisions/triviaqa_taare_official_chat_decisions.jsonl": {
+    "bytes": 72838,
+    "sha256": "9246c31b9ff01962ee96efc2a0a259049881443acd3d69d2cc55301c400a2150"
+  },
+  "data/current/decisions/triviaqa_taare_reason_decisions.jsonl": {
+    "bytes": 250883,
+    "sha256": "33190e2598b53fb098aeb92c812f0804323c41bb1fa69c8af5904d5d06517741"
+  },
+  "data/current/decisions/triviaqa_taare_zero_decisions.jsonl": {
+    "bytes": 107801,
+    "sha256": "85957f24a133f22fdd88d76a22ed9fb3d1e467dd0ba63c3d141269eabe20d006"
+  },
+  "data/current/features/hotpot_llama.npz": {
+    "bytes": 8155963,
+    "sha256": "fa959b749adec4fe1db038febd3b5320c717b8e5664d55b3ce90521d594e684c"
+  },
+  "data/current/features/hotpot_qwen.npz": {
+    "bytes": 8464489,
+    "sha256": "b9a0db9f9487653cf891ed6b2365dccc673bc21346c5cc07c455c9ebdcb60b83"
+  },
+  "data/current/features/nq_llama.npz": {
+    "bytes": 14102764,
+    "sha256": "77bdc655a2f532b70ccd161a7465627d41d4bea665cc3d29f5f609c96ab45d43"
+  },
+  "data/current/features/nq_qwen.npz": {
+    "bytes": 14661895,
+    "sha256": "0cf8ec31610d2b52718e25f93fb54ecf2b738db9b044a3d07b11baa52a2db259"
+  },
+  "data/current/features/retrievalqa_llama.npz": {
+    "bytes": 15465569,
+    "sha256": "527e26d85f5544b432e0187e0bf67708f9a23ad985348360fe26ad3e1399ae96"
+  },
+  "data/current/features/retrievalqa_qwen.npz": {
+    "bytes": 16040828,
+    "sha256": "ab75a78e096a515c4ea9765a2e955d02d99e874086da6300ad5abeb39d5c5ab7"
+  },
+  "data/current/features/squad_llama.npz": {
+    "bytes": 8133483,
+    "sha256": "24d29f3fde68ac568d75ad317bbdecaa1a7654c6f2ad97bfe69c8dd86082125b"
+  },
+  "data/current/features/squad_qwen.npz": {
+    "bytes": 8400990,
+    "sha256": "6e108f4981f6bf67ec81df39dec1fe23461ef9aeddf3d291f391c5bc12bf0cd3"
+  },
+  "data/current/features/triviaqa_llama.npz": {
+    "bytes": 7171513,
+    "sha256": "d50fb38617a4adea4ace9dc7651c33b5b26b8a2d12c66cfa4f4cf48ae0692e52"
+  },
+  "data/current/features/triviaqa_qwen.npz": {
+    "bytes": 7448982,
+    "sha256": "f44173868131fbbb4e2a7a1e8250f69e6568f949378ada9fa25a7fb55c3fb10f"
+  },
+  "data/current/questions/hotpot.jsonl": {
+    "bytes": 213268,
+    "sha256": "b51b1a761ac0b8344fb6905f5b8c146b575d992f100ba48e4a332538820d51ef"
+  },
+  "data/current/questions/nq.jsonl": {
+    "bytes": 215876,
+    "sha256": "98d0b53ad1a40b0297c60dcac30b224011cc6584faa125d83951ddb91de2df64"
+  },
+  "data/current/questions/retrievalqa.jsonl": {
+    "bytes": 252086,
+    "sha256": "ca7e67fe4fbd9f8fb61bb5bc5011745b524e82f428e01c5f9b40811cbaebf94e"
+  },
+  "data/current/questions/squad.jsonl": {
+    "bytes": 140047,
+    "sha256": "694827be1ae5ded172b783317b7f8b60ba91c357b2a99b99a577a539e58e7dd6"
+  },
+  "data/current/questions/triviaqa.jsonl": {
+    "bytes": 147377,
+    "sha256": "88fb5afd673cf22e5ba9149e4eff13bb7d62aaa9119925d9e8694d0a85c76b4f"
+  },
+  "data/current/scores/hotpot.npz": {
+    "bytes": 99694,
+    "sha256": "a8a0dc7510b2813b652a48d6b243c387e55840400b2849a511b1d73a7dd6a7d7"
+  },
+  "data/current/scores/nq.npz": {
+    "bytes": 144237,
+    "sha256": "0dd1ad6e3fe15d1ab1262d5ce47933723d7929d33e9ab7424675557b45191cee"
+  },
+  "data/current/scores/retrievalqa.npz": {
+    "bytes": 159273,
+    "sha256": "6aa71eb11ecfa856d273699633eae25b53ceda875e475ae2fcf6ebf6e9e23947"
+  },
+  "data/current/scores/squad.npz": {
+    "bytes": 83524,
+    "sha256": "ab6cbba17600d21a39767f81c0290b92de87cc7c8a3dc6ab086d796d0fa7d29b"
+  },
+  "data/current/scores/triviaqa.npz": {
+    "bytes": 78984,
+    "sha256": "32d64232dda4abbf2e8b76c6deee1c4cfb1e4232422bd7d20fad3d039c7c35f0"
+  }
+}

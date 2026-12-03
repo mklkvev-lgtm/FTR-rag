@@ -1,0 +1,111 @@
+{
+  "n": 1300,
+  "capture_batch_sizes": [
+    4,
+    16
+  ],
+  "direct_auroc": 0.8322972433549357,
+  "post_retrieval_auroc": 0.7591232330780248,
+  "paired_rag_accuracy": 0.6115384615384616,
+  "fallback_accuracy": 0.6115384615384616,
+  "fallback_rate": 0.0,
+  "fallback_delta_pp": 0.0,
+  "paired_accuracy_test": {
+    "n": 1300,
+    "retrieved": 1300,
+    "correct": 795,
+    "accuracy": 0.6115384615384616,
+    "saving": 0.0,
+    "loss_pp": 0.0,
+    "meets_1pp": true,
+    "wins": 0,
+    "losses": 0,
+    "accuracy_delta_ci95_pp": [
+      0.0,
+      0.0
+    ],
+    "mcnemar_p": 1.0
+  },
+  "forced_validation_fallback_grid": {
+    "0.05": {
+      "n": 1300,
+      "retrieved": 1230,
+      "correct": 779,
+      "accuracy": 0.5992307692307692,
+      "saving": 0.05384615384615385,
+      "loss_pp": 1.2307692307692308,
+      "meets_1pp": false,
+      "wins": 3,
+      "losses": 19,
+      "accuracy_delta_ci95_pp": [
+        -2.0,
+        -0.5384615384615384
+      ],
+      "mcnemar_p": 0.0008554458618164062
+    },
+    "0.1": {
+      "n": 1300,
+      "retrieved": 1158,
+      "correct": 769,
+      "accuracy": 0.5915384615384616,
+      "saving": 0.10923076923076923,
+      "loss_pp": 2.0,
+      "meets_1pp": false,
+      "wins": 7,
+      "losses": 33,
+      "accuracy_delta_ci95_pp": [
+        -2.923076923076923,
+        -1.0769230769230769
+      ],
+      "mcnemar_p": 4.2277022657799534e-05
+    },
+    "0.2": {
+      "n": 1300,
+      "retrieved": 1032,
+      "correct": 747,
+      "accuracy": 0.5746153846153846,
+      "saving": 0.20615384615384616,
+      "loss_pp": 3.6923076923076925,
+      "meets_1pp": false,
+      "wins": 11,
+      "losses": 59,
+      "accuracy_delta_ci95_pp": [
+        -5.0,
+        -2.4615384615384617
+      ],
+      "mcnemar_p": 4.466174729063311e-09
+    }
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "threshold": null,
+      "n": 260,
+      "fallback": 0
+    },
+    {
+      "fold": 2,
+      "threshold": null,
+      "n": 260,
+      "fallback": 0
+    },
+    {
+      "fold": 3,
+      "threshold": null,
+      "n": 260,
+      "fallback": 0
+    },
+    {
+      "fold": 4,
+      "threshold": null,
+      "n": 260,
+      "fallback": 0
+    },
+    {
+      "fold": 5,
+      "threshold": null,
+      "n": 260,
+      "fallback": 0
+    }
+  ]
+}

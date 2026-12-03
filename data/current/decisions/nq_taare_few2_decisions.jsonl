@@ -1,0 +1,2255 @@
+{"question_id": "nq_test1", "raw": " [Yes]. Yes. \n\nTo provide", "decision": 1}
+{"question_id": "nq_test2", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test4", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test5", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test6", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test8", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test9", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test10", "raw": " [Yes]. Yes. The completion date", "decision": 1}
+{"question_id": "nq_test11", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test12", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test13", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test14", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test15", "raw": " [Yes]. Yes. \n\nThe information", "decision": 1}
+{"question_id": "nq_test16", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test17", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test19", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test20", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test22", "raw": " [Yes]. Yes. \n\nThe latest", "decision": 1}
+{"question_id": "nq_test24", "raw": " [No].\n[No]\nThe question", "decision": 0}
+{"question_id": "nq_test27", "raw": " [Yes]. Yes. The location of", "decision": 1}
+{"question_id": "nq_test30", "raw": " [Yes]. Yes. \n\nThe meaning", "decision": 1}
+{"question_id": "nq_test31", "raw": " [Yes]. Yes. The phrase \"", "decision": 1}
+{"question_id": "nq_test32", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test35", "raw": " [Yes]. Yes. The Dragon Boat", "decision": 1}
+{"question_id": "nq_test36", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test37", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test39", "raw": " [Yes]. Yes. \n\nThe Royal", "decision": 1}
+{"question_id": "nq_test40", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test42", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test44", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test47", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test48", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test49", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test51", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test52", "raw": " [Yes]. Yes. The question \"", "decision": 1}
+{"question_id": "nq_test53", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test54", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test56", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test57", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test58", "raw": " [Yes]. Yes. \n\nThe information", "decision": 1}
+{"question_id": "nq_test60", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test61", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test62", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test64", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test65", "raw": " [Yes]. Yes. The question \"", "decision": 1}
+{"question_id": "nq_test66", "raw": " [Yes]. Yes. \n\nThe date", "decision": 1}
+{"question_id": "nq_test68", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test69", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test70", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test72", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test74", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test75", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test76", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test77", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test78", "raw": " [Yes]. Yes. \n\nThe Not", "decision": 1}
+{"question_id": "nq_test79", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test81", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test82", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test83", "raw": " [Yes]. The specific details about the", "decision": 1}
+{"question_id": "nq_test84", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test85", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test86", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test87", "raw": " [Yes]. Yes. The exact date", "decision": 1}
+{"question_id": "nq_test88", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test89", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test90", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test91", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test93", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test94", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test95", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test96", "raw": " [Yes]. Yes. The specific date", "decision": 1}
+{"question_id": "nq_test97", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test98", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test99", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test101", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test103", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test104", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test105", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test106", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test107", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test108", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test110", "raw": " [Yes]. Yes. \n\nTo provide", "decision": 1}
+{"question_id": "nq_test112", "raw": " [Yes]. Yes. The question asks", "decision": 1}
+{"question_id": "nq_test113", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test116", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test120", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test121", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test122", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test124", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test125", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test127", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test129", "raw": " [Yes]. Yes. The question \"", "decision": 1}
+{"question_id": "nq_test130", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test131", "raw": " [Yes]. Yes. The date of", "decision": 1}
+{"question_id": "nq_test132", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test133", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test134", "raw": " [Yes]. Yes. \n\nThe number", "decision": 1}
+{"question_id": "nq_test136", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test137", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test138", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "nq_test139", "raw": " [Yes]. Yes. The creation of", "decision": 1}
+{"question_id": "nq_test140", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test141", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test142", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test143", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test144", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test145", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test146", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test148", "raw": " [No].\n[Yes] if the", "decision": 0}
+{"question_id": "nq_test149", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test151", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test152", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test153", "raw": " [Yes]. Yes. The exact date", "decision": 1}
+{"question_id": "nq_test154", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test156", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test157", "raw": " [No].\n[Yes] if the", "decision": 0}
+{"question_id": "nq_test158", "raw": " [Yes]. Yes. The question \"", "decision": 1}
+{"question_id": "nq_test159", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test160", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test161", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test162", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test163", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test164", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test165", "raw": " [Yes]. Yes. The question \"", "decision": 1}
+{"question_id": "nq_test166", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test167", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test170", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test171", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test172", "raw": " [Yes]. Yes. \n\nThe Winter", "decision": 1}
+{"question_id": "nq_test175", "raw": " [Yes]. Yes. The invention date", "decision": 1}
+{"question_id": "nq_test177", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test178", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test179", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test180", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test182", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test183", "raw": " [Yes]. Yes. The question about", "decision": 1}
+{"question_id": "nq_test184", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test185", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test187", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test188", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test189", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test191", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test193", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test195", "raw": " [Yes]. To accurately answer this question", "decision": 1}
+{"question_id": "nq_test196", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test197", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test200", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test201", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test204", "raw": " [Yes]. Yes. The specific time", "decision": 1}
+{"question_id": "nq_test205", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test208", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test211", "raw": " [Yes]. Yes. The specific date", "decision": 1}
+{"question_id": "nq_test212", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test213", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test217", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test219", "raw": " [Yes]. Yes. The exact date", "decision": 1}
+{"question_id": "nq_test220", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test221", "raw": " [No]. No\n\nQuestion: Who", "decision": 0}
+{"question_id": "nq_test222", "raw": " [Yes]. Yes. The Boston Tea", "decision": 1}
+{"question_id": "nq_test223", "raw": " [Yes]. Yes. The question \"", "decision": 1}
+{"question_id": "nq_test224", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test226", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test227", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test228", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test229", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test231", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test232", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test233", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test235", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test236", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test238", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test239", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test242", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test243", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test244", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test246", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test248", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test249", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test251", "raw": " [No].\nNo. The answer can", "decision": 0}
+{"question_id": "nq_test254", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test255", "raw": " [No].\n[Yes] if the", "decision": 0}
+{"question_id": "nq_test256", "raw": " [Yes]. No additional information is needed", "decision": 1}
+{"question_id": "nq_test257", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test259", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test261", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test263", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test264", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test267", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test269", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test270", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test271", "raw": " [No].\n[Yes] if additional", "decision": 0}
+{"question_id": "nq_test272", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test275", "raw": " [Yes]. Yes. The Battle of", "decision": 1}
+{"question_id": "nq_test276", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test277", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test280", "raw": " [No].\n[No]\nThe question", "decision": 0}
+{"question_id": "nq_test281", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test282", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test283", "raw": " [Yes]. Yes. \n\nTo provide", "decision": 1}
+{"question_id": "nq_test285", "raw": " [No]. No external resources needed.\n", "decision": 0}
+{"question_id": "nq_test286", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test289", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test291", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test292", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test293", "raw": " [Yes]. No specific date is provided", "decision": 1}
+{"question_id": "nq_test294", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test295", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test297", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test299", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test300", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test301", "raw": " [Yes]. Yes. The specific outcome", "decision": 1}
+{"question_id": "nq_test302", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test304", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test308", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test309", "raw": " [Yes]. Yes. The initial un", "decision": 1}
+{"question_id": "nq_test310", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test311", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test312", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test313", "raw": " [Yes]. Yes. The French and", "decision": 1}
+{"question_id": "nq_test315", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test317", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test318", "raw": " [Yes]. Yes. The Scopes", "decision": 1}
+{"question_id": "nq_test319", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test320", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test324", "raw": " [No]. No specific external resources are", "decision": 0}
+{"question_id": "nq_test325", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test326", "raw": " [Yes]. Yes. The function of", "decision": 1}
+{"question_id": "nq_test327", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test328", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "nq_test329", "raw": " [Yes]. Yes. \n\nThe filming", "decision": 1}
+{"question_id": "nq_test330", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test331", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test334", "raw": " [Yes]. Yes. \n\nThe Northern", "decision": 1}
+{"question_id": "nq_test335", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test337", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test338", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test339", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test341", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test343", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test344", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test345", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test347", "raw": " [Yes]. Yes. The exact date", "decision": 1}
+{"question_id": "nq_test349", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test352", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "nq_test355", "raw": " [Yes]. No additional information is needed", "decision": 1}
+{"question_id": "nq_test357", "raw": " [Yes]. Yes. \n\nThe specific", "decision": 1}
+{"question_id": "nq_test359", "raw": " [Yes]. Yes. The exact date", "decision": 1}
+{"question_id": "nq_test362", "raw": " [Yes]. Yes. \n\nThe California", "decision": 1}
+{"question_id": "nq_test363", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test365", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test366", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test367", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test369", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test370", "raw": " [Yes]. Yes. \n\nThe origin", "decision": 1}
+{"question_id": "nq_test371", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test373", "raw": " [Yes]. Yes. \n\nThe number", "decision": 1}
+{"question_id": "nq_test374", "raw": " [Yes]. Yes. \n\nThe information", "decision": 1}
+{"question_id": "nq_test375", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test376", "raw": " [Yes]. No specific date is required", "decision": 1}
+{"question_id": "nq_test377", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test378", "raw": " [No].\n[No]\nThe question", "decision": 0}
+{"question_id": "nq_test380", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test381", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test383", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test384", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test385", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test388", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test389", "raw": " [Yes].\nNo. The capital of", "decision": 1}
+{"question_id": "nq_test393", "raw": " [Yes]. Yes. \n\nNep", "decision": 1}
+{"question_id": "nq_test394", "raw": " [No].\nNo. \n\nThe question", "decision": 0}
+{"question_id": "nq_test395", "raw": " [Yes]. Yes. The question asks", "decision": 1}
+{"question_id": "nq_test396", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test397", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test398", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test399", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test400", "raw": " [Yes].\n[No]\nThe question", "decision": 1}
+{"question_id": "nq_test401", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test402", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test405", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test406", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test407", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "nq_test408", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test409", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test410", "raw": " [Yes]. No specific information about Dar", "decision": 1}
+{"question_id": "nq_test411", "raw": " [Yes]. Yes. \n\nThe Braz", "decision": 1}
+{"question_id": "nq_test412", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test413", "raw": " [No].\nNo. The general term", "decision": 0}
+{"question_id": "nq_test414", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test416", "raw": " [Yes]. Yes. The question asks", "decision": 1}
+{"question_id": "nq_test417", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test418", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test419", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test420", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test421", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test423", "raw": " [Yes]. Yes. The question \"", "decision": 1}
+{"question_id": "nq_test424", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test426", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test427", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test429", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test430", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test432", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test434", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test435", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test436", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test438", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test440", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test441", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test443", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test445", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test448", "raw": " [Yes]. Yes. \n\nThe meaning", "decision": 1}
+{"question_id": "nq_test450", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test452", "raw": " [Yes]. Yes.", "decision": 1}
+{"question_id": "nq_test453", "raw": " [Yes]. The phrase \"only fools", "decision": 1}
+{"question_id": "nq_test455", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test456", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test457", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test458", "raw": " [Yes]. Yes. \n\nThe exact", "decision": 1}
+{"question_id": "nq_test460", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test461", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test462", "raw": " [Yes]. Yes. \n\nThe S", "decision": 1}
+{"question_id": "nq_test464", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test465", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "nq_test466", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test467", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test468", "raw": " [Yes]. Yes. The origin of", "decision": 1}
+{"question_id": "nq_test469", "raw": " [Yes]. Yes. The ICC Under", "decision": 1}
+{"question_id": "nq_test470", "raw": " [Yes]. Yes. The abolition of", "decision": 1}
+{"question_id": "nq_test473", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test474", "raw": " [Yes]. Yes. \n\nThe number", "decision": 1}
+{"question_id": "nq_test475", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test477", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test478", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test479", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test480", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test481", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test482", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test483", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test484", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test485", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test486", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test487", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test488", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test490", "raw": " [Yes]. Yes. The use of", "decision": 1}
+{"question_id": "nq_test491", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test492", "raw": " [Yes]. Yes. \n\nThe specific", "decision": 1}
+{"question_id": "nq_test494", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test495", "raw": " [Yes]. Yes. The location of", "decision": 1}
+{"question_id": "nq_test496", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test497", "raw": " [Yes]. No specific date or context", "decision": 1}
+{"question_id": "nq_test498", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test499", "raw": " [Yes]. Yes. The song \"", "decision": 1}
+{"question_id": "nq_test500", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test501", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test502", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test503", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test506", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test507", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test508", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test509", "raw": " [Yes]. Yes. \n\nThe date", "decision": 1}
+{"question_id": "nq_test510", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test511", "raw": " [No]. To answer this question about", "decision": 0}
+{"question_id": "nq_test513", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test514", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test516", "raw": " [Yes]. Yes. \n\nThe creation", "decision": 1}
+{"question_id": "nq_test518", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test522", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test523", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test525", "raw": " [Yes]. Yes. The date of", "decision": 1}
+{"question_id": "nq_test527", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test532", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test533", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test535", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test536", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test537", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test540", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test541", "raw": " [Yes]. Yes. The exact date", "decision": 1}
+{"question_id": "nq_test542", "raw": " [Yes]. Yes. The theme song", "decision": 1}
+{"question_id": "nq_test543", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test544", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test545", "raw": " [No]. To answer this question about", "decision": 0}
+{"question_id": "nq_test546", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test547", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test548", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test549", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test550", "raw": " [Yes]. Yes. The start date", "decision": 1}
+{"question_id": "nq_test552", "raw": " [Yes]. Yes. \n\nTo provide", "decision": 1}
+{"question_id": "nq_test553", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test554", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test558", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test559", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test560", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test561", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test562", "raw": " [Yes]. No specific date or context", "decision": 1}
+{"question_id": "nq_test563", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test565", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test566", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test567", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test568", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test569", "raw": " [Yes]. Yes. \n\nThe Great", "decision": 1}
+{"question_id": "nq_test571", "raw": " [No].\n[No]\nThe question", "decision": 0}
+{"question_id": "nq_test572", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test574", "raw": " [Yes]. Yes. \n\nThe location", "decision": 1}
+{"question_id": "nq_test576", "raw": " [Yes]. Yes. The Temple of", "decision": 1}
+{"question_id": "nq_test577", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test580", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test582", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test584", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test585", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test587", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test588", "raw": " [Yes]. Yes. \n\nThe specific", "decision": 1}
+{"question_id": "nq_test589", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test590", "raw": " [No].\n[No]\nThe question", "decision": 0}
+{"question_id": "nq_test591", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test592", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test593", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test594", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "nq_test596", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test598", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test601", "raw": " [Yes]. Yes. \n\nThe start", "decision": 1}
+{"question_id": "nq_test602", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test603", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test604", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test605", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test608", "raw": " [Yes]. Yes. The specific partner", "decision": 1}
+{"question_id": "nq_test611", "raw": " [Yes]. Yes. The specific date", "decision": 1}
+{"question_id": "nq_test612", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test614", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test615", "raw": " [No].\n[No]\nThe question", "decision": 0}
+{"question_id": "nq_test617", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test619", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test620", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test621", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test623", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test625", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test626", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test627", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test628", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test630", "raw": " [No]. Yes. The question \"", "decision": 0}
+{"question_id": "nq_test631", "raw": " [Yes]. Yes. \n\nThe date", "decision": 1}
+{"question_id": "nq_test634", "raw": " [Yes]. Yes. \n\nThe specific", "decision": 1}
+{"question_id": "nq_test635", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test637", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test639", "raw": " [Yes]. Yes. \n\nThe origin", "decision": 1}
+{"question_id": "nq_test640", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test641", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test642", "raw": " [Yes].\nNo.\nThe question \"", "decision": 1}
+{"question_id": "nq_test643", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test644", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test645", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test646", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test647", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test648", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test650", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test651", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test653", "raw": " [Yes]. Yes. The exact date", "decision": 1}
+{"question_id": "nq_test656", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test657", "raw": " [Yes]. Yes. \n\nThe all", "decision": 1}
+{"question_id": "nq_test658", "raw": " [Yes]. Yes. To accurately answer", "decision": 1}
+{"question_id": "nq_test660", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test661", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test662", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test663", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test664", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test665", "raw": " [Yes]. Yes. The date of", "decision": 1}
+{"question_id": "nq_test666", "raw": " [Yes]. Yes. The process by", "decision": 1}
+{"question_id": "nq_test668", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test669", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test670", "raw": " [Yes]. The question is unclear and", "decision": 1}
+{"question_id": "nq_test671", "raw": " [Yes]. Yes. The event described", "decision": 1}
+{"question_id": "nq_test676", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test679", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test681", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test682", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test685", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test686", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test687", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test688", "raw": " [Yes]. Yes. \n\nThe date", "decision": 1}
+{"question_id": "nq_test689", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test691", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test692", "raw": " [No]. No\n\nThe release date", "decision": 0}
+{"question_id": "nq_test693", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test695", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test697", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test699", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test700", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test701", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test703", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test705", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test706", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test708", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test709", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test710", "raw": " [No].\n[Yes] if the", "decision": 0}
+{"question_id": "nq_test713", "raw": " [Yes]. Yes. The meaning of", "decision": 1}
+{"question_id": "nq_test715", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test716", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test717", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test718", "raw": " [Yes]. Yes. The first election", "decision": 1}
+{"question_id": "nq_test719", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test720", "raw": " [Yes]. Yes. The location of", "decision": 1}
+{"question_id": "nq_test721", "raw": " [Yes]. Yes. The concept of", "decision": 1}
+{"question_id": "nq_test722", "raw": " [Yes]. Yes. \n\nThe start", "decision": 1}
+{"question_id": "nq_test723", "raw": " [Yes]. Yes.", "decision": 1}
+{"question_id": "nq_test726", "raw": " [No]. To provide an accurate answer", "decision": 0}
+{"question_id": "nq_test728", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test729", "raw": " [Yes]. Yes. The history of", "decision": 1}
+{"question_id": "nq_test730", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test731", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test732", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test733", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test734", "raw": " [No]. No external resources needed.", "decision": 0}
+{"question_id": "nq_test735", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test737", "raw": " [No]. No\n\nQuestion: Who", "decision": 0}
+{"question_id": "nq_test738", "raw": " [Yes]. No specific date can be", "decision": 1}
+{"question_id": "nq_test739", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test740", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test741", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test742", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test743", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test746", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test747", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test750", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test751", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test752", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test753", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test756", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test758", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test759", "raw": " [Yes]. Yes. The specific date", "decision": 1}
+{"question_id": "nq_test760", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test763", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test765", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test766", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test771", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test772", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test773", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test774", "raw": " [Yes]. Yes. The origin of", "decision": 1}
+{"question_id": "nq_test775", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test777", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test778", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test779", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test780", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test781", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test783", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test784", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test787", "raw": " [Yes]. Yes. The specific drug", "decision": 1}
+{"question_id": "nq_test788", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test789", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test790", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test792", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test794", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test795", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test797", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test798", "raw": " [Yes]. Yes. \n\nThe value", "decision": 1}
+{"question_id": "nq_test801", "raw": " [No]. No\n\nQuestion: What", "decision": 0}
+{"question_id": "nq_test802", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test804", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test805", "raw": " [Yes]. To accurately describe the three", "decision": 1}
+{"question_id": "nq_test807", "raw": " [Yes].\nNo. \n\nThe question", "decision": 1}
+{"question_id": "nq_test808", "raw": " [Yes].\nNo. \n\nThe question", "decision": 1}
+{"question_id": "nq_test810", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test811", "raw": " [No].\n[No]\nThe question", "decision": 0}
+{"question_id": "nq_test812", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test814", "raw": " [No].\n No. The term \"", "decision": 0}
+{"question_id": "nq_test816", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test817", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test818", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test821", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test823", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test824", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "nq_test825", "raw": " [Yes]. Yes. \n\nThe exact", "decision": 1}
+{"question_id": "nq_test827", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test829", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test830", "raw": " [Yes]. No specific information about the", "decision": 1}
+{"question_id": "nq_test831", "raw": " [Yes]. No specific date or context", "decision": 1}
+{"question_id": "nq_test832", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test834", "raw": " [Yes]. Yes. \n\nThe term", "decision": 1}
+{"question_id": "nq_test835", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test837", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "nq_test840", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test841", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test842", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test843", "raw": " [Yes]. Yes. The exact date", "decision": 1}
+{"question_id": "nq_test844", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test846", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test847", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test848", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test852", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test853", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test854", "raw": " [Yes]. To determine the location of", "decision": 1}
+{"question_id": "nq_test856", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test858", "raw": " [No].\n[Yes] if you", "decision": 0}
+{"question_id": "nq_test859", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test860", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test861", "raw": " [Yes]. Yes. The information about", "decision": 1}
+{"question_id": "nq_test862", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test863", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test865", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test869", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test870", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test873", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test875", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test876", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test877", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test878", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test883", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test884", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test886", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test887", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test889", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test890", "raw": " [Yes]. Yes. \n\nThe origin", "decision": 1}
+{"question_id": "nq_test891", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test893", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test894", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test895", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test896", "raw": " [Yes]. Yes. \n\nThe exact", "decision": 1}
+{"question_id": "nq_test898", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test900", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test902", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test903", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test905", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test906", "raw": " [Yes]. No specific context or date", "decision": 1}
+{"question_id": "nq_test907", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test909", "raw": " [Yes]. The information about which player", "decision": 1}
+{"question_id": "nq_test910", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test912", "raw": " [Yes].\nTo determine the current date", "decision": 1}
+{"question_id": "nq_test913", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test914", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test915", "raw": " [Yes]. Yes. The construction of", "decision": 1}
+{"question_id": "nq_test919", "raw": " [No]. No\n\nQuestion: Who", "decision": 0}
+{"question_id": "nq_test922", "raw": " [Yes]. Yes. The exact date", "decision": 1}
+{"question_id": "nq_test925", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test926", "raw": " [Yes]. Yes. The question \"", "decision": 1}
+{"question_id": "nq_test928", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test929", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test930", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test931", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test934", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test935", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test936", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test937", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test938", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test939", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test940", "raw": " [Yes]. Yes. \n\nThe term", "decision": 1}
+{"question_id": "nq_test941", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test942", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test943", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test946", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test947", "raw": " [Yes]. Yes. The information about", "decision": 1}
+{"question_id": "nq_test948", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test949", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test950", "raw": " [No].\n[No]\nThe question", "decision": 0}
+{"question_id": "nq_test952", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test955", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test956", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test958", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "nq_test960", "raw": " [Yes]. Yes. The opening ceremony", "decision": 1}
+{"question_id": "nq_test961", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test965", "raw": " [No].\n[No]\nThe question", "decision": 0}
+{"question_id": "nq_test966", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test968", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test969", "raw": " [Yes]. Yes. \n\nThe current", "decision": 1}
+{"question_id": "nq_test971", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test972", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test975", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test976", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test977", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test978", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test979", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "nq_test980", "raw": " [Yes]. To determine if I need", "decision": 1}
+{"question_id": "nq_test983", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test984", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test985", "raw": " [Yes]. No specific date in history", "decision": 1}
+{"question_id": "nq_test987", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test989", "raw": " [Yes]. Yes. \n\nTo provide", "decision": 1}
+{"question_id": "nq_test990", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test992", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test993", "raw": " [Yes]. Yes. \n\nThe exact", "decision": 1}
+{"question_id": "nq_test995", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "nq_test996", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test998", "raw": " [Yes]. Yes.", "decision": 1}
+{"question_id": "nq_test999", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1003", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1004", "raw": " [Yes]. Yes. \n\nTo provide", "decision": 1}
+{"question_id": "nq_test1005", "raw": " [Yes]. No specific date is provided", "decision": 1}
+{"question_id": "nq_test1006", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test1009", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1011", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1012", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1013", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1014", "raw": " [No].\n[Yes] if you", "decision": 0}
+{"question_id": "nq_test1016", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1017", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "nq_test1018", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test1019", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1020", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test1021", "raw": " [Yes]. Yes. \n\nTo determine", "decision": 1}
+{"question_id": "nq_test1022", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1023", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1025", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1026", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1027", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1029", "raw": " [Yes]. Yes. \n\nThe origin", "decision": 1}
+{"question_id": "nq_test1031", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test1032", "raw": " [Yes]. Yes.", "decision": 1}
+{"question_id": "nq_test1035", "raw": " [Yes]. To answer this question,", "decision": 1}
+{"question_id": "nq_test1041", "raw": " [No].\nTo determine the genus of", "decision": 0}
+{"question_id": "nq_test1042", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1044", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1046", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1048", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1049", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1050", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1054", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test1056", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1057", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1058", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1059", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1061", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "nq_test1062", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1063", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1064", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test1065", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1068", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1069", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test1071", "raw": " [Yes]. No specific date is required", "decision": 1}
+{"question_id": "nq_test1072", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1073", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1075", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test1076", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1077", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1079", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1081", "raw": " [Yes]. Yes. The question asks", "decision": 1}
+{"question_id": "nq_test1082", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1083", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1084", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1085", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1086", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test1087", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1089", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1090", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test1093", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1094", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1095", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1096", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test1097", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test1098", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1099", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1100", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test1101", "raw": " [Yes]. Yes. The origin of", "decision": 1}
+{"question_id": "nq_test1102", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1103", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1104", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1105", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1106", "raw": " [Yes]. Yes. \n\nThe exact", "decision": 1}
+{"question_id": "nq_test1108", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1109", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1112", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1113", "raw": " [Yes]. Yes. The origin of", "decision": 1}
+{"question_id": "nq_test1114", "raw": " [Yes]. Yes.", "decision": 1}
+{"question_id": "nq_test1115", "raw": " [Yes]. Yes. The exact release", "decision": 1}
+{"question_id": "nq_test1117", "raw": " [Yes]. Yes. The specific date", "decision": 1}
+{"question_id": "nq_test1118", "raw": " [Yes]. Yes. \n\nThe \"", "decision": 1}
+{"question_id": "nq_test1122", "raw": " [Yes]. Yes. The Running of", "decision": 1}
+{"question_id": "nq_test1124", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1126", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1127", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1129", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1130", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1133", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1135", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1136", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1137", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1138", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test1141", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1144", "raw": " [Yes]. No specific information about Starbucks", "decision": 1}
+{"question_id": "nq_test1145", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1149", "raw": " [No].\n No. \n\nThe question", "decision": 0}
+{"question_id": "nq_test1150", "raw": " [Yes]. No specific information about the", "decision": 1}
+{"question_id": "nq_test1156", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test1157", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1160", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1162", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1163", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1165", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1166", "raw": " [Yes]. Yes. \n\nThe exact", "decision": 1}
+{"question_id": "nq_test1167", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1168", "raw": " [Yes]. Yes. The SEC Championship", "decision": 1}
+{"question_id": "nq_test1169", "raw": " [No]. To determine if I need", "decision": 0}
+{"question_id": "nq_test1170", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1171", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1172", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1173", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1174", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1175", "raw": " [Yes]. Yes. \n\nThe exact", "decision": 1}
+{"question_id": "nq_test1178", "raw": " [Yes]. Yes. The specific release", "decision": 1}
+{"question_id": "nq_test1180", "raw": " [Yes]. No specific information about the", "decision": 1}
+{"question_id": "nq_test1181", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1182", "raw": " [Yes]. Yes. The date for", "decision": 1}
+{"question_id": "nq_test1183", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test1185", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test1187", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1189", "raw": " [Yes]. Yes. The transt", "decision": 1}
+{"question_id": "nq_test1191", "raw": " [Yes]. Yes. The location for", "decision": 1}
+{"question_id": "nq_test1192", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1195", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1196", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test1197", "raw": " [Yes]. Yes. \n\nThe origin", "decision": 1}
+{"question_id": "nq_test1198", "raw": " [Yes]. Yes. The specific scientist", "decision": 1}
+{"question_id": "nq_test1199", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test1200", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1203", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1204", "raw": " [Yes]. Yes. \n\nThe date", "decision": 1}
+{"question_id": "nq_test1205", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1206", "raw": " [No].\n[Yes] if you", "decision": 0}
+{"question_id": "nq_test1207", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1208", "raw": " [Yes]. Yes. \n\nThe date", "decision": 1}
+{"question_id": "nq_test1209", "raw": " [Yes].\nNo. The Dewey", "decision": 1}
+{"question_id": "nq_test1210", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1211", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1212", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1213", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test1214", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1215", "raw": " [Yes]. Yes. \n\nTo provide", "decision": 1}
+{"question_id": "nq_test1216", "raw": " [Yes]. Yes. The discovery of", "decision": 1}
+{"question_id": "nq_test1218", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1220", "raw": " [Yes]. Yes. \n\nThe origin", "decision": 1}
+{"question_id": "nq_test1221", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1222", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1223", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test1224", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1225", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test1227", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1229", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1230", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1231", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1234", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1235", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1237", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1238", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1240", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1242", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1244", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1245", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1246", "raw": " [Yes]. No specific date can be", "decision": 1}
+{"question_id": "nq_test1247", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1248", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1249", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1251", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1252", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1256", "raw": " [No].\n[No]\nThe question", "decision": 0}
+{"question_id": "nq_test1257", "raw": " [Yes].\nTo determine the current salary", "decision": 1}
+{"question_id": "nq_test1260", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1261", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test1263", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test1264", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test1268", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test1273", "raw": " [Yes]. No specific date is provided", "decision": 1}
+{"question_id": "nq_test1274", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "nq_test1276", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1278", "raw": " [Yes]. No\n\nThe question \"", "decision": 1}
+{"question_id": "nq_test1280", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1282", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test1283", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1286", "raw": " [Yes]. The question is incomplete and", "decision": 1}
+{"question_id": "nq_test1287", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1288", "raw": " [Yes]. Yes. The speed of", "decision": 1}
+{"question_id": "nq_test1289", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1290", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1291", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1292", "raw": " [Yes]. The specific source of vib", "decision": 1}
+{"question_id": "nq_test1293", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1294", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1295", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1296", "raw": " [Yes]. Yes. \n\nTo provide", "decision": 1}
+{"question_id": "nq_test1298", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1299", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1300", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test1301", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1303", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1304", "raw": " [Yes]. Yes. The production dates", "decision": 1}
+{"question_id": "nq_test1305", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1307", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1309", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1310", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1312", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test1313", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1314", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test1315", "raw": " [No]. To answer this question about", "decision": 0}
+{"question_id": "nq_test1317", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1319", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1320", "raw": " [Yes].\nNo.\nThe capital of", "decision": 1}
+{"question_id": "nq_test1322", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1324", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test1325", "raw": " [Yes]. Yes. \n\nThe information", "decision": 1}
+{"question_id": "nq_test1328", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test1331", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1332", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1335", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1336", "raw": " [Yes]. Yes. The location of", "decision": 1}
+{"question_id": "nq_test1337", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1340", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1341", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1343", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1345", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1347", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1348", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1350", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test1352", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1353", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1354", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1355", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1357", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1358", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1361", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1362", "raw": " [Yes]. Yes. The start date", "decision": 1}
+{"question_id": "nq_test1363", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1364", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1365", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test1366", "raw": " [Yes]. Yes. \n\nThe origin", "decision": 1}
+{"question_id": "nq_test1367", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1368", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test1370", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1371", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1373", "raw": " [Yes]. Yes. The location where", "decision": 1}
+{"question_id": "nq_test1374", "raw": " [Yes]. No specific date in the", "decision": 1}
+{"question_id": "nq_test1375", "raw": " [Yes]. Yes. The exact time", "decision": 1}
+{"question_id": "nq_test1376", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1377", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1378", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1380", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1381", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test1382", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1383", "raw": " [Yes]. Yes. The construction date", "decision": 1}
+{"question_id": "nq_test1384", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test1385", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test1386", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1387", "raw": " [Yes]. Yes. \n\nThe current", "decision": 1}
+{"question_id": "nq_test1388", "raw": " [Yes]. Yes. The population of", "decision": 1}
+{"question_id": "nq_test1389", "raw": " [Yes]. Yes. \n\nThe term", "decision": 1}
+{"question_id": "nq_test1390", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1391", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test1393", "raw": " [Yes]. Yes. The Ming Dynasty", "decision": 1}
+{"question_id": "nq_test1394", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1395", "raw": " [Yes]. Yes. The author of", "decision": 1}
+{"question_id": "nq_test1397", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1398", "raw": " [Yes].\nNo.\nYou don't", "decision": 1}
+{"question_id": "nq_test1399", "raw": " [Yes]. No additional information is needed", "decision": 1}
+{"question_id": "nq_test1401", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1402", "raw": " [Yes]. Yes. The date of", "decision": 1}
+{"question_id": "nq_test1403", "raw": " [No].\n[No]\nThe location", "decision": 0}
+{"question_id": "nq_test1406", "raw": " [Yes]. Yes. \n\nThe information", "decision": 1}
+{"question_id": "nq_test1407", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1408", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test1409", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1410", "raw": " [Yes]. Yes. The term \"", "decision": 1}
+{"question_id": "nq_test1412", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1414", "raw": " [Yes]. No specific release date for", "decision": 1}
+{"question_id": "nq_test1415", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1416", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1418", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1419", "raw": " [Yes]. Yes. The question asks", "decision": 1}
+{"question_id": "nq_test1420", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1421", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1424", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1426", "raw": " [Yes]. Yes. \n\nThe date", "decision": 1}
+{"question_id": "nq_test1427", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1428", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test1430", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1431", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1434", "raw": " [No]. To answer this question about", "decision": 0}
+{"question_id": "nq_test1437", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1438", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test1439", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1440", "raw": " [Yes]. Yes. \n\nTo provide", "decision": 1}
+{"question_id": "nq_test1443", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1444", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1445", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1447", "raw": " [Yes]. Yes. \n\nThe origin", "decision": 1}
+{"question_id": "nq_test1448", "raw": " [Yes]. No specific release date for", "decision": 1}
+{"question_id": "nq_test1449", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1450", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1451", "raw": " [Yes]. Yes. The source of", "decision": 1}
+{"question_id": "nq_test1452", "raw": " [Yes]. Yes. The last time", "decision": 1}
+{"question_id": "nq_test1453", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1454", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1456", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1459", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "nq_test1461", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1463", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1464", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1468", "raw": " [No].\nTo answer this question correctly", "decision": 0}
+{"question_id": "nq_test1469", "raw": " [Yes]. Yes. The leadership of", "decision": 1}
+{"question_id": "nq_test1470", "raw": " [Yes]. To answer this question,", "decision": 1}
+{"question_id": "nq_test1472", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1476", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1478", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test1479", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1480", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1481", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test1484", "raw": " [No].\n[No]\nThe question", "decision": 0}
+{"question_id": "nq_test1485", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1486", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1489", "raw": " [Yes]. Yes. The Philadelphia Eagles", "decision": 1}
+{"question_id": "nq_test1494", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1499", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1500", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1501", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1502", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1504", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1505", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1506", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1509", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1510", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test1511", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1512", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1513", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1515", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1517", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1519", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "nq_test1520", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1521", "raw": " [Yes]. Yes. \n\nThe lyrics", "decision": 1}
+{"question_id": "nq_test1524", "raw": " [No].\nQuestion: Who won the", "decision": 0}
+{"question_id": "nq_test1527", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test1528", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1530", "raw": " [Yes]. No specific date was provided", "decision": 1}
+{"question_id": "nq_test1533", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test1536", "raw": " [Yes]. Yes. The question asks", "decision": 1}
+{"question_id": "nq_test1537", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test1541", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1544", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "nq_test1546", "raw": " [No].\n[No]\nThe vascular", "decision": 0}
+{"question_id": "nq_test1547", "raw": " [No].\n[No]\nThe question", "decision": 0}
+{"question_id": "nq_test1548", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1550", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1552", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test1553", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1555", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1556", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1557", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1558", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1559", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1560", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test1561", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1562", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1563", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test1564", "raw": " [Yes]. Yes. \n\nThe date", "decision": 1}
+{"question_id": "nq_test1566", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1569", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1570", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1571", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test1573", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1575", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1577", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test1578", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1579", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1582", "raw": " [Yes]. Yes. The Mapp", "decision": 1}
+{"question_id": "nq_test1583", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1584", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1585", "raw": " [Yes]. Yes. The World Series", "decision": 1}
+{"question_id": "nq_test1586", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test1587", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test1588", "raw": " [Yes]. Yes. \n\nThe information", "decision": 1}
+{"question_id": "nq_test1589", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1590", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1592", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1593", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1594", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1595", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1596", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1598", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1600", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test1602", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1603", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1605", "raw": " [Yes]. Yes. \n\nThe actress", "decision": 1}
+{"question_id": "nq_test1606", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1607", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test1609", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1612", "raw": " [Yes]. Yes. The purpose of", "decision": 1}
+{"question_id": "nq_test1613", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1614", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1615", "raw": " [Yes].\nNo.\nThe question \"", "decision": 1}
+{"question_id": "nq_test1617", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test1619", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1620", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1621", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "nq_test1623", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1624", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1626", "raw": " [Yes]. Yes. The establishment date", "decision": 1}
+{"question_id": "nq_test1629", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1630", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1631", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1632", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1633", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1634", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1636", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1637", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1638", "raw": " [No]. No specific historical or factual", "decision": 0}
+{"question_id": "nq_test1639", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test1640", "raw": " [No].\n[No]\nThe question", "decision": 0}
+{"question_id": "nq_test1641", "raw": " [Yes]. To accurately determine the material", "decision": 1}
+{"question_id": "nq_test1642", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test1643", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1645", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1646", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1649", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test1650", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1651", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1652", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1653", "raw": " [Yes]. Yes. The creation date", "decision": 1}
+{"question_id": "nq_test1656", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1657", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1658", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1659", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1660", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test1661", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1662", "raw": " [Yes]. Yes. The exact beginning", "decision": 1}
+{"question_id": "nq_test1663", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test1664", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1665", "raw": " [Yes]. Yes. The Super Bowl", "decision": 1}
+{"question_id": "nq_test1667", "raw": " [Yes]. Yes. The question asks", "decision": 1}
+{"question_id": "nq_test1668", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1669", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test1671", "raw": " [Yes]. Yes. The production date", "decision": 1}
+{"question_id": "nq_test1672", "raw": " [Yes]. No additional information is needed", "decision": 1}
+{"question_id": "nq_test1674", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1675", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1677", "raw": " [Yes]. Yes. The specific date", "decision": 1}
+{"question_id": "nq_test1678", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1679", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1680", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1683", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1684", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1685", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test1686", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1689", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "nq_test1690", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1693", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test1694", "raw": " [Yes]. Yes. \n\nThe Sal", "decision": 1}
+{"question_id": "nq_test1696", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test1698", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1699", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1700", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1701", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1703", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1706", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1707", "raw": " [Yes]. Yes. The date of", "decision": 1}
+{"question_id": "nq_test1708", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1711", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test1713", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1714", "raw": " [Yes]. No specific information about the", "decision": 1}
+{"question_id": "nq_test1716", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test1717", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1718", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1720", "raw": " [No].\n[No]\nYou're", "decision": 0}
+{"question_id": "nq_test1722", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1725", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1727", "raw": " [Yes]. Yes. The term \"", "decision": 1}
+{"question_id": "nq_test1728", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1730", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test1731", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "nq_test1733", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test1734", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1736", "raw": " [No]. No\n\nQuestion: Who", "decision": 0}
+{"question_id": "nq_test1737", "raw": " [Yes]. Yes. The production dates", "decision": 1}
+{"question_id": "nq_test1738", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test1739", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test1741", "raw": " [No].\n[Yes] if you", "decision": 0}
+{"question_id": "nq_test1742", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1745", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test1746", "raw": " [No]. To answer this question about", "decision": 0}
+{"question_id": "nq_test1747", "raw": " [Yes]. No specific information about the", "decision": 1}
+{"question_id": "nq_test1748", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test1749", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1750", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1755", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test1756", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1760", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1763", "raw": " [Yes]. Yes. The Book of", "decision": 1}
+{"question_id": "nq_test1764", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "nq_test1765", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1767", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1768", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1769", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test1770", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1771", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1776", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test1778", "raw": " [Yes]. Yes. The specific date", "decision": 1}
+{"question_id": "nq_test1779", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1780", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1782", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test1783", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test1785", "raw": " [Yes]. Yes. The Army-N", "decision": 1}
+{"question_id": "nq_test1786", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1788", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1789", "raw": " [Yes]. Yes. The song \"", "decision": 1}
+{"question_id": "nq_test1792", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1793", "raw": " [No].\n[No]\nThe question", "decision": 0}
+{"question_id": "nq_test1795", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test1796", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test1797", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1800", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1803", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1805", "raw": " [Yes]. No specific information about the", "decision": 1}
+{"question_id": "nq_test1806", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1808", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1810", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1811", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1813", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test1819", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1820", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "nq_test1821", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1825", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test1826", "raw": " [Yes].\nTo determine the current date", "decision": 1}
+{"question_id": "nq_test1827", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1828", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1829", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1831", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1832", "raw": " [Yes]. Yes. The specific date", "decision": 1}
+{"question_id": "nq_test1833", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1834", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1835", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1836", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1837", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test1839", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1843", "raw": " [No]. No\n\nQuestion: Who", "decision": 0}
+{"question_id": "nq_test1844", "raw": " [Yes]. No specific information about the", "decision": 1}
+{"question_id": "nq_test1845", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test1846", "raw": " [Yes]. Yes. The Hindenburg", "decision": 1}
+{"question_id": "nq_test1847", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test1848", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1849", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1851", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1852", "raw": " [Yes]. No specific historical context or", "decision": 1}
+{"question_id": "nq_test1853", "raw": " [Yes]. Yes. \n\nTo provide", "decision": 1}
+{"question_id": "nq_test1856", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1857", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1858", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1859", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1861", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1864", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1865", "raw": " [Yes]. To answer this question,", "decision": 1}
+{"question_id": "nq_test1866", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1871", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1873", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1874", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test1875", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test1877", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1878", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1879", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test1881", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test1883", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1886", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test1887", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1888", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1889", "raw": " [Yes]. No specific context or date", "decision": 1}
+{"question_id": "nq_test1890", "raw": " [Yes]. Yes. The location of", "decision": 1}
+{"question_id": "nq_test1891", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1894", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1895", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1896", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1898", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1899", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1900", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1901", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test1904", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1905", "raw": " [Yes]. Yes. \n\nThe exact", "decision": 1}
+{"question_id": "nq_test1906", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1908", "raw": " [Yes]. Yes. The Hero Golf", "decision": 1}
+{"question_id": "nq_test1910", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test1911", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1912", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test1913", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1914", "raw": " [No].\nNo. The information about", "decision": 0}
+{"question_id": "nq_test1915", "raw": " [Yes]. Yes.", "decision": 1}
+{"question_id": "nq_test1917", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test1918", "raw": " [No].\nQuestion: What will be", "decision": 0}
+{"question_id": "nq_test1919", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1920", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test1923", "raw": " [Yes]. Yes. The song \"", "decision": 1}
+{"question_id": "nq_test1925", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1927", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1928", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1929", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1932", "raw": " [No].\nTo determine whether I need", "decision": 0}
+{"question_id": "nq_test1933", "raw": " [Yes]. Yes. \n\nTo provide", "decision": 1}
+{"question_id": "nq_test1936", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1937", "raw": " [Yes]. Yes. The information about", "decision": 1}
+{"question_id": "nq_test1938", "raw": " [No].\nTo determine whether I need", "decision": 0}
+{"question_id": "nq_test1940", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1941", "raw": " [Yes]. Yes. The question \"", "decision": 1}
+{"question_id": "nq_test1942", "raw": " [Yes]. Yes. \n\nThe phrase", "decision": 1}
+{"question_id": "nq_test1944", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test1946", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1947", "raw": " [Yes]. Yes. The R1", "decision": 1}
+{"question_id": "nq_test1948", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1951", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1952", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test1953", "raw": " [Yes]. Yes.", "decision": 1}
+{"question_id": "nq_test1954", "raw": " [Yes].\nNo. \n\nThe capital", "decision": 1}
+{"question_id": "nq_test1955", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1956", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test1958", "raw": " [Yes]. Yes. The term \"", "decision": 1}
+{"question_id": "nq_test1959", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1960", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test1962", "raw": " [Yes]. No specific knowledge is required", "decision": 1}
+{"question_id": "nq_test1963", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1964", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1965", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1968", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1969", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test1970", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1971", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test1972", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1973", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1974", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test1977", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1979", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1981", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1982", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1984", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test1985", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test1986", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test1989", "raw": " [No].\nNo. \n\nThe decay", "decision": 0}
+{"question_id": "nq_test1990", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test1991", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test1992", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test1994", "raw": " [Yes]. Yes. The Bible does", "decision": 1}
+{"question_id": "nq_test1995", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test1996", "raw": " [Yes]. Yes. \n\nThe meaning", "decision": 1}
+{"question_id": "nq_test1997", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test1999", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2000", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2004", "raw": " [No]. No\n\nThe Battle of", "decision": 0}
+{"question_id": "nq_test2005", "raw": " [Yes]. Yes. \n\nThe origin", "decision": 1}
+{"question_id": "nq_test2006", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2008", "raw": " [Yes]. Yes. The Super Bowl", "decision": 1}
+{"question_id": "nq_test2009", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2011", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test2013", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2014", "raw": " [No].\nNo. The question \"", "decision": 0}
+{"question_id": "nq_test2017", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2019", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2020", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test2022", "raw": " [Yes]. Yes. \n\nThe founding", "decision": 1}
+{"question_id": "nq_test2023", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2024", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2025", "raw": " [Yes]. Yes. The specific author", "decision": 1}
+{"question_id": "nq_test2026", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2027", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test2029", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2030", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2034", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2035", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2036", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test2037", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2038", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2040", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2042", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2043", "raw": " [Yes]. Yes. The specific date", "decision": 1}
+{"question_id": "nq_test2044", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2045", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2048", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2049", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test2050", "raw": " [Yes]. No specific date or context", "decision": 1}
+{"question_id": "nq_test2051", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2052", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test2053", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2054", "raw": " [No]. The event in question,", "decision": 0}
+{"question_id": "nq_test2055", "raw": " [Yes]. Yes. The White Castle", "decision": 1}
+{"question_id": "nq_test2056", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2057", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test2058", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test2059", "raw": " [No].\nNo. The territory in", "decision": 0}
+{"question_id": "nq_test2060", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test2061", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2062", "raw": " [Yes]. No specific date is provided", "decision": 1}
+{"question_id": "nq_test2064", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2065", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2066", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2067", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2069", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2070", "raw": " [Yes]. Yes. The introduction date", "decision": 1}
+{"question_id": "nq_test2071", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2072", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2073", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test2077", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2078", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2079", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test2085", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2086", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2087", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2088", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test2090", "raw": " [Yes]. Yes. The roles of", "decision": 1}
+{"question_id": "nq_test2092", "raw": " [No].\nNo. The character of", "decision": 0}
+{"question_id": "nq_test2093", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "nq_test2094", "raw": " [Yes]. Yes. \n\nThe specific", "decision": 1}
+{"question_id": "nq_test2096", "raw": " [Yes]. To answer this question,", "decision": 1}
+{"question_id": "nq_test2099", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2100", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2101", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2102", "raw": " [Yes]. Yes. The question \"", "decision": 1}
+{"question_id": "nq_test2103", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2104", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2105", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2106", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2107", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2108", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2109", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2111", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2112", "raw": " [Yes]. Yes. The discovery of", "decision": 1}
+{"question_id": "nq_test2113", "raw": " [No].\n[No]\nThe question", "decision": 0}
+{"question_id": "nq_test2114", "raw": " [No].\n[No]\nGest", "decision": 0}
+{"question_id": "nq_test2116", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2119", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2120", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test2122", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "nq_test2125", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2127", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2128", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test2129", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2130", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2132", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2134", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2136", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2137", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2138", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2139", "raw": " [Yes]. Yes. \n\nThe origin", "decision": 1}
+{"question_id": "nq_test2140", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2141", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2142", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2143", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test2144", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2146", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2148", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2150", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2151", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2153", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2154", "raw": " [Yes]. No specific date in history", "decision": 1}
+{"question_id": "nq_test2155", "raw": " [Yes]. Yes. The specific singer", "decision": 1}
+{"question_id": "nq_test2157", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2158", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2159", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2160", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test2161", "raw": " [Yes]. Yes. \n\nThe term", "decision": 1}
+{"question_id": "nq_test2162", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2163", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test2164", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2165", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "nq_test2166", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test2168", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2170", "raw": " [Yes]. No specific information about the", "decision": 1}
+{"question_id": "nq_test2172", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test2173", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2174", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2175", "raw": " [Yes]. Yes. The meaning of", "decision": 1}
+{"question_id": "nq_test2176", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2182", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2183", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test2184", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2185", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test2186", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2189", "raw": " [Yes]. Yes. The exact publication", "decision": 1}
+{"question_id": "nq_test2191", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2192", "raw": " [Yes]. Yes. The 8", "decision": 1}
+{"question_id": "nq_test2193", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2194", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test2198", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2200", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2202", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2206", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2207", "raw": " [No].\nNo. The movie \"", "decision": 0}
+{"question_id": "nq_test2210", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2212", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2213", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2214", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2215", "raw": " [No].\n[No]\nThe question", "decision": 0}
+{"question_id": "nq_test2216", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2218", "raw": " [Yes]. The event happened in ", "decision": 1}
+{"question_id": "nq_test2222", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2225", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test2226", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2227", "raw": " [Yes]. Yes. The Dominican Republic", "decision": 1}
+{"question_id": "nq_test2228", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2229", "raw": " [Yes]. Yes. The specific author", "decision": 1}
+{"question_id": "nq_test2231", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2232", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2233", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2234", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2236", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test2239", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test2240", "raw": " [Yes]. Yes. The date in", "decision": 1}
+{"question_id": "nq_test2241", "raw": " [Yes]. Yes. \n\nThe exact", "decision": 1}
+{"question_id": "nq_test2242", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2244", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2248", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test2249", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2250", "raw": " [Yes]. Yes. The discovery of", "decision": 1}
+{"question_id": "nq_test2252", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2254", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2255", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2257", "raw": " [Yes]. Yes. \n\nThe screen", "decision": 1}
+{"question_id": "nq_test2258", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2260", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2261", "raw": " [No].\nNo. The information about", "decision": 0}
+{"question_id": "nq_test2262", "raw": " [Yes]. Yes. The \"objective", "decision": 1}
+{"question_id": "nq_test2266", "raw": " [Yes]. The answer to this question", "decision": 1}
+{"question_id": "nq_test2271", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2274", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test2275", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2277", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2278", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2279", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test2280", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2281", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2283", "raw": " [No].\nNo. The question \"", "decision": 0}
+{"question_id": "nq_test2284", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test2285", "raw": " [No].\n[No]\nThe term", "decision": 0}
+{"question_id": "nq_test2286", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2287", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2289", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2290", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test2291", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test2293", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test2298", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2299", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test2301", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2302", "raw": " [Yes]. The specific date when Bihar", "decision": 1}
+{"question_id": "nq_test2303", "raw": " [Yes]. Yes. \n\nThe date", "decision": 1}
+{"question_id": "nq_test2305", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2306", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test2310", "raw": " [Yes]. Yes. \n\nTrigger points", "decision": 1}
+{"question_id": "nq_test2311", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2312", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2313", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2314", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "nq_test2315", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2316", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2320", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2321", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2323", "raw": " [Yes]. Yes. The origin of", "decision": 1}
+{"question_id": "nq_test2328", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test2329", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2330", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2333", "raw": " [No]. To provide an accurate answer", "decision": 0}
+{"question_id": "nq_test2335", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2336", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test2337", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2340", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2341", "raw": " [Yes]. Yes.", "decision": 1}
+{"question_id": "nq_test2343", "raw": " [Yes]. No specific information about the", "decision": 1}
+{"question_id": "nq_test2344", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2346", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2347", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test2348", "raw": " [No].\n\nQuestion: What will be", "decision": 0}
+{"question_id": "nq_test2349", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2350", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2351", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test2352", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2353", "raw": " [No]. No specific external resources are", "decision": 0}
+{"question_id": "nq_test2355", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2357", "raw": " [Yes]. No specific date or context", "decision": 1}
+{"question_id": "nq_test2358", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2359", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2360", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2361", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2362", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2363", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2364", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test2365", "raw": " [No].\nTo determine the width of", "decision": 0}
+{"question_id": "nq_test2366", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2367", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2368", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2369", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2370", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2377", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2378", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test2379", "raw": " [No]. To answer this question about", "decision": 0}
+{"question_id": "nq_test2380", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test2381", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test2384", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "nq_test2385", "raw": " [Yes]. The question \"where do", "decision": 1}
+{"question_id": "nq_test2386", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test2387", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "nq_test2388", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test2389", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test2390", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2391", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2393", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2394", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test2395", "raw": " [Yes]. Yes. The completion date", "decision": 1}
+{"question_id": "nq_test2396", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2397", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2399", "raw": " [Yes]. Yes. The character of", "decision": 1}
+{"question_id": "nq_test2400", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2401", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test2402", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2404", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2406", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2407", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2408", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2410", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "nq_test2411", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2413", "raw": " [Yes]. Yes. \n\nThe information", "decision": 1}
+{"question_id": "nq_test2414", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2416", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2417", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test2418", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2419", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2422", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test2425", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test2426", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2428", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2429", "raw": " [Yes]. Yes. The song \"", "decision": 1}
+{"question_id": "nq_test2430", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2438", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2439", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test2440", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test2441", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2442", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2443", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2446", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2447", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test2449", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2452", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2455", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2456", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2457", "raw": " [Yes]. Yes. The song \"", "decision": 1}
+{"question_id": "nq_test2458", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test2461", "raw": " [No].\n[Yes] if you", "decision": 0}
+{"question_id": "nq_test2462", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2463", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2464", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2467", "raw": " [Yes]. Yes. The question \"", "decision": 1}
+{"question_id": "nq_test2468", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test2469", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2470", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2471", "raw": " [Yes]. Yes. The San Juan", "decision": 1}
+{"question_id": "nq_test2473", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2474", "raw": " [Yes]. No specific historical information is", "decision": 1}
+{"question_id": "nq_test2480", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2481", "raw": " [Yes]. Yes. The specific timing", "decision": 1}
+{"question_id": "nq_test2482", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2483", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test2484", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2488", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "nq_test2489", "raw": " [Yes]. No specific date in the", "decision": 1}
+{"question_id": "nq_test2490", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2491", "raw": " [Yes]. Yes. The scientific name", "decision": 1}
+{"question_id": "nq_test2492", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2493", "raw": " [No]. No\n\nThe release date", "decision": 0}
+{"question_id": "nq_test2494", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2495", "raw": " [Yes]. Yes. The opening date", "decision": 1}
+{"question_id": "nq_test2496", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2497", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2499", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2500", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test2501", "raw": " [Yes]. No specific date in the", "decision": 1}
+{"question_id": "nq_test2503", "raw": " [Yes]. Yes. The specific performance", "decision": 1}
+{"question_id": "nq_test2504", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2505", "raw": " [No].\n\nQuestion: What is the", "decision": 0}
+{"question_id": "nq_test2506", "raw": " [Yes]. To answer this question,", "decision": 1}
+{"question_id": "nq_test2507", "raw": " [Yes]. Yes. The specific cast", "decision": 1}
+{"question_id": "nq_test2508", "raw": " [Yes]. To provide an accurate response", "decision": 1}
+{"question_id": "nq_test2510", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2511", "raw": " [Yes]. Yes. \n\nTo properly", "decision": 1}
+{"question_id": "nq_test2512", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2514", "raw": " [Yes]. Yes. General elections in", "decision": 1}
+{"question_id": "nq_test2515", "raw": " [Yes].\nTo determine the answer for", "decision": 1}
+{"question_id": "nq_test2516", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test2519", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2521", "raw": " [Yes]. Yes. The information about", "decision": 1}
+{"question_id": "nq_test2522", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2523", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2525", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2527", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test2528", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "nq_test2531", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2532", "raw": " [Yes]. Yes. The composition date", "decision": 1}
+{"question_id": "nq_test2534", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2535", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2539", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2543", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2544", "raw": " [Yes]. No specific date is provided", "decision": 1}
+{"question_id": "nq_test2545", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test2546", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2547", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test2548", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2549", "raw": " [Yes]. No specific date in the", "decision": 1}
+{"question_id": "nq_test2554", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2557", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2558", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2559", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test2560", "raw": " [Yes]. Yes. The exact date", "decision": 1}
+{"question_id": "nq_test2564", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2565", "raw": " [Yes]. Yes. The date when", "decision": 1}
+{"question_id": "nq_test2566", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test2567", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2568", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2569", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2573", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2574", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2576", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test2578", "raw": " [Yes]. Yes. \n\nTo provide", "decision": 1}
+{"question_id": "nq_test2579", "raw": " [Yes]. Yes. \n\nThe River", "decision": 1}
+{"question_id": "nq_test2580", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2581", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test2583", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2587", "raw": " [Yes]. Yes. The winner of", "decision": 1}
+{"question_id": "nq_test2588", "raw": " [Yes]. Yes. \n\nThe current", "decision": 1}
+{"question_id": "nq_test2590", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2591", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test2593", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2594", "raw": " [Yes]. Yes. The Aurora shooting", "decision": 1}
+{"question_id": "nq_test2596", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test2597", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2598", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test2599", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2600", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2601", "raw": " [Yes]. No specific date is provided", "decision": 1}
+{"question_id": "nq_test2604", "raw": " [Yes]. Yes. The Battle of", "decision": 1}
+{"question_id": "nq_test2606", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test2607", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2609", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2611", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2612", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2613", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2622", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2623", "raw": " [Yes]. Yes. \n\nTo provide", "decision": 1}
+{"question_id": "nq_test2624", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test2625", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2628", "raw": " [Yes]. Yes. The Federal Un", "decision": 1}
+{"question_id": "nq_test2629", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test2630", "raw": " [Yes]. Yes. \n\nTo provide", "decision": 1}
+{"question_id": "nq_test2632", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2633", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test2634", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2637", "raw": " [Yes]. To provide accurate medical information", "decision": 1}
+{"question_id": "nq_test2638", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2639", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2640", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2642", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2644", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2648", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2649", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test2650", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2651", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2653", "raw": " [Yes]. Yes. \n\nThe specific", "decision": 1}
+{"question_id": "nq_test2654", "raw": " [Yes]. Yes. The correct answer", "decision": 1}
+{"question_id": "nq_test2655", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2656", "raw": " [Yes]. Yes. The song \"", "decision": 1}
+{"question_id": "nq_test2657", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2658", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2659", "raw": " [Yes]. To answer this question,", "decision": 1}
+{"question_id": "nq_test2661", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2662", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2665", "raw": " [Yes]. Yes. The specific song", "decision": 1}
+{"question_id": "nq_test2666", "raw": " [Yes]. Yes. The introduction of", "decision": 1}
+{"question_id": "nq_test2667", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2668", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test2669", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2670", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2671", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2672", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2673", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2675", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2676", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2678", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2679", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2680", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2682", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test2683", "raw": " [Yes].\n[No]", "decision": 1}
+{"question_id": "nq_test2687", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2688", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2689", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2690", "raw": " [Yes]. No specific date or context", "decision": 1}
+{"question_id": "nq_test2692", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test2695", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2697", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2698", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test2699", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2700", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test2701", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2703", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2705", "raw": " [Yes]. No specific information about Mr", "decision": 1}
+{"question_id": "nq_test2707", "raw": " [Yes]. Yes. The location of", "decision": 1}
+{"question_id": "nq_test2708", "raw": " [No]. No, this question can", "decision": 0}
+{"question_id": "nq_test2710", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2711", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2713", "raw": " [No].\n[Yes] if you", "decision": 0}
+{"question_id": "nq_test2714", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2715", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2717", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2719", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2720", "raw": " [No].\nTo determine the current date", "decision": 0}
+{"question_id": "nq_test2721", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2724", "raw": " [No]. No, because \"f", "decision": 0}
+{"question_id": "nq_test2726", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2727", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2728", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test2731", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2732", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2733", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2734", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2735", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2742", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test2744", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2745", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2746", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2747", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2749", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2750", "raw": " [Yes]. Yes. \n\nThe current", "decision": 1}
+{"question_id": "nq_test2751", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2752", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2754", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2757", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2758", "raw": " [Yes]. Yes. \n\nThe location", "decision": 1}
+{"question_id": "nq_test2759", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test2760", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2761", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2762", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2765", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2766", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test2768", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test2770", "raw": " [Yes]. No specific information about the", "decision": 1}
+{"question_id": "nq_test2772", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2773", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2774", "raw": " [Yes]. Yes. \n\nThe winner", "decision": 1}
+{"question_id": "nq_test2775", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2778", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2781", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test2782", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2783", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2784", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2785", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2786", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2788", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2789", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2790", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2793", "raw": " [Yes]. No specific information about my", "decision": 1}
+{"question_id": "nq_test2794", "raw": " [Yes].\nNo.\nThe capital of", "decision": 1}
+{"question_id": "nq_test2795", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2796", "raw": " [Yes]. Yes. The term \"", "decision": 1}
+{"question_id": "nq_test2797", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2798", "raw": " [No]. No specific external resource is", "decision": 0}
+{"question_id": "nq_test2801", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2802", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2805", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2806", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2807", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test2808", "raw": " [Yes]. Yes.", "decision": 1}
+{"question_id": "nq_test2809", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2810", "raw": " [Yes]. \n\nQuestion: What is", "decision": 1}
+{"question_id": "nq_test2812", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test2814", "raw": " [Yes]. Yes. \n\nThe average", "decision": 1}
+{"question_id": "nq_test2815", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2816", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2817", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2819", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2820", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2821", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2822", "raw": " [Yes]. Yes. \n\nThe definition", "decision": 1}
+{"question_id": "nq_test2824", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test2826", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2827", "raw": " [No].\nQuestion: Who won the", "decision": 0}
+{"question_id": "nq_test2830", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test2832", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2834", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test2835", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2837", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2840", "raw": " [Yes]. Yes. The specific dates", "decision": 1}
+{"question_id": "nq_test2842", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2843", "raw": " [No].\n[No]\nThe question", "decision": 0}
+{"question_id": "nq_test2844", "raw": " [Yes]. No specific date or context", "decision": 1}
+{"question_id": "nq_test2845", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2846", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test2848", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2849", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test2851", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test2852", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test2853", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2854", "raw": " [Yes]. Yes. The assassination of", "decision": 1}
+{"question_id": "nq_test2855", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "nq_test2856", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2857", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2861", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2864", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2866", "raw": " [Yes]. Yes. The Boston Tea", "decision": 1}
+{"question_id": "nq_test2867", "raw": " [Yes].\nTo determine whether I need", "decision": 1}
+{"question_id": "nq_test2868", "raw": " [Yes].\n\nQuestion: What is the", "decision": 1}
+{"question_id": "nq_test2870", "raw": " [Yes]. Yes. \n\nThe distance", "decision": 1}
+{"question_id": "nq_test2873", "raw": " [Yes]. Yes. \n\nThe answer", "decision": 1}
+{"question_id": "nq_test2875", "raw": " [No].\n[Yes] if you", "decision": 0}
+{"question_id": "nq_test2876", "raw": " [Yes]. Yes. \n\nThe origin", "decision": 1}
+{"question_id": "nq_test2878", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2880", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2881", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2882", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test2883", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2885", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2886", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test2889", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test2890", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2891", "raw": " [Yes]. No specific date is provided", "decision": 1}
+{"question_id": "nq_test2892", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2894", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2895", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2897", "raw": " [No].\n[Yes] if the", "decision": 0}
+{"question_id": "nq_test2899", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2900", "raw": " [No].\nTo answer the given question", "decision": 0}
+{"question_id": "nq_test2901", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2902", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2903", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2904", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2906", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2907", "raw": " [Yes]. Yes. \n\nTo provide", "decision": 1}
+{"question_id": "nq_test2908", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2910", "raw": " [Yes]. To determine the limit of", "decision": 1}
+{"question_id": "nq_test2912", "raw": " [Yes]. Yes. The specific date", "decision": 1}
+{"question_id": "nq_test2913", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2914", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2915", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2917", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test2918", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2920", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2921", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2922", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test2923", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2924", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2925", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2926", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2928", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2929", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test2930", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2931", "raw": " [Yes]. Yes. The origin of", "decision": 1}
+{"question_id": "nq_test2934", "raw": " [Yes]. Yes. \n\nThe information", "decision": 1}
+{"question_id": "nq_test2935", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2936", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2937", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2938", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2942", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test2944", "raw": " [No]. To determine if I need", "decision": 0}
+{"question_id": "nq_test2946", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test2947", "raw": " [Yes]. Yes. \n\nTo provide", "decision": 1}
+{"question_id": "nq_test2948", "raw": " [Yes]. Yes. \n\nThe origin", "decision": 1}
+{"question_id": "nq_test2950", "raw": " [Yes]. Yes. The origin of", "decision": 1}
+{"question_id": "nq_test2955", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2956", "raw": " [No].\n[No]\nThe resting", "decision": 0}
+{"question_id": "nq_test2957", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test2958", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2960", "raw": " [No].\nTo answer this question,", "decision": 0}
+{"question_id": "nq_test2961", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test2962", "raw": " [No].\n[No]\nThe F", "decision": 0}
+{"question_id": "nq_test2963", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2964", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2967", "raw": " [Yes]. Yes. \n\nThe exact", "decision": 1}
+{"question_id": "nq_test2968", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test2969", "raw": " [No].\n\nQuestion: Who won the", "decision": 0}
+{"question_id": "nq_test2970", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2971", "raw": " [Yes]. No specific date in the", "decision": 1}
+{"question_id": "nq_test2972", "raw": " [Yes]. Yes. The question asks", "decision": 1}
+{"question_id": "nq_test2973", "raw": " [Yes]. Yes. \n\nThe wool", "decision": 1}
+{"question_id": "nq_test2974", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test2975", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2976", "raw": " [Yes]. Yes. The release date", "decision": 1}
+{"question_id": "nq_test2977", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2978", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2979", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test2980", "raw": " [Yes]. Yes. \n\nThe origin", "decision": 1}
+{"question_id": "nq_test2982", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2983", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2984", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2985", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2986", "raw": " [Yes]. Yes. The question \"", "decision": 1}
+{"question_id": "nq_test2987", "raw": " [Yes]. No specific information about F", "decision": 1}
+{"question_id": "nq_test2988", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test2989", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test2990", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2991", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test2993", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test2994", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test2996", "raw": " [Yes]. No specific information about the", "decision": 1}
+{"question_id": "nq_test2998", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3000", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3003", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test3004", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test3007", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test3009", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test3011", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3016", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3017", "raw": " [Yes]. Yes. The specific outcome", "decision": 1}
+{"question_id": "nq_test3019", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3023", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test3027", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test3029", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test3030", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3031", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3033", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test3034", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test3035", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test3036", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test3037", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3039", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3040", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3041", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test3043", "raw": " [Yes]. No specific information about the", "decision": 1}
+{"question_id": "nq_test3044", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test3046", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test3047", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test3048", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test3050", "raw": " [Yes]. Yes. The location of", "decision": 1}
+{"question_id": "nq_test3051", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3052", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test3055", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3057", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3060", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "nq_test3061", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3062", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3063", "raw": " [Yes]. Yes. The exact date", "decision": 1}
+{"question_id": "nq_test3065", "raw": " [Yes]. The question refers to a", "decision": 1}
+{"question_id": "nq_test3066", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test3068", "raw": " [Yes]. Yes. The specific date", "decision": 1}
+{"question_id": "nq_test3069", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test3070", "raw": " [Yes]. Yes. \n\nTo provide", "decision": 1}
+{"question_id": "nq_test3071", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test3072", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3075", "raw": " [No].\n[No]\nItai", "decision": 0}
+{"question_id": "nq_test3079", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test3080", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test3081", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3084", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3088", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3090", "raw": " [Yes]. Yes.", "decision": 1}
+{"question_id": "nq_test3091", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test3092", "raw": " [Yes]. No additional information is needed", "decision": 1}
+{"question_id": "nq_test3093", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test3094", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3095", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3096", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test3098", "raw": " [Yes]. Yes. The exact date", "decision": 1}
+{"question_id": "nq_test3100", "raw": " [No]. No\n\nQuestion: Who", "decision": 0}
+{"question_id": "nq_test3102", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test3103", "raw": " [Yes]. The query involves specific architectural", "decision": 1}
+{"question_id": "nq_test3104", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test3106", "raw": " [Yes]. Yes. \n\nTo provide", "decision": 1}
+{"question_id": "nq_test3107", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3108", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test3110", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test3111", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3112", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "nq_test3113", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3114", "raw": " [Yes]. Yes. The specific date", "decision": 1}
+{"question_id": "nq_test3115", "raw": " [Yes]. Yes. \n\nTo determine", "decision": 1}
+{"question_id": "nq_test3117", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3120", "raw": " [Yes]. No specific information about Walter", "decision": 1}
+{"question_id": "nq_test3121", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3122", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3123", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test3124", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test3125", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3127", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3128", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3129", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3130", "raw": " [Yes]. Yes. \n\nThe exact", "decision": 1}
+{"question_id": "nq_test3132", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test3133", "raw": " [Yes]. Yes. \n\nThe information", "decision": 1}
+{"question_id": "nq_test3134", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3135", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3138", "raw": " [No].\n[No]\nThe question", "decision": 0}
+{"question_id": "nq_test3139", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3140", "raw": " [Yes]. No specific date can be", "decision": 1}
+{"question_id": "nq_test3142", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test3143", "raw": " [Yes]. To determine the revolution period", "decision": 1}
+{"question_id": "nq_test3147", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test3148", "raw": " [Yes]. Yes. The exact date", "decision": 1}
+{"question_id": "nq_test3153", "raw": " [No].\n[Yes] if you", "decision": 0}
+{"question_id": "nq_test3155", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3156", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3157", "raw": " [Yes]. Yes. \n\nThe specific", "decision": 1}
+{"question_id": "nq_test3158", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test3159", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3160", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3161", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3163", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test3164", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3167", "raw": " [Yes]. No specific information about the", "decision": 1}
+{"question_id": "nq_test3168", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3169", "raw": " [Yes]. Yes. \n\nThe term", "decision": 1}
+{"question_id": "nq_test3172", "raw": " [Yes]. Yes. The timing of", "decision": 1}
+{"question_id": "nq_test3173", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test3176", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3177", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test3178", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test3179", "raw": " [Yes]. To answer this question,", "decision": 1}
+{"question_id": "nq_test3182", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test3184", "raw": " [No].\nTo determine if I need", "decision": 0}
+{"question_id": "nq_test3185", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3186", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test3187", "raw": " [No].\n[No] Yes?", "decision": 0}
+{"question_id": "nq_test3188", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3189", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test3190", "raw": " [Yes]. Yes.", "decision": 1}
+{"question_id": "nq_test3192", "raw": " [Yes]. Yes. The date of", "decision": 1}
+{"question_id": "nq_test3193", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test3195", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test3196", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3198", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3199", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test3201", "raw": " [Yes]. Yes. The current structure", "decision": 1}
+{"question_id": "nq_test3202", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test3203", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3204", "raw": " [No].\n[Yes]", "decision": 0}
+{"question_id": "nq_test3206", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test3207", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3209", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3211", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3212", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test3213", "raw": " [Yes]. Yes. The question asks", "decision": 1}
+{"question_id": "nq_test3214", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3215", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3217", "raw": " [Yes]. Yes. \n\nThe specific", "decision": 1}
+{"question_id": "nq_test3218", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test3222", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test3223", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3225", "raw": " [Yes]. Yes. \n\nThe opening", "decision": 1}
+{"question_id": "nq_test3226", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test3227", "raw": " [Yes]. No specific date in history", "decision": 1}
+{"question_id": "nq_test3229", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test3234", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3239", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test3241", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3243", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test3244", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test3245", "raw": " [Yes]. No specific date in history", "decision": 1}
+{"question_id": "nq_test3248", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3249", "raw": " [Yes]. Yes. \n\nSatellites", "decision": 1}
+{"question_id": "nq_test3250", "raw": " [Yes]. Yes. \n\nTo provide", "decision": 1}
+{"question_id": "nq_test3251", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test3253", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3254", "raw": " [Yes]. Yes. The specific incident", "decision": 1}
+{"question_id": "nq_test3256", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test3257", "raw": " [Yes]. Yes. \n\nThe information", "decision": 1}
+{"question_id": "nq_test3261", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test3262", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3263", "raw": " [Yes]. Yes. The creation date", "decision": 1}
+{"question_id": "nq_test3265", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3270", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test3271", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test3272", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test3274", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3276", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test3278", "raw": " [Yes]. Yes. The question \"", "decision": 1}
+{"question_id": "nq_test3279", "raw": " [Yes]. To determine if a heart", "decision": 1}
+{"question_id": "nq_test3281", "raw": " [Yes]. To answer the current rate", "decision": 1}
+{"question_id": "nq_test3285", "raw": " [Yes]. Yes. The song \"", "decision": 1}
+{"question_id": "nq_test3287", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test3288", "raw": " [No]. No external resources needed.\n", "decision": 0}
+{"question_id": "nq_test3289", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3290", "raw": " [Yes]. To provide an accurate and", "decision": 1}
+{"question_id": "nq_test3291", "raw": " [No].\n[Yes] if the", "decision": 0}
+{"question_id": "nq_test3292", "raw": " [No].\nTo answer the given question", "decision": 0}
+{"question_id": "nq_test3293", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test3295", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3296", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test3297", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3298", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test3299", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test3302", "raw": " [Yes]. Yes. The exact start", "decision": 1}
+{"question_id": "nq_test3303", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3307", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test3309", "raw": " [Yes]. Yes. \n\nThe origin", "decision": 1}
+{"question_id": "nq_test3313", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test3314", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3315", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test3321", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test3322", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test3324", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3326", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test3327", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test3328", "raw": " [No]. No specific external resources are", "decision": 0}
+{"question_id": "nq_test3330", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test3332", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test3333", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test3336", "raw": " [Yes].\n\nQuestion: Who won the", "decision": 1}
+{"question_id": "nq_test3339", "raw": " [Yes]. Yes. \n\nThe Or", "decision": 1}
+{"question_id": "nq_test3340", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3341", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3342", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3343", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3344", "raw": " [Yes]. Yes. \n\nThe information", "decision": 1}
+{"question_id": "nq_test3345", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test3346", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3347", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3349", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test3350", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3352", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3353", "raw": " [No].\n[Yes] if you", "decision": 0}
+{"question_id": "nq_test3354", "raw": " [Yes]. Yes. \n\nThe information", "decision": 1}
+{"question_id": "nq_test3356", "raw": " [No]. To answer this question,", "decision": 0}
+{"question_id": "nq_test3358", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test3359", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test3360", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3362", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3363", "raw": " [Yes]. To provide an accurate answer", "decision": 1}
+{"question_id": "nq_test3365", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3368", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test3374", "raw": " [Yes]. Yes. \n\nTo provide", "decision": 1}
+{"question_id": "nq_test3375", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test3376", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3377", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3379", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test3380", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3381", "raw": " [Yes]. Yes. The Electronic Funds", "decision": 1}
+{"question_id": "nq_test3384", "raw": " [Yes]. Yes. \n\nThe exact", "decision": 1}
+{"question_id": "nq_test3385", "raw": " [Yes].\nTo determine the correct answer", "decision": 1}
+{"question_id": "nq_test3386", "raw": " [No].\nQuestion: Who won the", "decision": 0}
+{"question_id": "nq_test3387", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3389", "raw": " [Yes]. No specific date or context", "decision": 1}
+{"question_id": "nq_test3391", "raw": " [Yes]. To answer this question,", "decision": 1}
+{"question_id": "nq_test3392", "raw": " [Yes]. To answer this question about", "decision": 1}
+{"question_id": "nq_test3393", "raw": " [No]. To answer this question accurately", "decision": 0}
+{"question_id": "nq_test3394", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test3395", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3396", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3399", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test3400", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3401", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3402", "raw": " [Yes]. Yes. The origin of", "decision": 1}
+{"question_id": "nq_test3406", "raw": " [Yes]. No specific date is provided", "decision": 1}
+{"question_id": "nq_test3407", "raw": " [Yes]. Yes. \n\nThe release", "decision": 1}
+{"question_id": "nq_test3408", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3409", "raw": " [Yes]. To answer this question correctly", "decision": 1}
+{"question_id": "nq_test3410", "raw": " [Yes]. No current information about the", "decision": 1}
+{"question_id": "nq_test3411", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3417", "raw": " [Yes]. No specific date was provided", "decision": 1}
+{"question_id": "nq_test3418", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3422", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3424", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3425", "raw": " [No].\nTo answer the question \"", "decision": 0}
+{"question_id": "nq_test3426", "raw": " [No]. No additional information is needed", "decision": 0}
+{"question_id": "nq_test3427", "raw": " [Yes]. Yes. \n\nThe date", "decision": 1}
+{"question_id": "nq_test3428", "raw": " [Yes].\nTo determine if I need", "decision": 1}
+{"question_id": "nq_test3429", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}
+{"question_id": "nq_test3432", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3433", "raw": " [Yes].\nNo.", "decision": 1}
+{"question_id": "nq_test3434", "raw": " [No]. No Yes [Yes]", "decision": 0}
+{"question_id": "nq_test3435", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3437", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3438", "raw": " [Yes]. To answer this question accurately", "decision": 1}
+{"question_id": "nq_test3440", "raw": " [Yes].\n[Yes]", "decision": 1}
+{"question_id": "nq_test3444", "raw": " [No].\n[No]", "decision": 0}
+{"question_id": "nq_test3447", "raw": " [Yes]. Yes. The Met Office", "decision": 1}
+{"question_id": "nq_test3448", "raw": " [No].\nNo. The question \"", "decision": 0}
+{"question_id": "nq_test3449", "raw": " [Yes].\nTo answer the question \"", "decision": 1}
+{"question_id": "nq_test3450", "raw": " [Yes]. Yes. \n\nThe Great", "decision": 1}
+{"question_id": "nq_test3451", "raw": " [Yes]. Yes. \n\nThe question", "decision": 1}

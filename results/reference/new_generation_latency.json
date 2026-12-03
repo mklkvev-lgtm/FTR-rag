@@ -1,0 +1,498 @@
+{
+  "samples_per_domain": 5,
+  "batch_size": 1,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "scope": "Warm prompt construction, tokenization, generation and detokenization with cached evidence",
+  "domains": {
+    "retrievalqa": {
+      "rows": [
+        {
+          "question_id": "popqa_3237496",
+          "mode": "direct",
+          "elapsed_ms": 341.50189999490976,
+          "n_prompt_tok": 35,
+          "n_ans_tok": 11,
+          "input_truncated": false,
+          "original_prompt_tokens": 35
+        },
+        {
+          "question_id": "popqa_3237496",
+          "mode": "cached_top5",
+          "elapsed_ms": 1496.0069000080694,
+          "n_prompt_tok": 667,
+          "n_ans_tok": 44,
+          "input_truncated": false,
+          "original_prompt_tokens": 667
+        },
+        {
+          "question_id": "triviaqa_sfq_4388",
+          "mode": "direct",
+          "elapsed_ms": 208.6360999965109,
+          "n_prompt_tok": 43,
+          "n_ans_tok": 6,
+          "input_truncated": false,
+          "original_prompt_tokens": 43
+        },
+        {
+          "question_id": "triviaqa_sfq_4388",
+          "mode": "cached_top5",
+          "elapsed_ms": 1559.936600009678,
+          "n_prompt_tok": 820,
+          "n_ans_tok": 44,
+          "input_truncated": false,
+          "original_prompt_tokens": 820
+        },
+        {
+          "question_id": "popqa_3293853",
+          "mode": "cached_top5",
+          "elapsed_ms": 1125.220599991735,
+          "n_prompt_tok": 619,
+          "n_ans_tok": 31,
+          "input_truncated": false,
+          "original_prompt_tokens": 619
+        },
+        {
+          "question_id": "popqa_3293853",
+          "mode": "direct",
+          "elapsed_ms": 605.2792000118643,
+          "n_prompt_tok": 45,
+          "n_ans_tok": 21,
+          "input_truncated": false,
+          "original_prompt_tokens": 45
+        },
+        {
+          "question_id": "popqa_1223421",
+          "mode": "cached_top5",
+          "elapsed_ms": 2133.7855999881867,
+          "n_prompt_tok": 784,
+          "n_ans_tok": 64,
+          "input_truncated": false,
+          "original_prompt_tokens": 784
+        },
+        {
+          "question_id": "popqa_1223421",
+          "mode": "direct",
+          "elapsed_ms": 102.93160000583157,
+          "n_prompt_tok": 34,
+          "n_ans_tok": 2,
+          "input_truncated": false,
+          "original_prompt_tokens": 34
+        },
+        {
+          "question_id": "popqa_823276",
+          "mode": "cached_top5",
+          "elapsed_ms": 1978.9996000181418,
+          "n_prompt_tok": 661,
+          "n_ans_tok": 58,
+          "input_truncated": false,
+          "original_prompt_tokens": 661
+        },
+        {
+          "question_id": "popqa_823276",
+          "mode": "direct",
+          "elapsed_ms": 157.0542999834288,
+          "n_prompt_tok": 35,
+          "n_ans_tok": 4,
+          "input_truncated": false,
+          "original_prompt_tokens": 35
+        }
+      ],
+      "median_ms": {
+        "direct": 208.6360999965109,
+        "cached_top5": 1559.936600009678
+      }
+    },
+    "nq": {
+      "rows": [
+        {
+          "question_id": "nq_test2975",
+          "mode": "direct",
+          "elapsed_ms": 793.7294000003021,
+          "n_prompt_tok": 38,
+          "n_ans_tok": 28,
+          "input_truncated": false,
+          "original_prompt_tokens": 38
+        },
+        {
+          "question_id": "nq_test2975",
+          "mode": "cached_top5",
+          "elapsed_ms": 2180.6474000040907,
+          "n_prompt_tok": 621,
+          "n_ans_tok": 64,
+          "input_truncated": false,
+          "original_prompt_tokens": 621
+        },
+        {
+          "question_id": "nq_test1187",
+          "mode": "direct",
+          "elapsed_ms": 1764.6446999860927,
+          "n_prompt_tok": 39,
+          "n_ans_tok": 64,
+          "input_truncated": false,
+          "original_prompt_tokens": 39
+        },
+        {
+          "question_id": "nq_test1187",
+          "mode": "cached_top5",
+          "elapsed_ms": 730.732199997874,
+          "n_prompt_tok": 894,
+          "n_ans_tok": 12,
+          "input_truncated": false,
+          "original_prompt_tokens": 894
+        },
+        {
+          "question_id": "nq_test3407",
+          "mode": "direct",
+          "elapsed_ms": 211.61229998688214,
+          "n_prompt_tok": 36,
+          "n_ans_tok": 6,
+          "input_truncated": false,
+          "original_prompt_tokens": 36
+        },
+        {
+          "question_id": "nq_test3407",
+          "mode": "cached_top5",
+          "elapsed_ms": 1317.570200015325,
+          "n_prompt_tok": 656,
+          "n_ans_tok": 37,
+          "input_truncated": false,
+          "original_prompt_tokens": 656
+        },
+        {
+          "question_id": "nq_test178",
+          "mode": "cached_top5",
+          "elapsed_ms": 1279.4435000105295,
+          "n_prompt_tok": 834,
+          "n_ans_tok": 33,
+          "input_truncated": false,
+          "original_prompt_tokens": 834
+        },
+        {
+          "question_id": "nq_test178",
+          "mode": "direct",
+          "elapsed_ms": 371.8980999838095,
+          "n_prompt_tok": 38,
+          "n_ans_tok": 11,
+          "input_truncated": false,
+          "original_prompt_tokens": 38
+        },
+        {
+          "question_id": "nq_test2789",
+          "mode": "cached_top5",
+          "elapsed_ms": 2131.8334999959916,
+          "n_prompt_tok": 928,
+          "n_ans_tok": 64,
+          "input_truncated": false,
+          "original_prompt_tokens": 928
+        },
+        {
+          "question_id": "nq_test2789",
+          "mode": "direct",
+          "elapsed_ms": 568.869899987476,
+          "n_prompt_tok": 36,
+          "n_ans_tok": 17,
+          "input_truncated": false,
+          "original_prompt_tokens": 36
+        }
+      ],
+      "median_ms": {
+        "direct": 568.869899987476,
+        "cached_top5": 1317.570200015325
+      }
+    },
+    "squad": {
+      "rows": [
+        {
+          "question_id": "squad_0",
+          "mode": "cached_top5",
+          "elapsed_ms": 1487.861499976134,
+          "n_prompt_tok": 845,
+          "n_ans_tok": 35,
+          "input_truncated": false,
+          "original_prompt_tokens": 845
+        },
+        {
+          "question_id": "squad_0",
+          "mode": "direct",
+          "elapsed_ms": 1808.196499972837,
+          "n_prompt_tok": 37,
+          "n_ans_tok": 64,
+          "input_truncated": false,
+          "original_prompt_tokens": 37
+        },
+        {
+          "question_id": "squad_1134",
+          "mode": "direct",
+          "elapsed_ms": 1445.2007999934722,
+          "n_prompt_tok": 33,
+          "n_ans_tok": 52,
+          "input_truncated": false,
+          "original_prompt_tokens": 33
+        },
+        {
+          "question_id": "squad_1134",
+          "mode": "cached_top5",
+          "elapsed_ms": 652.3479000024963,
+          "n_prompt_tok": 888,
+          "n_ans_tok": 9,
+          "input_truncated": false,
+          "original_prompt_tokens": 888
+        },
+        {
+          "question_id": "squad_816",
+          "mode": "cached_top5",
+          "elapsed_ms": 2106.139300012728,
+          "n_prompt_tok": 1058,
+          "n_ans_tok": 59,
+          "input_truncated": false,
+          "original_prompt_tokens": 1058
+        },
+        {
+          "question_id": "squad_816",
+          "mode": "direct",
+          "elapsed_ms": 185.63540000468493,
+          "n_prompt_tok": 45,
+          "n_ans_tok": 5,
+          "input_truncated": false,
+          "original_prompt_tokens": 45
+        },
+        {
+          "question_id": "squad_759",
+          "mode": "cached_top5",
+          "elapsed_ms": 701.6138999897521,
+          "n_prompt_tok": 810,
+          "n_ans_tok": 12,
+          "input_truncated": false,
+          "original_prompt_tokens": 810
+        },
+        {
+          "question_id": "squad_759",
+          "mode": "direct",
+          "elapsed_ms": 463.1119999976363,
+          "n_prompt_tok": 41,
+          "n_ans_tok": 15,
+          "input_truncated": false,
+          "original_prompt_tokens": 41
+        },
+        {
+          "question_id": "squad_330",
+          "mode": "cached_top5",
+          "elapsed_ms": 2125.675899995258,
+          "n_prompt_tok": 1098,
+          "n_ans_tok": 59,
+          "input_truncated": false,
+          "original_prompt_tokens": 1098
+        },
+        {
+          "question_id": "squad_330",
+          "mode": "direct",
+          "elapsed_ms": 1510.4510999808554,
+          "n_prompt_tok": 39,
+          "n_ans_tok": 54,
+          "input_truncated": false,
+          "original_prompt_tokens": 39
+        }
+      ],
+      "median_ms": {
+        "direct": 1445.2007999934722,
+        "cached_top5": 1487.861499976134
+      }
+    },
+    "hotpot": {
+      "rows": [
+        {
+          "question_id": "hp_5ae2cda55542992decbdcdb7",
+          "mode": "cached_top5",
+          "elapsed_ms": 752.2310000204016,
+          "n_prompt_tok": 814,
+          "n_ans_tok": 14,
+          "input_truncated": false,
+          "original_prompt_tokens": 814
+        },
+        {
+          "question_id": "hp_5ae2cda55542992decbdcdb7",
+          "mode": "direct",
+          "elapsed_ms": 774.4151999941096,
+          "n_prompt_tok": 47,
+          "n_ans_tok": 27,
+          "input_truncated": false,
+          "original_prompt_tokens": 47
+        },
+        {
+          "question_id": "hp_5ae164685542997b2ef7d1cb",
+          "mode": "direct",
+          "elapsed_ms": 1231.3693000178318,
+          "n_prompt_tok": 57,
+          "n_ans_tok": 44,
+          "input_truncated": false,
+          "original_prompt_tokens": 57
+        },
+        {
+          "question_id": "hp_5ae164685542997b2ef7d1cb",
+          "mode": "cached_top5",
+          "elapsed_ms": 1624.3562999879941,
+          "n_prompt_tok": 674,
+          "n_ans_tok": 47,
+          "input_truncated": false,
+          "original_prompt_tokens": 674
+        },
+        {
+          "question_id": "hp_5adfc77b554299603e4183ab",
+          "mode": "direct",
+          "elapsed_ms": 1765.9293999895453,
+          "n_prompt_tok": 47,
+          "n_ans_tok": 64,
+          "input_truncated": false,
+          "original_prompt_tokens": 47
+        },
+        {
+          "question_id": "hp_5adfc77b554299603e4183ab",
+          "mode": "cached_top5",
+          "elapsed_ms": 1877.5159000069834,
+          "n_prompt_tok": 555,
+          "n_ans_tok": 60,
+          "input_truncated": false,
+          "original_prompt_tokens": 555
+        },
+        {
+          "question_id": "hp_5a81e59f554299676cceb144",
+          "mode": "direct",
+          "elapsed_ms": 160.9920999908354,
+          "n_prompt_tok": 119,
+          "n_ans_tok": 2,
+          "input_truncated": false,
+          "original_prompt_tokens": 119
+        },
+        {
+          "question_id": "hp_5a81e59f554299676cceb144",
+          "mode": "cached_top5",
+          "elapsed_ms": 1000.1807000080589,
+          "n_prompt_tok": 599,
+          "n_ans_tok": 26,
+          "input_truncated": false,
+          "original_prompt_tokens": 599
+        },
+        {
+          "question_id": "hp_5ab6b9ba55429953192ad362",
+          "mode": "direct",
+          "elapsed_ms": 1151.1597000062466,
+          "n_prompt_tok": 37,
+          "n_ans_tok": 41,
+          "input_truncated": false,
+          "original_prompt_tokens": 37
+        },
+        {
+          "question_id": "hp_5ab6b9ba55429953192ad362",
+          "mode": "cached_top5",
+          "elapsed_ms": 1116.2890999985393,
+          "n_prompt_tok": 503,
+          "n_ans_tok": 31,
+          "input_truncated": false,
+          "original_prompt_tokens": 503
+        }
+      ],
+      "median_ms": {
+        "direct": 1151.1597000062466,
+        "cached_top5": 1116.2890999985393
+      }
+    },
+    "triviaqa": {
+      "rows": [
+        {
+          "question_id": "tqa_bb_4433",
+          "mode": "cached_top5",
+          "elapsed_ms": 2043.2965999934822,
+          "n_prompt_tok": 653,
+          "n_ans_tok": 64,
+          "input_truncated": false,
+          "original_prompt_tokens": 653
+        },
+        {
+          "question_id": "tqa_bb_4433",
+          "mode": "direct",
+          "elapsed_ms": 1019.8621999879833,
+          "n_prompt_tok": 53,
+          "n_ans_tok": 36,
+          "input_truncated": false,
+          "original_prompt_tokens": 53
+        },
+        {
+          "question_id": "tqa_sfq_15417",
+          "mode": "cached_top5",
+          "elapsed_ms": 884.2235000047367,
+          "n_prompt_tok": 789,
+          "n_ans_tok": 19,
+          "input_truncated": false,
+          "original_prompt_tokens": 789
+        },
+        {
+          "question_id": "tqa_sfq_15417",
+          "mode": "direct",
+          "elapsed_ms": 698.1360999925528,
+          "n_prompt_tok": 42,
+          "n_ans_tok": 24,
+          "input_truncated": false,
+          "original_prompt_tokens": 42
+        },
+        {
+          "question_id": "tqa_qb_10205",
+          "mode": "direct",
+          "elapsed_ms": 103.59090002020821,
+          "n_prompt_tok": 49,
+          "n_ans_tok": 2,
+          "input_truncated": false,
+          "original_prompt_tokens": 49
+        },
+        {
+          "question_id": "tqa_qb_10205",
+          "mode": "cached_top5",
+          "elapsed_ms": 1612.65860000276,
+          "n_prompt_tok": 692,
+          "n_ans_tok": 48,
+          "input_truncated": false,
+          "original_prompt_tokens": 692
+        },
+        {
+          "question_id": "tqa_odql_6612",
+          "mode": "cached_top5",
+          "elapsed_ms": 2046.0243000125047,
+          "n_prompt_tok": 668,
+          "n_ans_tok": 64,
+          "input_truncated": false,
+          "original_prompt_tokens": 668
+        },
+        {
+          "question_id": "tqa_odql_6612",
+          "mode": "direct",
+          "elapsed_ms": 639.7524999920279,
+          "n_prompt_tok": 41,
+          "n_ans_tok": 22,
+          "input_truncated": false,
+          "original_prompt_tokens": 41
+        },
+        {
+          "question_id": "tqa_bb_67",
+          "mode": "cached_top5",
+          "elapsed_ms": 1620.5398000020068,
+          "n_prompt_tok": 679,
+          "n_ans_tok": 43,
+          "input_truncated": false,
+          "original_prompt_tokens": 679
+        },
+        {
+          "question_id": "tqa_bb_67",
+          "mode": "direct",
+          "elapsed_ms": 1120.5278999987058,
+          "n_prompt_tok": 37,
+          "n_ans_tok": 40,
+          "input_truncated": false,
+          "original_prompt_tokens": 37
+        }
+      ],
+      "median_ms": {
+        "direct": 698.1360999925528,
+        "cached_top5": 1620.5398000020068
+      }
+    }
+  }
+}

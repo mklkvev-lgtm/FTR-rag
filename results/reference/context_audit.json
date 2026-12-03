@@ -1,0 +1,41 @@
+{
+  "squad": {
+    "questions": 1300,
+    "verified": 1292,
+    "supplementary_squad_ids": [
+      "squad_233",
+      "squad_359",
+      "squad_756",
+      "squad_906",
+      "squad_910",
+      "squad_932",
+      "squad_996",
+      "squad_1234"
+    ],
+    "origin": "local FP16 reranked chunks; paper's original chunks unavailable"
+  },
+  "hotpot": {
+    "questions": 1300,
+    "verified": 1300,
+    "supplementary_squad_ids": [],
+    "origin": "local FP16 reranked chunks; paper's original chunks unavailable"
+  },
+  "nq": {
+    "questions": 2255,
+    "verified": 2255,
+    "supplementary_squad_ids": [],
+    "origin": "local FP16 reranked chunks; paper's original chunks unavailable"
+  },
+  "triviaqa": {
+    "questions": 1144,
+    "verified": 1144,
+    "supplementary_squad_ids": [],
+    "origin": "local FP16 reranked chunks; paper's original chunks unavailable"
+  },
+  "retrievalqa": {
+    "questions": 2468,
+    "verified": 2468,
+    "supplementary_squad_ids": [],
+    "origin": "official RetrievalQA contexts, original order"
+  }
+}

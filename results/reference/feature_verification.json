@@ -1,0 +1,72 @@
+{
+  "hotpot": {
+    "expected": 1300,
+    "verified": 1300,
+    "scored": 1300,
+    "correct": 364,
+    "original_exact_match": 829,
+    "original_correctness_changed": 22,
+    "generated_hidden_valid": 1300,
+    "published_comparison": {
+      "prefill_l18_median_cosine": 0.4843944311141968,
+      "first_generated_l18_median_cosine": 0.9999129772186279,
+      "entropy_pearson": 0.9990599147065299
+    }
+  },
+  "nq": {
+    "expected": 2255,
+    "verified": 2255,
+    "scored": 2255,
+    "correct": 642,
+    "original_exact_match": 1744,
+    "original_correctness_changed": 35,
+    "generated_hidden_valid": 2255,
+    "published_comparison": {
+      "prefill_l18_median_cosine": 0.5139443278312683,
+      "first_generated_l18_median_cosine": 0.9999204874038696,
+      "entropy_pearson": 0.9989119926520112
+    }
+  },
+  "retrievalqa": {
+    "expected": 2468,
+    "verified": 2468,
+    "scored": 2468,
+    "correct": 1202,
+    "original_exact_match": 1660,
+    "original_correctness_changed": 31,
+    "generated_hidden_valid": 2468,
+    "published_comparison": {
+      "prefill_l18_median_cosine": 0.4850307106971741,
+      "first_generated_l18_median_cosine": 0.9999178647994995,
+      "entropy_pearson": 0.9988181925813238
+    }
+  },
+  "squad": {
+    "expected": 1300,
+    "verified": 1300,
+    "scored": 1292,
+    "correct": 262,
+    "original_exact_match": 983,
+    "original_correctness_changed": 13,
+    "generated_hidden_valid": 1300,
+    "published_comparison": {
+      "prefill_l18_median_cosine": 0.45840609073638916,
+      "first_generated_l18_median_cosine": 0.6882076859474182,
+      "entropy_pearson": 0.998436234037477
+    }
+  },
+  "triviaqa": {
+    "expected": 1144,
+    "verified": 1144,
+    "scored": 1144,
+    "correct": 710,
+    "original_exact_match": 783,
+    "original_correctness_changed": 23,
+    "generated_hidden_valid": 1144,
+    "published_comparison": {
+      "prefill_l18_median_cosine": 0.4534660577774048,
+      "first_generated_l18_median_cosine": 0.9999210238456726,
+      "entropy_pearson": 0.9991116031374343
+    }
+  }
+}
