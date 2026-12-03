@@ -18,7 +18,7 @@ The original `alloc`/`max_skip_at_pp` routines retain their NumPy sort behavior 
 
 `first_token_entropy`: output entropy proxy; does not reproduce DRAGIN attention weighting or generation-time retrieval. `tfidf_question_proxy`: fold-trained TF-IDF/LR binary proxy, not Adaptive-RAG's T5 three-route classifier. `first_token_margin`: the historical Fig.2/Table-IV margin cache is negative top-1/top-2 **logit** gap from stored float16 logits, not an independently trained TARG implementation. Mean/max entropy requires a completed direct generation and has different decision cost. The single-layer hidden probe is an internal ablation, not a full CtrlA reproduction.
 
-TA-ARE variants preserve sampled generator decisions; they can be audited by ID. The replay entry point does not rerun TA-ARE, multi-token TARG or SKR. Their reference-source generation scripts and the legacy source archive are not claims of portable full-method replications.
+TA-ARE variants preserve sampled generator decisions; they can be audited by ID. The CPU replay entry point does not regenerate these decisions. **Multi-token TARG (Table S11) and SKR-kNN reproduction scripts and result caches are not included in this release.** The archived source scripts concern only the experiments actually present in `scripts/reference/` and must not be read as providing these missing methods. The legacy archive is a separate historical artifact, not evidence that current missing scripts or caches are released.
 
 ## Coverage and limits
 

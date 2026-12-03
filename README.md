@@ -1,8 +1,8 @@
 # FTR-RAG — current IAENG manuscript artifact
 
-**Current release: 2026-12-03, manuscript v28.**
+**Submitted version: IJCS_261203MjT (IAENG IJCS, 2026-12-03).**
 
-*Knowledge-Need-Aware Retrieval-Augmented Generation via First-Token Probing with an Optional Gaussian Gate.*
+*Knowledge-Need-Aware RAG via First-Token Probing with an Optional Gaussian Gate.*
 
 FTR estimates direct-answer error risk using a first-generated-token hidden state and prefill output entropy. FTR-U is the ungated two-stage logistic probe; FTR-G2 adds a Gaussian gate with fixed width 0.7. Generation uses Qwen2.5-7B-Instruct in NF4; Llama-3.1-8B-Instruct is used for cross-model analysis.
 
@@ -24,6 +24,8 @@ python src/refit_text_baseline.py
 - **Refit** rebuilds both FTR probes from compact same-generation features, including the nested validation threshold for fixed G2. It compares predictions against the released caches. `--domain retrievalqa` limits the replay/refit run.
 - **Transfer** refits Qwen hidden-only ablations, Qwen source-domain transfer and all five Llama domain probes; verifies cached reference AUROCs.
 - Cached baseline scores can be replayed; this does **not** reimplement the full published DRAGIN, Adaptive-RAG or CtrlA systems.
+
+**Release scope:** this is feature-level CPU reproduction, not a one-command end-to-end generation rerun. Multi-token TARG (Table S11) and SKR-kNN reproduction scripts and result caches are **not included in this release**. TA-ARE decision caches are included for audit; a dedicated portable Table S10 replay is not supplied. Some supplementary statistics are preserved as reference reports rather than fully rerun by the CPU commands. See [coverage](docs/PROTOCOL.md#coverage-and-limits).
 
 Output is written to `results/current_*.json`. Original reference outputs are under `results/reference/`. Refit runtime depends on CPU/BLAS; small floating-point differences may occur with different numerical libraries.
 

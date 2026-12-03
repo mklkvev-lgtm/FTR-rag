@@ -1,8 +1,14 @@
 {
   "date": "2026-12-03",
-  "manuscript": "v28",
-  "manuscript_sha256": "9593365dbe1a8be237cfdac0fb622b9383a9ba01a7242c43ea1e31ed5c3e8153",
+  "manuscript": "IJCS_261203MjT",
+  "manuscript_sha256": "f3eaf75980cce1b9d02ac83ed749fbecef7dbc89984f3aebe80ca613966b80bc",
   "initial_release_commit": "2a874b6",
   "current_result_source": "paper-qwen/aligned-qwen",
-  "legacy": "Initial cached artifact; not current paper outcomes"
+  "legacy": "Initial cached artifact; not current paper outcomes",
+  "manuscript_filename": "IJCS_Huang_FTR.pdf",
+  "previous_manuscript": "v28",
+  "excluded_current_supplementary_artifacts": [
+    "multi-token TARG (Table S11) scripts and caches",
+    "SKR-kNN scripts and caches"
+  ]
 }
