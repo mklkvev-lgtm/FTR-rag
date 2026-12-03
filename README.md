@@ -59,6 +59,8 @@ These are **different operating points**. RetrievalQA exact-budget saving is 48.
 
 ## Pipeline and GPU regeneration
 
+Detailed Chinese workflow documentation: [RAG pipeline README](pipeline/README.md) (models, P95 chunking, FAISS, reranking, exact generation prompts, checkpoints and evaluation boundaries).
+
 ```bash
 python -m pip install -e pipeline
 python -m vailna_rag --help
