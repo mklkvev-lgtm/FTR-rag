@@ -1,0 +1,58 @@
+{
+  "audit_date": "2026-12-07",
+  "historical_0_993_origin": "not located in searched sources",
+  "definition": "cached gap=-first_token_margin; replay gap=log(2/s1-1)",
+  "warning": "New cache-based audit, not a recovered historical Pearson log; no fresh GPU replay.",
+  "domains": {
+    "retrievalqa": {
+      "n": 2468,
+      "gap_pearson": 0.9975409729117004,
+      "gap_spearman": 0.991253535626097,
+      "within_0_01": 0.2653970826580227,
+      "absolute_error_mean": 0.13596535656401945,
+      "absolute_error_p95": 0.375,
+      "signed_error_mean": -0.002405794165316067,
+      "transformed_score_pearson": 0.9869444465629336
+    },
+    "nq": {
+      "n": 2255,
+      "gap_pearson": 0.9966408278205855,
+      "gap_spearman": 0.991545972187284,
+      "within_0_01": 0.25587583148558757,
+      "absolute_error_mean": 0.14151884700665188,
+      "absolute_error_p95": 0.375,
+      "signed_error_mean": 0.012971175166297096,
+      "transformed_score_pearson": 0.9862614346160403
+    },
+    "squad": {
+      "n": 1292,
+      "gap_pearson": 0.9965179417399905,
+      "gap_spearman": 0.9919790330754967,
+      "within_0_01": 0.26857585139318885,
+      "absolute_error_mean": 0.13748065015479877,
+      "absolute_error_p95": 0.375,
+      "signed_error_mean": 0.005611455108359113,
+      "transformed_score_pearson": 0.9874242907321548
+    },
+    "hotpot": {
+      "n": 1300,
+      "gap_pearson": 0.9977115593354273,
+      "gap_spearman": 0.990695724071208,
+      "within_0_01": 0.25461538461538463,
+      "absolute_error_mean": 0.13826923076923076,
+      "absolute_error_p95": 0.375,
+      "signed_error_mean": 0.006057692307692281,
+      "transformed_score_pearson": 0.987879131718539
+    },
+    "triviaqa": {
+      "n": 1144,
+      "gap_pearson": 0.9978223872669005,
+      "gap_spearman": 0.9942371430253228,
+      "within_0_01": 0.2928321678321678,
+      "absolute_error_mean": 0.12008304195804195,
+      "absolute_error_p95": 0.375,
+      "signed_error_mean": 0.0037150349650349433,
+      "transformed_score_pearson": 0.9891908515781659
+    }
+  }
+}

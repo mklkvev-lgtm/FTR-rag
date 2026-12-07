@@ -9,7 +9,11 @@ Recovered on 2026-12-03 from the original local `SKR_local` experiment directory
 - `results/reference/targ_k20_results.json`: aggregate historical output and matched retrieval counts.
 - `python src/replay_targ.py`: CPU reconstruction of the recorded aggregate AUROCs/accuracies. It does not rerun the generator.
 
-The original report's `agree` field measures the fraction of first-step logit gaps within absolute tolerance 0.01, **not** Pearson correlation or argmax agreement. Preserve this distinction. The historical AUROC routine assigns ranks without averaging ties; the replay retains that behavior for exact compatibility.
+The `agree` field is the fraction of items whose first-step gap differs by less than 0.01 (25.46--29.28% across domains). A cache-based audit on 2026-12-07 gives gap-level Pearson correlations of 0.99652--0.99782 and Spearman correlations of 0.99070--0.99424. The tolerance rate and the correlations measure absolute numerical closeness and association, respectively. See the [per-domain audit results](../results/reference/targ_fidelity_audit_20261207.json) and [audit script](../scripts/reference/audit_targ_fidelity.py). Run `python scripts/reference/audit_targ_fidelity.py` from the repository root to regenerate that report without a GPU.
+
+This is a new audit of released caches, not a recovered historical calculation of the manuscript's exact value 0.993; the origin of that value was not located in the searched local sources. The original `agree` field and historical results remain unchanged.
+
+The historical AUROC routine assigns ranks without averaging ties; the replay retains that behavior for exact compatibility.
 
 ## SKR
 
