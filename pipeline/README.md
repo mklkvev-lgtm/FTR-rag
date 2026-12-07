@@ -1,6 +1,6 @@
 # 当前 RAG 流程：使用说明与实验配置
 
-更新日期：2026-12-03。本文依据本仓库 `pipeline/src/vailna_rag/` 源码、原始实验驱动脚本及本机索引 manifest 编写，记录当前实现；不修改已投稿论文，也不重新运行生成实验。
+更新日期：2026-12-03。本文依据本仓库 `pipeline/src/vailna_rag/` 源码、原始实验驱动脚本及本机索引 manifest 编写，记录当前实现与实验配置。
 
 ## 1. 先选择运行目标
 
@@ -53,7 +53,7 @@ src/                        # 特征级 CPU 复现，不是上述 pipeline/src
 ### 3.2 本机执行目录
 
 - 原始流程工程：`D:\python_project\python\vanilla_rag\vailna-rag`。
-- 当前发布工程：`D:\python_project\python\FTR-rag\publish-v28`。
+- 发布工程：本仓库根目录。
 - 数据集：`D:\python_project\datasets`。
 - 模型和路径映射：`D:\python_project\modules\models`、`D:\python_project\modules\model_paths.json`。
 - 原始流程的 `artification/` 存放语料准备、索引、检索、生成及特征；目录名沿用历史拼写，不是 `artifacts`。

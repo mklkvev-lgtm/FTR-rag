@@ -1,4 +1,4 @@
-"""Post-submission audit; does not establish the historical origin of 0.993."""
+"""Cache-based fidelity audit; does not establish the historical origin of 0.993."""
 import json
 from pathlib import Path
 import numpy as np

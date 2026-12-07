@@ -1,14 +1,9 @@
 {
   "date": "2026-12-03",
-  "manuscript": "IJCS_261203MjT",
-  "manuscript_sha256": "f3eaf75980cce1b9d02ac83ed749fbecef7dbc89984f3aebe80ca613966b80bc",
-  "initial_release_commit": "2a874b6",
   "current_result_source": "paper-qwen/aligned-qwen",
-  "legacy": "Initial cached artifact; not current paper outcomes",
-  "manuscript_filename": "IJCS_Huang_FTR.pdf",
-  "previous_manuscript": "v28",
   "supplementary_addendum": "2026-12-03: recovered TARG-k20 scores and SKR aggregate outputs from SKR_local",
   "remaining_missing_artifacts": [
     "SKR per-question decisions and neighbour-bank embeddings"
-  ]
+  ],
+  "description": "FTR experiment code, captured features, scores and reference reports"
 }

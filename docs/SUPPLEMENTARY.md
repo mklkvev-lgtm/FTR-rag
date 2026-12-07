@@ -1,6 +1,6 @@
 # Recovered supplementary artifacts
 
-Recovered on 2026-12-03 from the original local `SKR_local` experiment directory. The submitted manuscript is unchanged.
+Recovered on 2026-12-03 from the original local `SKR_local` experiment directory.
 
 ## TARG k=20 (Table S11)
 

@@ -1,12 +1,10 @@
-# FTR-RAG — current IAENG manuscript artifact
-
-**Submitted version: IJCS_261203MjT (IAENG IJCS, 2026-12-03).**
+# FTR-RAG — First-Token Retrieval Routing
 
 *Knowledge-Need-Aware RAG via First-Token Probing with an Optional Gaussian Gate.*
 
 FTR estimates direct-answer error risk using a first-generated-token hidden state and prefill output entropy. FTR-U is the ungated two-stage logistic probe; FTR-G2 adds a Gaussian gate with fixed width 0.7. Generation uses Qwen2.5-7B-Instruct in NF4; Llama-3.1-8B-Instruct is used for cross-model analysis.
 
-> 此版本以新版本地生成结果为准。旧版 AUROC 0.896、44.2% 节省等结果和代码已整体移到 `legacy/`，不再是默认复现入口。新版 RetrievalQA AUROC 为 **0.8848**、1-pp 回溯节省为 **45.06%**。
+> RetrievalQA 的 FTR-G2 AUROC 为 **0.8848**，允许准确率下降不超过 1 个百分点时的回溯检索节省率为 **45.06%**。
 
 ## Quick start: CPU reproduction
 
@@ -55,7 +53,6 @@ These are **different operating points**. RetrievalQA exact-budget saving is 48.
 - `scripts/redraw_figures.py`: reproduce Figs. 2 and 3 from saved fold results.
 - `pipeline/`: chunking, indexing, retrieval/reranking and generation implementation, including llama.cpp HTTP and Transformers NF4 generation.
 - `scripts/reference/`: original local GPU collection/evaluation scripts; **archival source with workstation paths**, not portable one-command reproduction.
-- `legacy/`: intact initial repository artifact and its historical anchors. Its claims refer to the old result set only.
 
 ## Pipeline and GPU regeneration
 
